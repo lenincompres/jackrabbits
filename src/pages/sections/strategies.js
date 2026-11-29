@@ -25,7 +25,7 @@ const strategySections = [{
       o aceptan de cualquiera de los palos
       si el símbolo es marcado con la estrella.`,
       /* Repones lo que quites del mercado,
-        o añades sobrepago sin devuelta. */
+        dejando el sobrepago sin devuelta. */
     en: `9|All spent cards are being sold, 
       every <b>J</b>ack will sell its suit.
       Browse the lot their houses hold,
@@ -49,8 +49,11 @@ const strategySections = [{
     y ocultan en las manos las ofertas.
     A quien se le descubra por engaño, 
     después del intercambio se destierra.`,
-    /* Aparte del mercado estacionario,
-      negocia con conejos en tus vueltas: */
+    /* También es permitido el intercambio
+      con alguien en el sitio que te encientras, 
+      Propones lo que quieras de tu mano, 
+      y es válido que compres o que vendas.
+ */
     en: `39|If agreed when setup starts,
     you may add the <b class="diamonds">diamonds boost <sup>+</sup></b>:
     players trade with diamond cards, 
