@@ -163,7 +163,7 @@ const strategySections = [{
       play the <b>lottery</b> likewise.
       Off the board or standing tall,
       tumblers keep the card that tries.`,
-      `46|make your flight and don’t fall off,
+      `46|Make your flight and don’t fall off,
       if you pay to reach the dice. 
       Count how far your card was off—
       pay this shortfall to suffice. 
