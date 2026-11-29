@@ -160,11 +160,11 @@ const strategySections = [{
       play the <b>lottery</b> likewise.
       Off the board or standing tall,
       tumblers keep the card that tries.`,
-      `46|Land your flight and don’t fall off,
+      `46|make your flight and don’t fall off,
       if you pay to reach the dice. 
       Count how far your card was off—
       pay this shortfall to suffice. 
-      Note the hex where you took off, 
+      Note the hex where you'll take off, 
       just the suit from there applies.
       You may trade the shown card off—
       where the clubs befit the price.`, // Name a surface hex as goal,
