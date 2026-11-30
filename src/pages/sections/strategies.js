@@ -24,8 +24,10 @@ const strategySections = [{
       que allí por tus diamantes se canjean,
       o aceptan de cualquiera de los palos
       si el símbolo es marcado con la estrella.`,
-      /* Repones lo que quites del mercado,
-        dejando el sobrepago sin devuelta. */
+      /*
+      Repones lo que quites del mercado,
+      que acepta sobrepago sin devuelta.
+      */
     en: `9|All spent cards are being sold, 
       every <b>J</b>ack will sell its suit.
       Browse the lot their houses hold,
@@ -49,11 +51,12 @@ const strategySections = [{
     y ocultan en las manos las ofertas.
     A quien se le descubra por engaño, 
     después del intercambio se destierra.`,
-    /* También es permitido el intercambio
-      con alguien en el sitio que te encientras, 
-      Propones lo que quieras de tu mano, 
-      y es válido que compres o que vendas.
- */
+    /*
+    Es válido el negocio de tu mano
+    con alguien en el sitio que te encuentras. 
+    Propones lo que quieras en un trato, 
+    ya sea que le compres o le vendas.
+    */
     en: `39|If agreed when setup starts,
     you may add the <b class="diamonds">diamonds boost <sup>+</sup></b>:
     players trade with diamond cards, 
@@ -62,8 +65,12 @@ const strategySections = [{
     strike a deal beyond dispute.
     If what's traded proves a farce,
     swindlers get the off-board boot.`,
-    /* Diamonds foster trading arts,
-      with an added rule to boot: */
+    /* 
+    You may trade with diamond cards—
+    offer, bargain, execute.
+    Sell or buy what others guard,
+    on your turn where both set foot.
+    */
   })),
 }, {
   style: suitStyle(Card.SUIT.H),
@@ -92,10 +99,12 @@ const strategySections = [{
       si pruebas que te acusa sin razones.
       Tampoco se permiten exigencias
       de quien en el destierro las expone.`,
-      /* Anúnciate en la entrada de las reinas
-      y en donde zanahorias se estacionen;
-      allí tu credencial se considera,
-      y esperas que la mesa te cuestionen: */
+      /*
+      Anúnciate en la entrada de las reinas
+      y en donde zanahorias se estacionen.
+      Allí tu credencial se considera,
+      y esperas que la mesa te cuestionen:
+      */
     ],
     en: [
       `10.5|Any player may contest, 
@@ -104,7 +113,7 @@ const strategySections = [{
       adding hearts from cards you own.”
       Or proceed like honored guest, 
       if your carrot marks this zone.
-      Those off-board cannot protest—
+      Those off-board may not protest—
       they’re not fit to cast a stone.`,
       `41|Yet before they check your cards,
       they're obliged to show their own. 
@@ -114,12 +123,12 @@ const strategySections = [{
       they'll discard the hearts they've shown.
       Either one proved wrong departs—
       off the board the meddler's thrown.`, 
-      /* Any player may vet guests,
-        reaching queen or carrot's throne:
-        ...
-        Or proceed without protest,
-        ...
-        Those off-board cannot contest— */
+      /*
+      Guests arriving may be pressed
+      at a queen or carrot’s throne:
+      ...
+      Those off-board may not protest—
+      */
     ]
   })),
 }, {
@@ -149,10 +158,12 @@ const strategySections = [{
       con palos de la torre de partida;
       si el símbolo es de tréboles entonces,
       la carta pasaporte es permitida.`
-      /* y harás la <b>travesía</b> de la torre
-        ...
-        Te vuelas al hexágono que escoges, 
-        excepto el del subsuelo en la movida. */
+      /*
+      y harás la <b>travesía</b> de la torre
+      ...
+      Te pasas al hexágono que escoges, 
+      excepto el del subsuelo en la movida.
+      */
     ],
     en: [
       `12.5|Show one card before you roll,
@@ -170,7 +181,10 @@ const strategySections = [{
       Note the hex where you'll take off, 
       just the suit from there applies.
       You may trade the shown card off—
-      where the clubs befit the price.`, // Name a surface hex as goal,
+      where the clubs befit the price.`,
+      /*
+      Name a surface hex as goal,
+      */
     ]
   })),
 }, {
@@ -192,8 +206,10 @@ const strategySections = [{
       sumándose las picas descartadas,
       y cuando se terminen los avances,
       destierra a la persona derrotada.`,
-      /* Tu víctima podría desterrarte, 
-       si vence con sus picas la batalla. */
+      /*
+      Tu víctima podría desterrarte, 
+      si vence con sus picas la batalla.
+      */
       `37|Si ganas el combate que empezaste,
       procedes al asalto de sus cartas:
       le robas la primera que arrebates,
