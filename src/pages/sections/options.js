@@ -163,6 +163,12 @@ const optionalSections = [
       any time you play an <b>A</b>ce.
       Or a <b>1</b> when it's deserving—
       lottery or marketplace.`,
+      /*
+            es: `El as que dosembolses o que compres
+            eliges si es un <b>1</b> o es un <b>11</b>.`,
+            en: `You may play them as <b>11</b>. 
+            Or assume a <b>1</b> to play them.`,
+      */
           }),
         ),
       },

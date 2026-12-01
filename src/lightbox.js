@@ -166,6 +166,14 @@ LightBox.add(new Pager({
       saldrá tu zanahoria de sus piezas,
       y en vez de que la carta la descartes,
       regrésala a la corte en la que empieza.`
+      /*
+      Escoges los valores de tus <b>a</b>es,
+      si es <b>11</b> o si es un <b>1</b> lo que juegas.
+      Las cartas de nobleza que descartes,
+      te valen por un <b>10</b> si las regresas;
+      y a parte de a la corte retornarse,
+      saldrán tus zanahorias de sus piezas.
+      */
       ],
       en: [
         `For the transfers on the way,
@@ -184,6 +192,12 @@ LightBox.add(new Pager({
       put it back where it begun.
       And remove your carrot then,
       since your claim has been undone.`
+      /*
+      Count each <b>a</b>ce as you intend:
+      as <b>11</b> or as <b>1</b>.
+      Royals may be spent as <b>10</b>—
+      put them back where they began.
+      */
       ]
     })),
     img: new MediaFigure("roadTiles"),
