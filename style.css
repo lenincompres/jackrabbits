@@ -1441,7 +1441,3 @@ light-box img {
 section.optional h4 {
   margin-bottom: 0.4em;
 }
-
-section.optional h5:before {
-  content: "+ ";
-}

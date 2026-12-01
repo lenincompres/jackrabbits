@@ -43,12 +43,6 @@ const fullPage = {
             en: "Optional Rules",
           }),
           p: versify(Copy.text({
-            es: `Renueva tus partidas habituales.
-          Añádeles las reglas opcionales.`,
-            en: `Try these optional additions.
-          They'll refresh your future missions.`
-          })),
-          /*
             es: `Renueva tus partidas habituales,
             con normas que te ayudan (+) o entorpecen (-).
             Añádeles las reglas opcionales
@@ -57,7 +51,7 @@ const fullPage = {
             meant for friction (-) or for aid (+).
             They'll refresh your future missions,
             every time the game is played.`
-          */
+          })),
         },
         section_optional: optionalSections,
       }

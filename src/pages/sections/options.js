@@ -10,8 +10,8 @@ const optionalSections = [
     section: [
       {
         h5: Copy.text({
-          es: "Objetivo tríada",
-          en: "Triad Objective",
+          es: "± Objetivo tríada",
+          en: "± Triad Objective",
         }),
         p: versify(
           Copy.text({
@@ -24,8 +24,8 @@ const optionalSections = [
       },
       {
         h5: Copy.text({
-          es: "Partida corta",
-          en: "Rabbits Hold’em",
+          es: "+ Partida corta",
+          en: "+ Rabbits Hold’em",
         }),
         p: versify(
           Copy.text({
@@ -66,8 +66,8 @@ const optionalSections = [
     section: [
       {
         h5: Copy.text({
-          es: `Ciudadela Avanzada`,
-          en: `Advanced Citadel`,
+          es: `+ Ciudadela Avanzada`,
+          en: `+ Advanced Citadel`,
         }),
         p: versify(
           Copy.text({
@@ -84,8 +84,8 @@ const optionalSections = [
       },
       {
         h5: Copy.text({
-          es: "Lotería Gorda",
-          en: "Windfall Lottery",
+          es: "+ Lotería Gorda",
+          en: "+ Windfall Lottery",
         }),
         p: versify(
           Copy.text({
@@ -98,8 +98,8 @@ const optionalSections = [
       },
       {
         h5: Copy.text({
-          es: "Manos Extralimitadas",
-          en: "Overtaxed Hands",
+          es: "- Manos Extralimitadas",
+          en: "- Overtaxed Hands",
         }),
         p: versify(
           Copy.text({
@@ -112,8 +112,8 @@ const optionalSections = [
       },
       {
         h5: Copy.text({
-          es: "Excedente Expropiado",
-          en: "Seized Surplus",
+          es: "± Excedente Expropiado",
+          en: "± Seized Surplus",
         }),
         p: versify(
           Copy.text({
@@ -150,8 +150,8 @@ const optionalSections = [
     section: [
       {
         h5: Copy.text({
-          es: "Ases Ambivalentes",
-          en: "Ambivalent Aces",
+          es: "+ Ases Ambivalentes",
+          en: "+ Ambivalent Aces",
         }),
         p: versify(
           Copy.text({
@@ -168,8 +168,8 @@ const optionalSections = [
       },
       {
         h5: Copy.text({
-          es: "Ases Capitales",
-          en: "Capital Aces",
+          es: "± Ases Capitales",
+          en: "± Capital Aces",
         }),
         p: versify(
           Copy.text({
@@ -186,8 +186,8 @@ const optionalSections = [
       },
       {
         h5: Copy.text({
-          es: "Valores Patriarcales",
-          en: "Patriarchal values",
+          es: "- Valores Patriarcales",
+          en: "- Patriarchal values",
         }),
         p: versify(
           Copy.text({
@@ -227,8 +227,8 @@ const optionalSections = [
     section: [
       {
         h5_spades: Copy.text({
-          es: "Picas Potenciadas",
-          en: "Spades Boost",
+          es: "± Picas Potenciadas",
+          en: "± Spades Boost",
         }),
         p: versify(
           Copy.text({
@@ -247,8 +247,8 @@ const optionalSections = [
       },
       {
         h5_clubs: Copy.text({
-          es: "Tréboles Potenciados",
-          en: "Clovers Boost",
+          es: "+ Tréboles Potenciados",
+          en: "+ Clovers Boost",
         }),
         p: versify(
           Copy.text({
@@ -265,8 +265,8 @@ const optionalSections = [
       },
       {
         h5_hearts: Copy.text({
-          es: "Corazones Potenciados",
-          en: "Hearts Boost",
+          es: "- Corazones Potenciados",
+          en: "- Hearts Boost",
         }),
         p: versify(
           Copy.text({
