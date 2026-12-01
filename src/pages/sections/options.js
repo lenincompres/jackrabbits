@@ -10,8 +10,8 @@ const optionalSections = [
     section: [
       {
         h5: Copy.text({
-          es: "Triad Objective",
-          en: "Objetivo tríada",
+          es: "Objetivo tríada",
+          en: "Triad Objective",
         }),
         p: versify(
           Copy.text({
