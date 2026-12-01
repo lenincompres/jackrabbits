@@ -10,8 +10,8 @@ const optionalSections = [
     section: [
       {
         h5: Copy.text({
-          es: "Corte Triple",
-          en: "Triple Court",
+          es: "Triad Objective",
+          en: "Objetivo tríada",
         }),
         p: versify(
           Copy.text({
@@ -75,7 +75,7 @@ const optionalSections = [
               canjeas lo que quieras con diamantes;
               cuestionas corazones al entrar;
               y vuelas, con cualquiera en el restante.`,
-            en: `If the citadel's <a class="pop" onclick="popUp('advancedCitadel', event)">flipped over</a>:
+            en: `With the citadel <a class="pop" onclick="popUp('advancedCitadel', event)">flipped over</a>,
               buy with diamonds any loot,
               vet with hearts and fly with clovers—
               shortfall's paid with any suit.`,
