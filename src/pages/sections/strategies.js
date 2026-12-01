@@ -47,9 +47,9 @@ const strategySections = [{
     añádele el acápite a las reglas:
     permite el intercambio de tu mano
     con alguien en el sitio que te encuentras.
-    El precio por diamantes es acordado
+    El precio por diamante es acordado
     y ocultan en las manos las ofertas.
-    A quien se le descubra por engaño, 
+    A quien se le compruebe que ha engañado, 
     después del intercambio se destierra.`,
     /*
     Es válido el negocio de tu mano
@@ -86,7 +86,7 @@ const strategySections = [{
   p: versify(Copy.text({
     es: [
       `9.5|Anúnciate en la entrada de las reinas
-      y espera que en la mesa te cuestionen:
+      y espera que en la mesa te cuestione:
       si cargas con su carta de nobleza 
       o un mínimo de seis en corazones.
       Te expulsan al destierro si te frenan
@@ -101,7 +101,7 @@ const strategySections = [{
       de quien en el destierro las expone.`,
       /*
       Anúnciate en la entrada de las reinas
-      y en donde zanahorias se estacionen.
+      y en donde zanahorias se estacione.
       Allí tu credencial se considera,
       y esperas que la mesa te cuestionen:
       */
@@ -126,6 +126,9 @@ const strategySections = [{
       /*
       Guests arriving may be pressed
       at a queen or carrot’s throne:
+      ...
+      Anyone who'd vet your cards
+      is obliged to show their own.
       ...
       Those off-board may not protest—
       */
