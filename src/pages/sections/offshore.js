@@ -104,9 +104,11 @@ const offshoreSections = [{
       /* La marca de las anclas es pirata,
         los bandos y sus códigos de guerra. */
     en: `42.5|If you board the sailboat’s deck,
+      sail her anywhere for free.
+      If you pay at sea-bound treks, 
       ride with her or oversee;
-      she must reach an anchor hex,
-      where she blocks the road by sea.
+      she must reach an anchor hex—
+      block a road that meets the sea.
       Check the anchor tower’s specs—
       trade the suits as you decree.`,
   })),
@@ -133,7 +135,7 @@ const offshoreSections = [{
     en: `5|There’s a grotto underground,
       one that’s set when games begin.
       It’s a coastal landing ground—
-      boats may leave and venture in.
+      boats depart and venture in.
       You may draw when you're around,
       by discarding shells within:
       twice as many cards abound,
@@ -184,7 +186,7 @@ const offshoreSections = [{
     en: `9|Tip the tower to the shore,
       when you roll from any piece.
       If you show a card before,
-      and it's equal or exceeds:
+      and it matches or exceeds:
       bring to any road its port,
       otherwise it drifts at sea.
       If your card has fallen short,

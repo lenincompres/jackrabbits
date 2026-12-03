@@ -24,10 +24,6 @@ const strategySections = [{
       que allí por tus diamantes se canjean,
       o aceptan de cualquiera de los palos
       si el símbolo es marcado con la estrella.`,
-      /*
-      Repones lo que quites del mercado,
-      que acepta sobrepago sin devuelta.
-      */
     en: `9|All spent cards are being sold, 
       every <b>J</b>ack will sell its suit.
       Browse the lot their houses hold,
@@ -100,10 +96,10 @@ const strategySections = [{
       Tampoco se permiten exigencias
       de quien en el destierro las expone.`,
       /*
-      Anúnciate en la entrada de las reinas
-      y en donde zanahorias se estacione.
-      Allí tu credencial se considera,
-      y esperas que la mesa te cuestionen:
+      Se espera en los hexágonos de reinas
+      y donde zanahorias se estacionen
+      que arribes con su carta de nobleza
+      o un mínimo de seis en corazones.
       */
     ],
     en: [
@@ -115,8 +111,8 @@ const strategySections = [{
       if your carrot marks this zone.
       Those off-board may not protest—
       they’re not fit to cast a stone.`,
-      `41|Yet before they check your cards,
-      they're obliged to show their own. 
+      `41|Anyone who vets your cards
+      must be first to show their own.
       Even standing far apart:
       let the proof they're blest be known.
       If you prove at least six hearts, 
@@ -126,11 +122,6 @@ const strategySections = [{
       /*
       Guests arriving may be pressed
       at a queen or carrot’s throne:
-      ...
-      Anyone who'd vet your cards
-      is obliged to show their own.
-      ...
-      Those off-board may not protest—
       */
     ]
   })),
@@ -156,16 +147,13 @@ const strategySections = [{
       `36|Si el tiro sobrepasa lo que expones,
       te vas a desterrar en las orillas;
       o pagas el <i>restante</i> que le sobre
-      logrando completar la travesía.
+      logrando completar la <b>travesía</b>.
       Se cubre el resultado que te cobren
       con palos de la torre de partida;
       si el símbolo es de tréboles entonces,
       la carta pasaporte es permitida.`
       /*
-      y harás la <b>travesía</b> de la torre
-      ...
-      Te pasas al hexágono que escoges, 
-      excepto el del subsuelo en la movida.
+      y vuelas al camino que se antoje,
       */
     ],
     en: [
@@ -186,7 +174,7 @@ const strategySections = [{
       You may trade the shown card off—
       where the clubs befit the price.`,
       /*
-      Name a surface hex as goal,
+      Name a road to reach as goal,
       */
     ]
   })),
@@ -209,10 +197,6 @@ const strategySections = [{
       sumándose las picas descartadas,
       y cuando se terminen los avances,
       destierra a la persona derrotada.`,
-      /*
-      Tu víctima podría desterrarte, 
-      si vence con sus picas la batalla.
-      */
       `37|Si ganas el combate que empezaste,
       procedes al asalto de sus cartas:
       le robas la primera que arrebates,

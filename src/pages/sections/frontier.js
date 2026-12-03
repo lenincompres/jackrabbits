@@ -33,7 +33,7 @@ const frontierSections = [{
       who discard a higher band.
       If invaded while you rest,
       lose the cards shown from your hand.
-      No one else will reach the hex.
+      No one else may reach the hex.
       Underground, this seal is banned.`,
   })),
   h4_shields_: Copy.text({
@@ -50,9 +50,9 @@ const frontierSections = [{
       Si estás en el lugar al que la llevas,
       del sitio te conceden su traslado.`,
     en: `39|Guards are meant to block the road—
-      on a flagged three-sided tile.
+      on assigned three-sided tiles.
       Pay wherever on the board,
-      and assign this post meanwhile.
+      and select their post meanwhile.
       If you're where you head them toward,
       tavern, fork or cave profiled,
       get its transfer as reward—
@@ -79,8 +79,8 @@ const frontierSections = [{
       /* El símbolo de antorchas es la fiera,
         que acusa a su gobierno y lo confronta. */
     en: `7.5|Start a scorcher where you are—
-      any torch discard will do.
-      End your turn with disregard,
+      any torch discard will do:
+      end your turn with disregard,
       take off-board those there with you.
       Each must also lose a card,
       independent of their suit.
@@ -133,7 +133,7 @@ const frontierSections = [{
       at its shady marketplace.
       It's the plaza horseshoe-brown,
       that's connected to this space.
-      This is where all suits are found—
+      At this post all suits are found—
       horseshoes taken in their place.
       You may trade your sums around,
       for whatever suit you chase.`,
@@ -157,7 +157,7 @@ const frontierSections = [{
       horseshoe hexes over ground.
       And they'll take you on your course,
       even to the underground.
-      Horses ride to caverns' doors,
+      Horses reach its cavern doors,
       but will never venture down.`,
   })),
 }, {
@@ -183,7 +183,7 @@ const frontierSections = [{
     en: `13|Leaving acorns on display,
       adds them to the <i>overload</i>.
       Get the sum this pile will weigh—
-      add it to the price when rolled.
+      add it to the price that's rolled.
       Do this when you end your play—
       burden others down the road.
       Or discard it right away,
@@ -208,7 +208,7 @@ const frontierSections = [{
       river, mountain, or the woods.
       Send off-board stragglers who come,
       lest they pay another move.
-      And if summoned where you're on,
+      Summon to the zone you're on—
       leave the board or cut right through.`,
   })),
 }];
