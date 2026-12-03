@@ -98,7 +98,7 @@ const strategySections = [{
       /*
       Se espera en los hexágonos de reinas
       y donde zanahorias se estacionen
-      que arribes con su carta de nobleza
+      que llegues con su carta de nobleza
       o un mínimo de seis en corazones.
       */
     ],
