@@ -155,7 +155,7 @@ const strategySections = [{
       /*
       Se puede presentando un pasaporte,
       un trébol al lanzar la <b>lotería</b>,
-      volar a hexagonales exteriores
+      volar a hexagonales (exteriores)
       ...
       Si hay trébol en el centro de la torre,
       tu propio pasaporte serviría.

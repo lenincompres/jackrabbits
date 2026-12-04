@@ -168,9 +168,9 @@ LightBox.add(new Pager({
       regrésala a la corte en la que empieza.`
       /*
       Escoges los valores de tus <b>a</b>es,
-      si es <b>11</b> o es por <b>1</b> que los juegas.
+      por <b>11</b> o por un <b>1</b> los aceptan.
       Las cartas de nobleza que descartes
-      te valen por un <b>10</b> si las regresas;
+      te valen por un <b>10</b> si las entregas;
       y a parte de a la corte regresarse,
       saldrá tu zanahoria de sus piezas.
       */

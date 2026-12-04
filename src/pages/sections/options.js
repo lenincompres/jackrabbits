@@ -10,20 +10,6 @@ const optionalSections = [
     section: [
       {
         h5: Copy.text({
-          es: "± Objetivo tríada",
-          en: "± Triad Objective",
-        }),
-        p: versify(
-          Copy.text({
-            es: `Un reto que al <a onclick="popUp('endings', event)">tribal</a> se le aproxima:
-        tus nobles con la letra repetida.`,
-            en: `Match three nobles by their letter.
-            Only <a onclick="popUp('endings', event)">tribal courts</a> are rarer.`,
-          }),
-        ),
-      },
-      {
-        h5: Copy.text({
           es: "+ Partida corta",
           en: "+ Rabbits Hold’em",
         }),
@@ -53,6 +39,20 @@ const optionalSections = [
         if you have to break a tie;
         higher cards mean higher marks,
         but a pair beats single high.`,
+          }),
+        ),
+      },
+      {
+        h5: Copy.text({
+          es: "± Objetivo tríada",
+          en: "± Triad Objective",
+        }),
+        p: versify(
+          Copy.text({
+            es: `Un reto que al <a onclick="popUp('endings', event)">tribal</a> se le aproxima:
+        tus nobles con la letra repetida.`,
+            en: `Match three nobles by their letter.
+            Only <a onclick="popUp('endings', event)">tribal courts</a> are rarer.`,
           }),
         ),
       },
