@@ -16,29 +16,29 @@ const optionalSections = [
         p: versify(
           Copy.text({
             es: `La búsqueda de cartas se aligera,
-        pues no hay que regresarlas al castillo.
-        Si obtienes de las nobles tu tercera,
-        descansa por un turno decisivo.
-        Lo observas con tus cartas, ya por fuera;
-        te quedas con un máximo de cinco.
-        Los tríos al final se consideran:
-        <a onclick="popUp('endings', event)">tribales superando a los sencillos<a>.
-        Las cartas numerales se contemplan
-        si empatan en el orden recibido;
-        se suman los valores que contengan,
-        y veinte por un doble es añadido.`,
+            si no hay que regresarlas al castillo.
+            Si adquieres de tus nobles la tercera,
+            descansa por un turno decisivo.
+            Te quedas con tus cartas y por fuera;
+            redúcelas a un máximo de cinco.
+            Los tríos al final se consideran:
+            <a onclick="popUp('endings', event)">tribales superando a los sencillos<a>.
+            Las cartas numerales se contemplan
+            si empatan en el orden recibido;
+            se suman los valores que contengan,
+            y veinte por un doble es añadido.`,
             en: `For a quick <b>Jack Rabbits</b> match,
-        end before the courts arrive.
-        Once you hold three royal cards,
-        bring the cards you hold to five.
-        Step off-board and simply watch—
-        others get one turn to strive.
-        Rank each court by rising match:
-        from the <a onclick="popUp('endings', event)">simple to the tribe</a>.
-        Number cards may boost the ranks,
-        if you have to break a tie;
-        higher cards mean higher marks,
-        but a pair beats single high.`,
+            end before the courts arrive.
+            Once you hold three royal cards,
+            bring the cards you hold to five.
+            Step off-board and simply watch—
+            others get one turn to strive.
+            Rank each court by rising match:
+            from the <a onclick="popUp('endings', event)">simple to the tribe</a>.
+            Number cards may boost the ranks,
+            if you have to break a tie;
+            higher cards mean higher marks,
+            but a pair beats single high.`,
           }),
         ),
       },
