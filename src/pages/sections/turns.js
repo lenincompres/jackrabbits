@@ -30,9 +30,9 @@ const turnSections = [{
       if you show a card you hold. 
       Prove it matches, value-wise, 
       either number you just rolled.`,
-      `21.5|Please discard if caught with ten.
-      Bring your hand to nine again.*`,
-      `27|Keep the outcome of the dice.
+      `21|Please discard if caught with ten.
+      Bring your hand to nine again.`,
+      `26|Keep the outcome of the dice.
       Transfers use it as the <a onclick="popUp('price')"><b>price</b></a>.`
     ]
   })),
@@ -57,15 +57,15 @@ const turnSections = [{
       Consulta los <a href="#intro/transfers"><b>traslados</b></a> en las vías.`
     ],
     en: [
-      `38|You may choose a path to exit, 
+      `37|You may choose a path to exit, 
       from the current hex you’re on.
       Move along the road selected, 
       let your rabbit venture on.
       Cross  <a class="pop" onclick="popUp('roadTiles', event)">small tiles</a> but stop at hexes—
       reach the nearest hexagon.`,
-      `54.5|Move on closer to your goal.
+      `53|Move on closer to your goal.
       Or perhaps don't move at all.`,
-      `59.5|You may switch your travel mode.
+      `58|You may switch your travel mode.
       See the <a href="#intro/transfers"><b>transfers</b></a> off the road.`,
     ]
   })),
@@ -90,15 +90,15 @@ const turnSections = [{
       Reclama el <b>incremento</b> de inmediato.`,
     ],
     en: [
-      `70.5|It’s your goal to claim a card—
+      `69|It’s your goal to claim a card—
       claim a royal you salute.
       You must visit and discard:
       ten or more in that card's suit.
       Place a carrot as your mark,
       and you'll end this card's pursuit.  `,
-      `87|You may always be a guest.
+      `85|You may always be a guest.
       Make no claim and stop to rest.`,
-      `92|Keep the royals in your hands.
+      `90|Keep the royals in your hands.
       Get the <b>increment</b> at once.`,
     ]
   })),
@@ -123,15 +123,15 @@ const turnSections = [{
       Revísate el <a href="#intro/off"><b>destierro</b></a> en su segmento.`,
     ],
     en: [
-      `103|End your turns on a hex tile—
-      if you don’t fall off the shore.** 
+      `101|End your turns on hex-shaped tiles—
+      or <a href="#intro/off">off-board</a> beyond the shore.
       Draw the card atop the pile, 
       and your turn will be no more. 
       You may need to first repile:
       shuffle what was spent before.`,
-      `119.5|*Hands should not exceed nine cards.
+      `117|Hands should not exceed nine cards.
       Anyone who’s caught discards.`,
-      `124.5|**Off the board there's no reward.
+      `121.5|Off the board there's no reward.
       See the rules about <a href="#intro/off"><b>off-board</b></a>.`,
     ]
   })),

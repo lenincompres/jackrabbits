@@ -18,7 +18,7 @@ const strategySections = [{
     en: "Trade at Jack Plazas",
   }),
   p: versify(Copy.text({
-    es: `13|Los centros con las flechas de intercambio
+    es: `14.5|Los centros con las flechas de intercambio
       te ofrecen sus artículos en venta:
       los puntos de sus palos descartados
       que allí por tus diamantes se canjean,
@@ -39,34 +39,22 @@ const strategySections = [{
       en: "+ Interpersonal Trades",
     }),*/
   p_0: versify(Copy.text({
-    es: `35|Si quieres los <b class="diamonds">diamantes potenciados <sup>+</sup></b>,
-    añádele el acápite a las reglas:
-    permite el intercambio de tu mano
-    con alguien en el sitio que te encuentras.
+    es: `36.5|Es válido el negocio de tu mano
+    con alguien en el sitio que te encuentras. 
+    Propones lo que quieras en un trato, 
+    ya sea que le compres o le vendas.
     El precio por diamante es acordado
     y ocultan en las manos las ofertas.
     A quien se le compruebe que ha engañado, 
     después del intercambio se destierra.`,
-    /*
-    Es válido el negocio de tu mano
-    con alguien en el sitio que te encuentras. 
-    Propones lo que quieras en un trato, 
-    ya sea que le compres o le vendas.
-    */
-    en: `39|If agreed when setup starts,
-    you may add the <b class="diamonds">diamonds boost <sup>+</sup></b>:
-    players trade with diamond cards, 
-    on their turn where both set foot.
+    en: `38.5|You may trade with diamond cards—
+    offer, bargain, execute.
+    Sell or buy what others guard,
+    on your turn where both set foot.
     Never show your hand’s rewards—
     strike a deal beyond dispute.
     If what's traded proves a farce,
     swindlers get the off-board boot.`,
-    /* 
-    You may trade with diamond cards—
-    offer, bargain, execute.
-    Sell or buy what others guard,
-    on your turn where both set foot.
-    */
   })),
 }, {
   style: suitStyle(Card.SUIT.H),
@@ -81,14 +69,14 @@ const strategySections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `9.5|Anúnciate en la entrada de las reinas
-      y espera que en la mesa te cuestione:
-      si cargas con su carta de nobleza 
+      `9.5|Anúnciate en la entrada de las reinas,
+      permite que la mesa se cuestione.
+      Te esperan con su carta de nobleza
       o un mínimo de seis en corazones.
-      Te expulsan al destierro si te frenan
+      Te expulsan al destierro si te retan
       y niegas que la mesa se cerciore.`,
       `38.5|Mas antes de mostrar tus pertenencias,
-      se exige de cualquiera que cuestione:
+      se exige de cualquiera que se opone:
       que muestre corazones por su cuenta,
       lo mínimo de aquellas condiciones.
       Pues pierde lo mostrado y se destierra
@@ -96,10 +84,8 @@ const strategySections = [{
       Tampoco se permiten exigencias
       de quien en el destierro las expone.`,
       /*
-      Se espera en los hexágonos de reinas
-      y donde zanahorias se estacionen
-      que llegues con su carta de nobleza
-      o un mínimo de seis en corazones.
+      Anúnciate en hexágonos de reinas
+      y en donde zanahorias los decoren.
       */
     ],
     en: [
@@ -138,27 +124,25 @@ const strategySections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `11|Se puede presentando un pasaporte,
-      un trébol al lanzar la <b>lotería</b>,
-      lograr la <b>travesía</b> por las torres
+      `11|Se puede presentar un pasaporte,
+      un trébol al lanzar la <b>lotería</b>.
+      Tendrás la <b>travesía</b> por las torres
       si no lo sobrepasa lo que tiras.
       Igual el pasaporte lo recoges
       y el premio si un acierto se confirma.`,
       `36|Si el tiro sobrepasa lo que expones,
       te vas a desterrar en las orillas;
-      o pagas el <i>restante</i> que le sobre
+      o pagas el <i>restante</i> que le sobre,
       logrando completar la <b>travesía</b>.
       Se cubre el resultado que te cobren
-      con palos de la torre de partida;
-      si el símbolo es de tréboles entonces,
-      la carta pasaporte serviría.`
+      con palos de la torre de partida.
+      Si el símbolo es de tréboles entonces,
+      tu propio pasaporte serviría.`
       /*
-      Se puede presentando un pasaporte,
-      un trébol al lanzar la <b>lotería</b>,
-      volar a hexagonales (exteriores)
+      ...,
+      volar a hexagonales exteriores
       ...
       Si hay trébol en el centro de la torre,
-      tu propio pasaporte serviría.
       */
     ],
     en: [
@@ -179,7 +163,7 @@ const strategySections = [{
       You may trade the shown card off—
       where the clubs befit the price.`,
       /*
-      Name a road to reach as goal,
+      Name a surface hex as goal,
       */
     ]
   })),

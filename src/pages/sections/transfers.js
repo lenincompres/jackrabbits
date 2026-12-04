@@ -45,8 +45,8 @@ const transferSections = [{
       two roads lie not far apart.
       You may hike between these two,
       cutting through the middle part.
-       <a onclick="popUp('price')">Pay</a> with cards of proper suits:
-      club or spade or even heart.`,
+      <a onclick="popUp('price')">Pay</a> with cards and mind the suits—
+      note the club, the spade and heart.`,
   })),
   img: new MediaFigure("roads", {
     img: imgCropStyle("17rem", "5.5rem", "left"),
