@@ -138,9 +138,9 @@ const strategySections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `11|Preséntate con carta pasaporte:
+      `11|Se puede presentando un pasaporte,
       un trébol al lanzar la <b>lotería</b>,
-      y harás la <b>travesía</b> por las torres
+      lograr la <b>travesía</b> por las torres
       si no lo sobrepasa lo que tiras.
       Igual el pasaporte lo recoges
       y el premio si un acierto se confirma.`,
@@ -151,9 +151,14 @@ const strategySections = [{
       Se cubre el resultado que te cobren
       con palos de la torre de partida;
       si el símbolo es de tréboles entonces,
-      la carta pasaporte es permitida.`
+      la carta pasaporte serviría.`
       /*
-      y vuelas al camino que se antoje,
+      Se puede presentando un pasaporte,
+      un trébol al lanzar la <b>lotería</b>,
+      volar a hexagonales exteriores
+      ...
+      Si hay trébol en el centro de la torre,
+      tu propio pasaporte serviría.
       */
     ],
     en: [
