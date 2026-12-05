@@ -52,7 +52,7 @@ const classicSections = [{
     ]
   })),
   h4_fleurs_0: Copy.text({
-    es: "Traslado con la Fiera",
+    es: "Traslado feroz",
     en: "Transfer the Wolf",
   }),
   p_: versify(Copy.text({
