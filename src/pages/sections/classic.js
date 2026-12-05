@@ -56,7 +56,7 @@ const classicSections = [{
     en: "Transfer the Wolf",
   }),
   p_: versify(Copy.text({
-    es: `95|Si pagas en su parque o paradero,
+    es: `95|Si pagas a la fiera o sus lobeznos,
       la envías a un conejo en un paraje.
       Trasládala por tierra y por subsuelo,
       y elige si con ella trasladarte.
