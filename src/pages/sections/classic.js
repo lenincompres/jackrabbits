@@ -15,7 +15,7 @@ const classicSections = [{
   }),
   img: new MediaFigure("fleurs"),
   h4_fleurs: Copy.text({
-    es: "Pagar con flores",
+    es: "Pagar con halagos",
     en: "Pay With Wild Cards",
   }),
   p: versify(Copy.text({
