@@ -51,7 +51,7 @@ const classicSections = [{
       see the pup about her mother.`
     ]
   })),
-  h4_fleurs: Copy.text({
+  h4_fleurs_0: Copy.text({
     es: "Traslado con la Fiera",
     en: "Transfer the Wolf",
   }),
