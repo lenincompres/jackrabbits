@@ -208,7 +208,7 @@ const frontierSections = [{
       river, mountain, or the woods.
       Send off-board whoever comes,
       lest they pay another move.
-      Summon to the zone you're on—
+      If you choose a zone you're on—
       leave the board or cut right through.`,
   })),
 }];
