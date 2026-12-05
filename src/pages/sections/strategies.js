@@ -139,8 +139,7 @@ const strategySections = [{
       Si el símbolo es de tréboles entonces,
       tu propio pasaporte serviría.`
       /*
-      ...,
-      volar a hexagonales exteriores
+      Te vas a hexagonales exteriores
       ...
       Si hay trébol en el centro de la torre,
       */
