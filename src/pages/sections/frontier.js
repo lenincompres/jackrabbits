@@ -67,7 +67,7 @@ const frontierSections = [{
   img: new MediaFigure("torches"),
   h4_torches: Copy.text({
     es: "Arrasar con fuego",
-    en: "Scatter with fire",
+    en: "Smoke 'em out",
   }),
   p: versify(Copy.text({
     es: `14|Descarta las antorchas que prefieras
@@ -78,7 +78,7 @@ const frontierSections = [{
       si no es de las antorchas, te lo robas.`,
       /* El símbolo de antorchas es la fiera,
         que acusa a su gobierno y lo confronta. */
-    en: `7.5|Start a scorcher where you are—
+    en: `7.5|Spark a scramble where you are—
       any torch discard will do:
       end your turn with disregard,
       take off-board those there with you.
