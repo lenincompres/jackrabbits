@@ -155,7 +155,7 @@ const offshoreSections = [{
       /* La marca de las conchas es pirata,
         los bandos y sus códigos de guerra. */
     en: `44.5|If you pay with shells at sea, 
-      you won't end your turn off-board. 
+      you will not end up off-board. 
       You'll be rescued for that fee—
       wash ashore its tower's port.
       Reach this isle for a retreat,
