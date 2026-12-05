@@ -66,7 +66,7 @@ const turnSections = [{
       `53|Move on closer to your goal.
       Or perhaps don't move at all.`,
       `58|You may switch your travel mode.
-      See the <a href="#intro/transfers"><b>transfers</b></a> off the road.`,
+      See the transfers <a href="#intro/transfers"><b>off the road</b></a>.`,
     ]
   })),
   b_nextArrow: '➧',
