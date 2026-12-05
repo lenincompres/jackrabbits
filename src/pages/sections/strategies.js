@@ -141,7 +141,7 @@ const strategySections = [{
       /*
       Te vas a hexagonales exteriores
       ...
-      Si hay trébol en el centro de la torre,
+      Si es trébol el monarca de la torre, 
       */
     ],
     en: [
