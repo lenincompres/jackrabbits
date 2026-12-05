@@ -124,7 +124,7 @@ const strategySections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `11|Se puede presentar un pasaporte,
+      `11|Se vuela presentando un pasaporte,
       un trébol al lanzar la <b>lotería</b>.
       Tendrás la <b>travesía</b> por las torres
       si no lo sobrepasa lo que tiras.
