@@ -14,6 +14,10 @@ const classicSections = [{
     en: "+ Fleurs <small>(Flowers)</small>",
   }),
   img: new MediaFigure("fleurs"),
+  h4_fleurs: Copy.text({
+    es: "Pagar con halagos",
+    en: "Pay With Wild Cards",
+  }),
   p: versify(Copy.text({
     es: [
       `4|Las flores se usarán en los traslados
@@ -47,12 +51,12 @@ const classicSections = [{
       see the pup about her mother.`
     ]
   })),
-  h4_fleurs: Copy.text({
-    es: "Traslado con la Fiera",
+  h4_fleurs_0: Copy.text({
+    es: "Traslado feroz",
     en: "Transfer the Wolf",
   }),
   p_: versify(Copy.text({
-    es: `95|Si pagas en su parque o paradero,
+    es: `95|Si pagas a la fiera o sus lobeznos,
       la envías a un conejo en un paraje.
       Trasládala por tierra y por subsuelo,
       y elige si con ella trasladarte.

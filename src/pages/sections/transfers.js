@@ -31,8 +31,8 @@ const transferSections = [{
       that's the minimum amount.`,
   })),
   h4: Copy.text({
-    es: classifyChars("Vericuetos", "clubs", "spades", " hearts"),
-    en: classifyChars("Trailways", "clubs", "spades", " hearts"),
+    es: classifyChars("Por vericuetos", "clubs", "spades", " hearts"),
+    en: classifyChars("Across Trailways", "clubs", "spades", " hearts"),
   }),
   p_: versify(Copy.text({
     es: `28.5|Los bosques, las montañas y los ríos,
@@ -53,8 +53,8 @@ const transferSections = [{
   }),
 }, {
   h4: Copy.text({
-    es: classifyChars("Mercaderes", " diamonds", "spades"),
-    en: classifyChars("Merchants", " diamonds", "spades"),
+    es: classifyChars("Vía mercaderes",  "spades", "diamonds"),
+    en: classifyChars("Via Merchants",  "spades", "diamonds"),
   }),
   p: versify(Copy.text({
     es: `55.5|<a onclick="popUp('price')">Si pagas</a> en los cruces triangulares, 
@@ -80,8 +80,8 @@ const transferSections = [{
   }), {
     tag: "h4",
     html: Copy.text({
-      es: classifyChars("Comodines", " diamonds", "hearts"),
-      en: classifyChars("Jokers", " diamonds", "hearts"),
+      es: classifyChars("Con comodines", "hearts", "diamonds"),
+      en: classifyChars("With Jokers",  "hearts", "diamonds"),
     }),
   }, Copy.text({
     es: `83.5|Un jóker se te otorga de pasaje,
@@ -98,8 +98,8 @@ const transferSections = [{
   }),
 }, {
   h4: Copy.text({
-    es: classifyChars("Madrigueras", " diamonds", "clubs"),
-    en: classifyChars("Rabbit holes", " diamonds", "clubs"),
+    es: classifyChars("Entre madrigueras",  "clubs", "diamonds"),
+    en: classifyChars("Down Rabbit holes",  "clubs", "diamonds"),
   }),
   p: versify(Copy.text({
     es: `103.5|<a onclick="popUp('price')">Si pagas</a> en la entrada de las cuevas,
