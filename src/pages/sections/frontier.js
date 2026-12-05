@@ -67,7 +67,7 @@ const frontierSections = [{
   img: new MediaFigure("torches"),
   h4_torches: Copy.text({
     es: "Arrasar con fuego",
-    en: "Smoke 'em out",
+    en: "Smoke Rabbits Out",
   }),
   p: versify(Copy.text({
     es: `14|Descarta las antorchas que prefieras
