@@ -37,7 +37,7 @@ const offshoreSections = [{
       if these bear another brand.`
   })),
   h4_bells_: Copy.text({
-    es: "Traslado al aislamiento",
+    es: "Traslado hacia el aislamiento",
     en: "Transfer to the x-isle",
   }),
   p_: versify(Copy.text({
@@ -69,8 +69,8 @@ const offshoreSections = [{
   }),
   img: new MediaFigure("anchors"),
   h4_anchors: Copy.text({
-    es: "Lastrar a la Nobleza",
-    en: "Weigh Nobles Down",
+    es: "Hacer pagar caro",
+    en: "Make them pay",
   }),
   p: versify(Copy.text({
     es: `12.5|Es válido, con una de tus anclas,
@@ -142,8 +142,8 @@ const offshoreSections = [{
       let the pile provide therein.`,
   })),
   h4_shells_: Copy.text({
-    es: "Traslado desde el mar",
-    en: "Transfer from the Sea",
+    es: "Traslado fuera del mar",
+    en: "Transfer out to Sea",
   }),
   p_: versify(Copy.text({
     es: `51.5|En turnos en que sales al destierro,
@@ -171,7 +171,7 @@ const offshoreSections = [{
   }),
   img: new MediaFigure("icicles"),
   h4_icicles: Copy.text({
-    es: "Deslizar el Témpano",
+    es: "Tocar tierra firme",
     en: "Tip the Iceberg",
   }),
   p: versify(Copy.text({
@@ -190,7 +190,7 @@ const offshoreSections = [{
       bring to any road its port,
       otherwise it drifts at sea.
       If your card has fallen short,
-      ice may pay the shortfall fee.`,
+      ice may pay the missing fee.`,
   })),
   h4_icicles_: Copy.text({
     es: "Traslado ante el vórtice",

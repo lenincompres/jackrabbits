@@ -128,6 +128,10 @@ const setupPage = {
           que listan al principio de las reglas.
           A menos que se trate del sencillo,
           su sello se pondrá en la Ciudadela.`,
+          /*
+          ... democrático
+          ... monárquico,
+          */
           en: `95|For <a class="pop" onclick="popUp('endings', event)"><b>objective</b></a> of the game,
           choose the kind of quest you’re on.
           If a circle marks this aim, 

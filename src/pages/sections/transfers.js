@@ -31,7 +31,7 @@ const transferSections = [{
       that's the minimum amount.`,
   })),
   h4: Copy.text({
-    es: classifyChars("Por vericuetos", "clubs", "spades", " hearts"),
+    es: classifyChars("Entre vericuetos", "clubs", "spades", " hearts"),
     en: classifyChars("Across Trailways", "clubs", "spades", " hearts"),
   }),
   p_: versify(Copy.text({
@@ -98,7 +98,7 @@ const transferSections = [{
   }),
 }, {
   h4: Copy.text({
-    es: classifyChars("Entre madrigueras",  "clubs", "diamonds"),
+    es: classifyChars("Ante madrigueras",  "clubs", "diamonds"),
     en: classifyChars("Down Rabbit holes",  "clubs", "diamonds"),
   }),
   p: versify(Copy.text({

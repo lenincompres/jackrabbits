@@ -66,8 +66,8 @@ const frontierSections = [{
   }),
   img: new MediaFigure("torches"),
   h4_torches: Copy.text({
-    es: "Arrasar con fuego",
-    en: "Smoke Rabbits Out",
+    es: "Despejar el área",
+    en: "Clear the area",
   }),
   p: versify(Copy.text({
     es: `14|Descarta las antorchas que prefieras
@@ -117,8 +117,8 @@ const frontierSections = [{
   }),
   img: new MediaFigure("horseshoes"),
   h4_horseshoes: Copy.text({
-    es: "Trapichear en el subsuelo",
-    en: "Haggle underground",
+    es: "Mover la mercancía",
+    en: "Work the market",
   }),
   p: versify(Copy.text({
     es: `11|La plaza clandestina que es oscura

@@ -157,7 +157,7 @@ const strategySections = [{
       if you pay to reach the dice. 
       Count how far your card was off—
       pay this shortfall to suffice. 
-      Note the hex where you'll take off, 
+      Note the tower you leaped off, 
       just the suit from there applies.
       You may trade the shown card off—
       where the clubs befit the price.`,
