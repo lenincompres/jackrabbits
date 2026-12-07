@@ -40,7 +40,7 @@ const strategySections = [{
     }),*/
   p_0: versify(Copy.text({
     es: `36.5|Es válido el negocio de tu mano
-    con alguien en el sitio que te encuentras. 
+    con alguien en el sitio en el que juegas. 
     Propones lo que quieras en un trato, 
     ya sea que le compres o le vendas.
     El precio por diamante es acordado
