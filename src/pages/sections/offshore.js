@@ -69,8 +69,8 @@ const offshoreSections = [{
   }),
   img: new MediaFigure("anchors"),
   h4_anchors: Copy.text({
-    es: "Añadir una carga",
-    en: "Weight them down",
+    es: "Llevar un lastre",
+    en: "Weigh them down",
   }),
   p: versify(Copy.text({
     es: `12.5|Es válido, con una de tus anclas,

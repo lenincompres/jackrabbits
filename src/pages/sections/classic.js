@@ -15,17 +15,24 @@ const classicSections = [{
   }),
   img: new MediaFigure("fleurs"),
   h4_fleurs: Copy.text({
-    es: "Colmar de halagos",
-    en: "Pay With Wild Cards",
+    es: "Hacer cumplidos",
+    en: "Pay Compléments",
   }),
   p: versify(Copy.text({
     es: [
-      `4|Las flores se usarán en los traslados
+      /*`4|Las flores se usarán en los traslados
       y nunca al adquirir a la nobleza.
       Suplantan a los palos de los clásicos,
       excepto en el poder de su estrategia.
       Las usas en el pago de los triángulos,
       y en rombos al cambiar de carretera.`,
+      */
+      `4|Las flores se usarán en los traslados,
+      también al adquirir a la nobleza.
+      Se aceptan en el pago de los triángulos
+      y rombos al cambiar de carretera.
+      Mas úsalas con palos de los clásicos,
+      sumándose al valor de lo que ofrezcas.`,
       `30,73,121|Añades un conejo con sus piezas;
       y flores sin sus nobles a la mesa.`,
       `48.5|En parques con caminos paralelos,
@@ -35,12 +42,20 @@ const classicSections = [{
       Si juegas con las crías del terreno,
       despiertas a su madre en un llamado.`
     ],
-    en: [`7|Fleurs are classic suits' replacements,
+    en: [
+      /*`7|Fleurs are classic suits' replacements,
       but without their special powers:
       fighting spades, or heart engagements,
       diamond trades, or clover towers.
       They fulfill the transfer payments—
       don't claim royals with these flowers.`,
+      */
+      `7|Fleurs are classic suits' replacements,
+      all but for their special powers:
+      fighting spades, or heart engagements,
+      diamond trades, or clover towers.
+      They may supplement your payments—
+      don't pay only with these flowers.`,
       `30,71,112|There're no royals in this style;
       just a rabbit and more tiles.`,
       `48|Trailway hexes are laid out,
@@ -53,7 +68,7 @@ const classicSections = [{
   })),
   h4_fleurs_0: Copy.text({
     es: "Traslado feroz",
-    en: "Transfer the Wolf",
+    en: "Transfer through the Wild",
   }),
   p_: versify(Copy.text({
     es: `95|Si pagas a la fiera o sus lobeznos,
