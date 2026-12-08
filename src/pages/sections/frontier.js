@@ -15,7 +15,7 @@ const frontierSections = [{
   }),
   img: new MediaFigure("shields"),
   h4_shields: Copy.text({
-    es: "Cellar las Entradas",
+    es: "Cerrar las puertas",
     en: "Seal the gates",
   }),
   p: versify(Copy.text({
@@ -37,7 +37,7 @@ const frontierSections = [{
       Underground, this seal is banned.`,
   })),
   h4_shields_: Copy.text({
-    es: "Traslado de Guardia",
+    es: "Traslado de la Guardia",
     en: "Transfer of the guard",
   }),
   p_: versify(Copy.text({
@@ -71,11 +71,11 @@ const frontierSections = [{
   }),
   p: versify(Copy.text({
     es: `14|Descarta las antorchas que prefieras
-      y aléjate del caos que provocas.
+      y fíjate en el caos que provocas.
       Tu turno se termina y te destierras,
       llevándote a los otros de la zona.
-      Y aparte que descarten lo que quieran;
-      si no es de las antorchas, te lo robas.`,
+      Que entreguen de su mano lo que quieran;
+      descartas si es de antorchas o lo robas.`,
       /* El símbolo de antorchas es la fiera,
         que acusa a su gobierno y lo confronta. */
     en: `7.5|Spark a scramble where you are—
@@ -124,8 +124,8 @@ const frontierSections = [{
     es: `11|La plaza clandestina que es oscura
       se instala en el subsuelo por un lado.
       Permite comerciar con herraduras,
-      brindándole al subsuelo su mercado,
-      que vende, por el cambio de tus sumas,
+      brindándole al subsuelo su mercado.
+      Te vende por el cambio de tus sumas
       las cartas de cualquiera de los palos.`,
       /* La marca de herraduras es la astuta,
         que mueve y sobrevive en contrabando. */
@@ -139,7 +139,7 @@ const frontierSections = [{
       for whatever suit you chase.`,
   })),
   h4_horseshoes_: Copy.text({
-    es: "Traslado en Bronco",
+    es: "Traslado a caballo",
     en: "Transfer on a Bronco",
   }),
   p_: versify(Copy.text({

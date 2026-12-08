@@ -15,8 +15,8 @@ const offshoreSections = [{
   }),
   img: new MediaFigure("bells"),
   h4_bells: Copy.text({
-    es: "Poner cartas en la mesa",
-    en: "Put cards on the table",
+    es: "Poner sobre la mesa",
+    en: "Put on the table",
   }),
   p: versify(Copy.text({
     es: `12.5|Separa bocabajo tus campanas,
@@ -37,7 +37,7 @@ const offshoreSections = [{
       if these bear another brand.`
   })),
   h4_bells_: Copy.text({
-    es: "Traslado hacia el aislamiento",
+    es: "Traslado al exilio",
     en: "Transfer to the x-isle",
   }),
   p_: versify(Copy.text({
@@ -69,8 +69,8 @@ const offshoreSections = [{
   }),
   img: new MediaFigure("anchors"),
   h4_anchors: Copy.text({
-    es: "Hacer pagar caro",
-    en: "Make them pay",
+    es: "Añadir una carga",
+    en: "Weight them down",
   }),
   p: versify(Copy.text({
     es: `12.5|Es válido, con una de tus anclas,
@@ -120,7 +120,7 @@ const offshoreSections = [{
   }),
   img: new MediaFigure("shells"),
   h4_shells: Copy.text({
-    es: "Echar cartas al mar",
+    es: "Echar al mar",
     en: "Cast to the deep",
   }),
   p: versify(Copy.text({
@@ -142,7 +142,7 @@ const offshoreSections = [{
       let the pile provide therein.`,
   })),
   h4_shells_: Copy.text({
-    es: "Traslado fuera del mar",
+    es: "Traslado desde el mar",
     en: "Transfer at Sea",
   }),
   p_: versify(Copy.text({

@@ -98,16 +98,16 @@ const transferSections = [{
   }),
 }, {
   h4: Copy.text({
-    es: classifyChars("Ante madrigueras",  "clubs", "diamonds"),
+    es: classifyChars("A través de madrigueras",  "clubs", "diamonds"),
     en: classifyChars("Down Rabbit holes",  "clubs", "diamonds"),
   }),
   p: versify(Copy.text({
     es: `103.5|<a onclick="popUp('price')">Si pagas</a> en la entrada de las cuevas,
-      saldrás por la que quieras de inmediato.
-      Si no, te ahorrarás lo que te cuesta,
-      metiéndote al <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> por un rato.
-      Descansas por el turno y, a la vuelta, 
-      te sales por la cueva de tu agrado.`,
+      alcanza la que quieras de inmediato.
+      Si quieres ahorrarte lo que cuesta,
+      descansa en el <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> por un rato.
+      De allí la travesía se renueva,
+      saliendo por la cueva de tu agrado.`,
     en: `92|<a onclick="popUp('price')">Pay</a> to travel cave to cave, 
       use this trick to hop around. 
       But if you prefer to save, 

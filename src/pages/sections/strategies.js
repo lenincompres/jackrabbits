@@ -14,8 +14,8 @@ const strategySections = [{
   }),
   img: new MediaFigure("diamonds"),
   h4_diamonds: Copy.text({
-    es: "Comerciar en las plazas J",
-    en: "Trade at Jack Plazas",
+    es: "Covertir en oro",
+    en: "Trade in gold",
   }),
   p: versify(Copy.text({
     es: `14.5|Los centros con las flechas de intercambio
@@ -39,7 +39,7 @@ const strategySections = [{
       en: "+ Interpersonal Trades",
     }),*/
   p_0: versify(Copy.text({
-    es: `36.5|Es válido el negocio de tu mano
+    es: `36.5|También se mercadea de tu mano
     con alguien en el sitio en el que juegas. 
     Propones lo que quieras en un trato, 
     ya sea que le compres o le vendas.
@@ -64,8 +64,8 @@ const strategySections = [{
   }),
   img: new MediaFigure("hearts"),
   h4_hearts: Copy.text({
-    es: "Vetar los palacios Q",
-    en: "Vet Queen Palaces",
+    es: "Probar tu nobleza",
+    en: "Prove Your Nobility",
   }),
   p: versify(Copy.text({
     es: [
@@ -76,9 +76,9 @@ const strategySections = [{
       Te expulsan al destierro si te retan
       y niegas que la mesa se cerciore.`,
       `38.5|Mas antes de mostrar tus pertenencias,
-      se exige de cualquiera que se opone:
-      que muestre corazones por su cuenta,
-      lo mínimo de aquellas condiciones.
+      cuestionas a cualquiera que se opone.
+      Que muestre de primero por su cuenta
+      que cumple con las mismas condiciones.
       Pues pierde lo mostrado y se destierra
       si pruebas que te acusa sin razones.
       Tampoco se permiten exigencias
@@ -119,14 +119,14 @@ const strategySections = [{
   }),
   img: new MediaFigure("clubs"),
   h4_clubs: Copy.text({
-    es: "Volar entre torres",
-    en: "Fly from Towers",
+    es: "Alzar el vuelo",
+    en: "Ride the wind",
   }),
   p: versify(Copy.text({
     es: [
-      `11|Se vuela presentando un pasaporte,
-      un trébol al lanzar la <b>lotería</b>.
-      Tendrás la <b>travesía</b> por las torres
+      `11|Si muestras en la torre un pasaporte,
+      un trébol al lanzar la <b>lotería</b>,
+      tendrás la <b>travesía</b> por las torres
       si no lo sobrepasa lo que tiras.
       Igual el pasaporte lo recoges
       y el premio si un acierto se confirma.`,
@@ -139,14 +139,15 @@ const strategySections = [{
       Si el símbolo es de tréboles entonces,
       tu propio pasaporte serviría.`
       /*
-      Te vas a hexagonales exteriores
+      visita hexagonales exteriores
+      visitas un destino en exteriores
       ...
       Si es trébol el monarca de la torre, 
       */
     ],
     en: [
       `12.5|Show one card before you roll,
-      plot the <b>journey</b> to the skies.
+      towers let you ride the skies.
       Name a tower as a goal,
       if it beats the dice or ties. 
       Or you’ll miss the board and fall—
@@ -174,8 +175,8 @@ const strategySections = [{
   }),
   img: new MediaFigure("spades"),
   h4_spades: Copy.text({
-    es: "Pelear por las cartas",
-    en: "Fight for cards",
+    es: "Tomar las armas",
+    en: "Take Up Arms",
   }),
   p: versify(Copy.text({
     es: [

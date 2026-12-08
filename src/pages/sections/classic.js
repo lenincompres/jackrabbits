@@ -113,7 +113,7 @@ const classicSections = [{
   })),
   div_note_footnote: {
     h4: Copy.text({
-      es: "+ Realeza Corrupta",
+      es: "+ Puesto Corrupto",
       en: "+ Spoiled Royal",
     }),
     p: versify(Copy.text({
@@ -187,9 +187,9 @@ const classicSections = [{
       en: "+ Cannonball Joker",
     }),
     p_: versify(Copy.text({
-      es: `El joker cañonero se te suma,
+      es: `El joker cañonero disponible
       te lanza a la taverna que prefieras.
-      Su forma de volar es muy segura,
+      En toda carretera es accesible,
       sin riesgos de acabar en las afueras.`,
       en: `Jokers add a travel mode,
       granting trips across the air.
