@@ -119,8 +119,8 @@ const strategySections = [{
   }),
   img: new MediaFigure("clubs"),
   h4_clubs: Copy.text({
-    es: "Volar entre las torres K",
-    en: "Fly from King Towers",
+    es: "Volar entre torres",
+    en: "Fly from Towers",
   }),
   p: versify(Copy.text({
     es: [

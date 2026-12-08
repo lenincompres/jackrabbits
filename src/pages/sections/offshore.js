@@ -143,7 +143,7 @@ const offshoreSections = [{
   })),
   h4_shells_: Copy.text({
     es: "Traslado fuera del mar",
-    en: "Transfer out to Sea",
+    en: "Transfer at Sea",
   }),
   p_: versify(Copy.text({
     es: `51.5|En turnos en que sales al destierro,
