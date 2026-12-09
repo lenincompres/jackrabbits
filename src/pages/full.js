@@ -13,7 +13,7 @@ const fullPage = {
         en: "Classic Suits",
       }),
       h2: Copy.text({
-        en: "Powers of the realm",
+        en: "Powers of the Realm",
         es: "Poderes del reino",
       }),
       p: versify(Copy.text({
