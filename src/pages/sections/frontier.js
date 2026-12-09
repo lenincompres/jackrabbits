@@ -140,7 +140,7 @@ const frontierSections = [{
   })),
   h4_horseshoes_: Copy.text({
     es: "Traslado en bronco",
-    en: "Transfer on a Bronco",
+    en: "Transfer by Bronco",
   }),
   p_: versify(Copy.text({
     es: `43|Se paga por llamar a sus caballos

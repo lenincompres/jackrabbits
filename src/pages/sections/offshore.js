@@ -38,7 +38,7 @@ const offshoreSections = [{
   })),
   h4_bells_: Copy.text({
     es: "Traslado hacia el exilio",
-    en: "Transfer to the X Isle",
+    en: "Transfer upon Summons",
   }),
   p_: versify(Copy.text({
     es: `56|Si pagas dondequiera y lo declaras,
@@ -51,10 +51,10 @@ const offshoreSections = [{
       se enfoca en el servicio y transparencia. */
     en: `51|Every bell cave leads to three—
     pay for transfer from your pile.
-    There's a transfer by decree—
-    you can cause someone's exile.
+    You may issue a decree—
+    send a guest into exile.
     Pay wherever you may be—
-    strand them on the tower tile.
+    strand them on the marked X isle.
     Not from underground or sea—
     both exempt from bells or trial.`
     /* 
@@ -92,7 +92,7 @@ const offshoreSections = [{
   })),
   h4_anchors_: Copy.text({
     es: "Traslado mediante el Velero",
-    en: "Transfer by Sailboat",
+    en: "Transfer via Sailboat",
   }),
   p_: versify(Copy.text({
     es: `41|Si abordas por la vía del velero, 

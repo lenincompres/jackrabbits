@@ -120,7 +120,7 @@ const strategySections = [{
   img: new MediaFigure("clubs"),
   h4_clubs: Copy.text({
     es: "Alzar el vuelo",
-    en: "Ride the wind",
+    en: "Dare to fly",
   }),
   p: versify(Copy.text({
     es: [
