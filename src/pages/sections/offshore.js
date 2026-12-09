@@ -38,7 +38,7 @@ const offshoreSections = [{
   })),
   h4_bells_: Copy.text({
     es: "Traslado hacia el exilio",
-    en: "Transfer to the x-isle",
+    en: "Transfer to the X Isle",
   }),
   p_: versify(Copy.text({
     es: `56|Si pagas dondequiera y lo declaras,
@@ -52,8 +52,8 @@ const offshoreSections = [{
     en: `51|Every bell cave leads to three—
     pay for transfer from your pile.
     There's a transfer by decree—
-    you can cause someone's exile:
-    pay wherever you may be—
+    you can cause someone's exile.
+    Pay wherever you may be—
     strand them on the tower tile.
     Not from underground or sea—
     both exempt from bells or trial.`
@@ -106,10 +106,10 @@ const offshoreSections = [{
     en: `42.5|If you board the sailboat’s deck,
       sail her anywhere for free.
       If you pay at sea-bound treks, 
-      ride with her or oversee;
-      she must reach an anchor hex—
+      ride with her or oversee.
+      She must reach an anchor hex—
       block a road that meets the sea.
-      Check the anchor tower’s specs—
+      Maybe check the tower’s specs—
       trade the suits as you decree.`,
   })),
 }, {
@@ -137,8 +137,8 @@ const offshoreSections = [{
       It’s a coastal landing ground—
       boats depart and venture in.
       You may draw when you're around,
-      by discarding shells within:
-      twice as many cards abound,
+      by discarding shells within.
+      Twice as many cards abound,
       let the pile provide therein.`,
   })),
   h4_shells_: Copy.text({
@@ -158,7 +158,7 @@ const offshoreSections = [{
       you will not end up off-board. 
       You'll be rescued for that fee—
       wash ashore its tower's port.
-      Reach this isle for a retreat,
+      Reach this cay for a retreat,
       or a traveler's resort.
       Rest and leave from there for free— 
       ferried all across the board.`,
@@ -185,12 +185,12 @@ const offshoreSections = [{
       la torre en el océano se aísla.`,
     en: `9|Tip the tower to the shore,
       when you roll from any piece.
-      If you show a card before,
-      and it matches or exceeds:
-      bring to any road its port,
+      You must show a card before,
+      one that matches or exceeds.
+      Bring to any road its port,
       otherwise it drifts at sea.
       If your card has fallen short,
-      ice may pay the missing fee.`,
+      you may pay the missing fee.`,
   })),
   h4_icicles_: Copy.text({
     es: "Traslado ante el vórtice",
@@ -205,8 +205,8 @@ const offshoreSections = [{
       saldrán precipitándose al destierro.`,
     en: `45|Pay from anywhere you please,
       and you may select a hex.
-      Bring the vortex to that piece—
-      where the blizzard traps its guests.
+      Bring the vortex to that piece,
+      have the blizzard trap its guests.
       Any renegade who flees
       goes off-board from its effects.
       Leave the underground in peace—

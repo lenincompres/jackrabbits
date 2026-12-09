@@ -27,7 +27,7 @@ const frontierSections = [{
       y un máximo de doce se tolera.`,
       /* El símbolo de escudos es seguro,
         proteje a la nación y sus fronteras. */
-    en: `4|Show your shields—twelve pips or less—
+    en: `4|Show twelve pips of shields or less—
       seal the hex where you will stand.
       It will only welcome guests 
       who discard a higher band.
@@ -53,10 +53,10 @@ const frontierSections = [{
       on assigned three-sided tiles.
       Pay wherever on the board,
       and select their post meanwhile.
-      If you're where you head them toward,
-      tavern, fork or cave profiled,
-      get its transfer as reward—
-      your authority's worthwhile.`,
+      If you’re where you head them toward,
+      get their transfer in this style.
+      Commandeer this tile’s reward—
+      your authority’s worthwhile.`,
   })),
 }, {
   style: suitStyle(CardExpanded.SUIT.FT),
@@ -79,8 +79,8 @@ const frontierSections = [{
       /* El símbolo de antorchas es la fiera,
         que acusa a su gobierno y lo confronta. */
     en: `7.5|Spark a scramble where you are—
-      any torch discard will do:
-      end your turn with disregard,
+      any torch discard will do.
+      End your turn with disregard,
       take off-board those there with you.
       Each must also lose a card,
       independent of their suit.
@@ -104,9 +104,9 @@ const frontierSections = [{
       where two transfers call for fire.
       One to leave that very round, 
       paying what the dice require.
-      And when turns are off-board bound,
-      if that’s not what you desire,
-      you may pay to transfer down—
+      Also when you’re off-board bound,
+      save your turn if you desire.
+      Pay to transfer farther down—
       to this underground campfire.`,
   })),
 }, {

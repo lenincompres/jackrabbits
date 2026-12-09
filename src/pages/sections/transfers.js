@@ -89,8 +89,8 @@ const transferSections = [{
       Lo sueltas de tu mano al trasladarte,
       moviéndote en el turno que lo quieras.`,
     en: `81|When you <a onclick="popUp('price')">pay</a> the taverns' cost,
-      keep a ride you set aside:
-      hold a joker card they host,
+      keep a ride you set aside.
+      Hold a joker card they host,
       to release and claim their ride.`,
   })),
   img: new MediaFigure("roads", {
@@ -133,9 +133,9 @@ const transferSections = [{
       y en vez de ejecutar la <b>travesía</b>,
       te mueves al <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> en el que esperas
       y eliges a la vuelta la salida.`,
-    en: `118|If you venture off the board,
-      on a road that leads outbound,
-      end your <b>journey</b> overboard,
+    en: `118|You may venture off the board,
+      on a road that leads outbound.
+      End your <b>journey</b> overboard,
       where no <b>increment</b> is found.
       Next your <b>lottery</b>'s off-board,
       and you'll <b>journey</b> <a class="pop" onclick="popUp('underground', event)"><i>underground</i></a>!

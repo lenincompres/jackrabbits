@@ -16,7 +16,7 @@ const classicSections = [{
   img: new MediaFigure("fleurs"),
   h4_fleurs: Copy.text({
     es: "Hacer cumplidos",
-    en: "Pay Compléments",
+    en: "Pay a Complément",
   }),
   p: versify(Copy.text({
     es: [
@@ -67,8 +67,8 @@ const classicSections = [{
     ]
   })),
   h4_fleurs_0: Copy.text({
-    es: "Traslado feroz",
-    en: "Transfert Sauvage",
+    es: "Traslado a la salvaje",
+    en: "Transfer à la Sauvage",
   }),
   p_: versify(Copy.text({
     es: `95|Si pagas a la fiera o sus lobeznos,
@@ -81,7 +81,7 @@ const classicSections = [{
       pay the wolf to reach a rabbit.
       Spook off-board your target then,
       take a card from them and scrap it.
-      Move through caves and land when sent—
+      She’ll cross caves and land when sent—
       you may ride to see her at it.`,
   })),
 }, {
@@ -121,8 +121,8 @@ const classicSections = [{
       Reach another hex train post—
       link all tracks when they're set down.`,
       `41.5|On the roads that have a steed,
-      show a Cavalier at hand,
-      and you’ll ride at dashing speed—
+      show a Cavalier at hand.
+      Then you’ll ride at dashing speed—
       travel anywhere by land.`,
     ],
   })),
