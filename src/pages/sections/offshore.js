@@ -51,8 +51,8 @@ const offshoreSections = [{
       se enfoca en el servicio y transparencia. */
     en: `51|Every bell cave leads to three—
     pay for transfer from your pile.
-    You may issue a decree—
-    send a guest into exile.
+    There's a transfer by decree—
+    you can cause someone's exile.
     Pay wherever you may be—
     strand them on the marked X isle.
     Not from underground or sea—
