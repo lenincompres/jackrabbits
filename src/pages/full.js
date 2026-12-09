@@ -8,10 +8,10 @@ import HandSection from "../elements/HandSection.js";
 const fullPage = {
   section_shuffle_suits: new HandSection({
     header: {
-      h2: versify(Copy.text({
+      h2: Copy.text({
         es: "Palos Clásicos",
         en: "Classic Suits",
-      })),
+      }),
       h2: Copy.text({
         en: "Powers of the realm",
         es: "Poderes del reino",
