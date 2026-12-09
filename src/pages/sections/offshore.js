@@ -37,13 +37,13 @@ const offshoreSections = [{
       if these bear another brand.`
   })),
   h4_bells_: Copy.text({
-    es: "Traslado al exilio",
+    es: "Traslado hacia el exilio",
     en: "Transfer to the x-isle",
   }),
   p_: versify(Copy.text({
     es: `56|Si pagas dondequiera y lo declaras,
-    confina a tu rival al aislamiento:
-    la torre de las cuevas conectadas
+    confina a tu rival al aislamiento.
+    Su torre es la de cuevas conectadas
     que cobran con campanas por su acceso.
     Ninguno de los usos de campanas
     aplica en el subsuelo ni el destierro.`, 
@@ -73,7 +73,7 @@ const offshoreSections = [{
     en: "Weigh them down",
   }),
   p: versify(Copy.text({
-    es: `12.5|Es válido, con una de tus anclas,
+    es: `12.5|Es válido con una de tus anclas
       usarla al visitar a la nobleza.
       Poniéndola debajo de su carta,
       la sumas al valor con que se adquiera.
@@ -98,9 +98,9 @@ const offshoreSections = [{
     es: `41|Si abordas por la vía del velero, 
       navégalo sin costo y libremente.
       Si pagas a la orilla del tablero, 
-      lo mueves al que quieras de sus muelles;
-      incluso a su mercado heterogéneo; 
-      de ida te recoge si lo quieres.`,
+      lo mueves al que quieras de sus muelles.
+      Incluso a su mercado heterogéneo
+      te lleva en el trayecto si lo quieres.`,
       /* La marca de las anclas es pirata,
         los bandos y sus códigos de guerra. */
     en: `42.5|If you board the sailboat’s deck,
@@ -128,8 +128,8 @@ const offshoreSections = [{
       se extiende del subsuelo en sus orillas.
       Podrás desembarcar si te transportas,
       pues cuenta con un puerto de visitas.
-      También, al deshacerte de tus conchas, 
-      las cambias por el doble de la pila.
+      También es el destino de tus conchas: 
+      las cambia por el doble de la pila.
       La cuenta de sus números se ignora;
       descártalas y el doble le retiras.`,
     en: `5|There’s a grotto underground,
@@ -147,11 +147,11 @@ const offshoreSections = [{
   }),
   p_: versify(Copy.text({
     es: `51.5|En turnos en que sales al destierro,
-      si pagas con tus conchas en el mar,
-      trasládate a su islote en el momento:
-      su torre que se encuentra en altamar.
-      Contempla que la barca de su puerto
-      te ofrece navegarla sin pagar.`,
+      por conchas te rescatan en el mar.
+      Tu pago te traslada en el momento
+      y arribas a su torre en altamar.
+      Contempla a la salida de su puerto
+      la barca en la que viajas sin pagar.`,
       /* La marca de las conchas es pirata,
         los bandos y sus códigos de guerra. */
     en: `44.5|If you pay with shells at sea, 
@@ -172,17 +172,17 @@ const offshoreSections = [{
   img: new MediaFigure("icicles"),
   h4_icicles: Copy.text({
     es: "Tocar tierra firme",
-    en: "Tip the Iceberg",
+    en: "Slide into place",
   }),
   p: versify(Copy.text({
-    es: `11|Conectas a su témpano glaciar,
-      la torre que en las aguas se desliza,
-      si muestras un carámbano al lanzar
-      en donde tratarás la lotería.
-      Si alcanza el resultado del azar
-      o pagas lo <i>restante</i> de la cifra,
-      conéctalo a un camino por el mar,
-      si no, en el océano se aísla.`,
+    es: `11|Presentas un carámbano al lanzar
+      en donde tratarás la <b>lotería</b>.
+      Procedes si superas el azar
+      o pagas lo <i>restante</i> de la cifra.
+      Conectas a un camino por el mar
+      su torre que en las aguas se desliza.
+      Si queda diferencia sin pagar,
+      la torre en el océano se aísla.`,
     en: `9|Tip the tower to the shore,
       when you roll from any piece.
       If you show a card before,
@@ -199,8 +199,8 @@ const offshoreSections = [{
   p_: versify(Copy.text({
     es: `56|Si pagas dondequiera con carámbanos,
       al vórtice le das un paradero.
-      Retén sus visitantes, congelándolo;
-      mas esto es imposible en el subsuelo.
+      Retén sus visitantes invocándolo,
+      mas nunca lo traslades al subsuelo.
       Si intentan escaparse del hexágono,
       saldrán precipitándose al destierro.`,
     en: `45|Pay from anywhere you please,

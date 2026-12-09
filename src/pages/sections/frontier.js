@@ -74,8 +74,8 @@ const frontierSections = [{
       y fíjate en el caos que provocas.
       Tu turno se termina y te destierras,
       llevándote a los otros de la zona.
-      Que entreguen de su mano lo que quieran;
-      descartas si es de antorchas o lo robas.`,
+      Y oblígales a darte lo que quieran
+      o bien a descartar de sus antorchas.`,
       /* El símbolo de antorchas es la fiera,
         que acusa a su gobierno y lo confronta. */
     en: `7.5|Spark a scramble where you are—
@@ -118,7 +118,7 @@ const frontierSections = [{
   img: new MediaFigure("horseshoes"),
   h4_horseshoes: Copy.text({
     es: "Mover la mercancía",
-    en: "Work the market",
+    en: "Get the Goods",
   }),
   p: versify(Copy.text({
     es: `11|La plaza clandestina que es oscura
@@ -139,18 +139,18 @@ const frontierSections = [{
       for whatever suit you chase.`,
   })),
   h4_horseshoes_: Copy.text({
-    es: "Traslado a caballo",
+    es: "Traslado en bronco",
     en: "Transfer on a Bronco",
   }),
   p_: versify(Copy.text({
-    es: `43|Si pagas por llamar a sus caballos,
-      en islas con las casas de herradura,
-      saliendo de las casas de su palo
+    es: `43|Se paga por llamar a sus caballos
+      en islas con las casas de herradura.
+      Contempla que saliendo del establo
       cabalgan por los montes y llanuras.
-      Entonces, si te alcanzan cabalgando,
-      trasládate al lugar que se te ocurra.
-      Si eliges el subsuelo, es sin cruzarlo;
-      te llevan a sus cuevas, o te buscan.`,
+      Y es solo si te alcanzan cabalgando
+      que viajas al lugar que se te ocurra.
+      Te llevan al subsuelo sin cruzarlo
+      o en cuevas de salida te procuran.`,
     en: `39.5|Pay to holler for a horse,
       on the islands where they're found.
       They will reach you from their source—
@@ -173,9 +173,9 @@ const frontierSections = [{
   }),
   p: versify(Copy.text({
     es: `13|Si dejas tus bellotas en la mesa,
-      se añaden a la <i>pila sobrecargo</i>:
-      su número de puntos, que incrementa,
-      se suma al resultado de los dados.
+      se añaden a la <i>pila sobrecargo</i>.
+      La suma de sus puntos se incrementa
+      y añade al resultado de los dados.
       En cuanto sobrepasa la docena,
       la pila se descarta de inmediato.`,
       /* La marca de bellotas es la obrera,

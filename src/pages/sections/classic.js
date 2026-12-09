@@ -31,8 +31,8 @@ const classicSections = [{
       también al adquirir a la nobleza.
       Se aceptan en el pago de los triángulos
       y rombos al cambiar de carretera.
-      Mas úsalas con palos de los clásicos,
-      sumándose al valor de lo que ofrezcas.`,
+      Descártalas con palos de los clásicos,
+      sumadas al valor de lo que ofrezcas.`,
       `30,73,121|Añades un conejo con sus piezas;
       y flores sin sus nobles a la mesa.`,
       `48.5|En parques con caminos paralelos,
@@ -40,7 +40,7 @@ const classicSections = [{
       Los pagas por cruzar en el momento, 
       o acampas y te ahorras el traslado.
       Si juegas con las crías del terreno,
-      despiertas a su madre en un llamado.`
+      trasladas a su madre en un llamado.`
     ],
     en: [
       /*`7|Fleurs are classic suits' replacements,
@@ -55,7 +55,7 @@ const classicSections = [{
       fighting spades, or heart engagements,
       diamond trades, or clover towers.
       They may supplement your payments—
-      don't pay only with these flowers.`,
+      never pay with only flowers.`,
       `30,71,112|There're no royals in this style;
       just a rabbit and more tiles.`,
       `48|Trailway hexes are laid out,
@@ -68,7 +68,7 @@ const classicSections = [{
   })),
   h4_fleurs_0: Copy.text({
     es: "Traslado feroz",
-    en: "Transfer through the Wild",
+    en: "Transfert Sauvage",
   }),
   p_: versify(Copy.text({
     es: `95|Si pagas a la fiera o sus lobeznos,
@@ -103,9 +103,9 @@ const classicSections = [{
       igual que las demás de la nobleza.
       Las usas al viajar con sus corceles,
       y nunca al reclamar la Ciudadela.`,
-      `42.5|En todos sus caminos de corceles,
-      cualquiera de sus nobles en tu mano,
-      permite que cabalgues si lo quieres,
+      `42.5|En todos los caminos de corceles,
+      te esperan con un noble revelado.
+      Permiten que cabalgues si lo quieres,
       brindándote de gratis su traslado.`,
     ],
     en: [`3.5|Four more royals add their tiles,
@@ -164,11 +164,11 @@ const classicSections = [{
       y el otro, de la unión naturalista.`,
       `44|Las casas te permiten trasladarte
       si pagas por los medios ilustrados.
-      El vuelo de sus torres, si hay restante,
-      se paga con cualquiera de sus palos.`,
+      Los vuelos que requieran un restante
+      se pagan con cualquiera de sus palos.`,
       `65|La Jota del sector materialista
       te vende lo que quieras por diamantes.
-      En la otra te reponen, de la pila,
+      Y la otra te reponen de la pila
       las cartas de tu mano que descartes.`,
     ],
     en: [`6.5|Two new rabbits bring their styles,

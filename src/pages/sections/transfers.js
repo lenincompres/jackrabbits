@@ -18,8 +18,8 @@ const transferSections = [{
       Incluso las montañas por debajo,
       se cruzan con sus túneles gratuitos.
       Se pagan solamente los traslados,
-      marcados a mitad de los polígonos;
-      el <a onclick="popUp('price')"><b>precio</b></a> es el fijado por los dados
+      marcados a mitad de los polígonos.
+      El <a onclick="popUp('price')"><b>precio</b></a> es el fijado por los dados
       y pagas con las cartas de sus símbolos.`,
     en: `4.5|If you venture on the paths, 
       you'll move freely on your round.
@@ -36,8 +36,8 @@ const transferSections = [{
   }),
   p_: versify(Copy.text({
     es: `28.5|Los bosques, las montañas y los ríos,
-      que encuentras con sus símbolos abajo,
-      permiten que te cambies de camino
+      se encuentran con sus símbolos abajo.
+      Permiten que te cambies de camino
       cruzando por el centro en un atajo.
        <a onclick="popUp('price')">Si pagas</a> con cualquiera de los símbolos,
       te cambias del camino que te trajo.`,
@@ -53,8 +53,8 @@ const transferSections = [{
   }),
 }, {
   h4: Copy.text({
-    es: classifyChars("Vía mercaderes",  "spades", "diamonds"),
-    en: classifyChars("Via Merchants",  "spades", "diamonds"),
+    es: classifyChars("Desde mercaderes",  "spades", "diamonds"),
+    en: classifyChars("From Merchants",  "spades", "diamonds"),
   }),
   p: versify(Copy.text({
     es: `55.5|<a onclick="popUp('price')">Si pagas</a> en los cruces triangulares, 
@@ -98,7 +98,7 @@ const transferSections = [{
   }),
 }, {
   h4: Copy.text({
-    es: classifyChars("A través de madrigueras",  "clubs", "diamonds"),
+    es: classifyChars("Por madrigueras",  "clubs", "diamonds"),
     en: classifyChars("Down Rabbit holes",  "clubs", "diamonds"),
   }),
   p: versify(Copy.text({
@@ -106,7 +106,7 @@ const transferSections = [{
       alcanza la que quieras de inmediato.
       Si quieres ahorrarte lo que cuesta,
       descansa en el <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> por un rato.
-      De allí la travesía se renueva,
+      De allí la <b>travesía</b> se renueva,
       saliendo por la cueva de tu agrado.`,
     en: `92|<a onclick="popUp('price')">Pay</a> to travel cave to cave, 
       use this trick to hop around. 

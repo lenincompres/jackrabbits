@@ -12,7 +12,7 @@ const fullPage = {
         es: "Palos Clásicos",
         en: "Classic Suits",
       })),
-      h3: Copy.text({
+      h2: Copy.text({
         en: "Powers of the realm",
         es: "Poderes del reino",
       }),
