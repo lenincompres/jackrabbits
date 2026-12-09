@@ -62,8 +62,8 @@ const transferSections = [{
       Por tierra galopando sin pararte,
       moviéndote a la pieza que prefieras;
       por agua navegando por los mares
-      y arribas por alguna carretera
-      si zarpas de cualquiera de sus calles
+      y arribas por alguna carretera.
+      Mas zarpas de cualquiera de sus calles
       que linde con un lado a las afueras. 
       Los cruces te trasladan al instante,
       partiendo tras el pago que les dieras.`,
@@ -129,9 +129,9 @@ const transferSections = [{
       cayendo de un camino a las orillas.
       Olvida el <b>incremento</b> si lo hicieras
       y acaba con el turno a la deriva.
-      Mantén la <b>lotería</b> en las afueras,
-      y en vez de ejecutar la <b>travesía</b>,
-      te mueves al <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> en el que esperas
+      Mantén la <b>lotería</b> en las afueras
+      y vuelve al efectuar la <b>travesía</b>,
+      Te mueves al <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> en el que esperas
       y eliges a la vuelta la salida.`,
     en: `118|You may venture off the board,
       on a road that leads outbound.

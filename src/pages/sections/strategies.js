@@ -99,7 +99,7 @@ const strategySections = [{
       they’re not fit to cast a stone.`,
       `41|Anyone who vets your cards
       must be first to show their own.
-      Even standing far apart:
+      Even standing far apart—
       let the proof they're blest be known.
       If you prove at least six hearts, 
       they'll discard the hearts they've shown.
@@ -150,9 +150,9 @@ const strategySections = [{
       towers let you ride the skies.
       Name a tower as a goal,
       if it beats the dice or ties. 
-      Or you’ll miss the board and fall—
+      Crash off-board if short at all—
       play the <b>lottery</b> likewise.
-      Off the board or standing tall,
+      Be the <b>journey</b> flight or fall,
       tumblers keep the card that tries.`,
       `46|Make your flight and don’t fall off,
       if you pay to reach the dice. 

@@ -170,8 +170,8 @@ LightBox.add(new Pager({
       Escoges los valores de tus <b>a</b>es,
       por <b>11</b> o por un <b>1</b> los aceptan.
       Las cartas de nobleza que descartes
-      te valen por un <b>10</b> si las entregas;
-      y a parte de a la corte regresarse,
+      te valen por un <b>10</b> si las liberas.
+      Y a parte de a la corte regresarse,
       saldrá tu zanahoria de sus piezas.
       */
       ],
@@ -196,7 +196,7 @@ LightBox.add(new Pager({
       Count each <b>a</b>ce as you intend:
       as <b>11</b> or as <b>1</b>.
       Royals may be spent as <b>10</b>—
-      put them back where they began.
+      back to court where they’d begun.
       */
       ]
     })),
