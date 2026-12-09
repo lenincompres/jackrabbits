@@ -14,16 +14,16 @@ const strategySections = [{
   }),
   img: new MediaFigure("diamonds"),
   h4_diamonds: Copy.text({
-    es: "Covertir en oro",
+    es: "Convertir en oro",
     en: "Trade in gold",
   }),
   p: versify(Copy.text({
     es: `14.5|Los centros con las flechas de intercambio
-      te ofrecen sus artículos en venta:
-      los puntos de sus palos descartados
-      que allí por tus diamantes se canjean,
-      o aceptan de cualquiera de los palos
-      si el símbolo es marcado con la estrella.`,
+      te ofrecen sus artículos en venta.
+      Los puntos de sus palos descartados
+      allí por tus diamantes se canjean.
+      O aceptan de cualquiera de los palos
+      si el símbolo se marca con la estrella.`,
     en: `9|All spent cards are being sold, 
       every <b>J</b>ack will sell its suit.
       Browse the lot their houses hold,
@@ -124,15 +124,15 @@ const strategySections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `11|Si muestras en la torre un pasaporte,
-      un trébol al lanzar la <b>lotería</b>,
-      tendrás la <b>travesía</b> por las torres
+      `11|Presentas en la torre un pasaporte,
+      un trébol al lanzar la <b>lotería</b>.
+      Tendrás la <b>travesía</b> por las torres
       si no lo sobrepasa lo que tiras.
       Igual el pasaporte lo recoges
       y el premio si un acierto se confirma.`,
       `36|Si el tiro sobrepasa lo que expones,
-      te vas a desterrar en las orillas;
-      o pagas el <i>restante</i> que le sobre,
+      te vas a desterrar en las orillas.
+      O pagas el <i>restante</i> que le sobre,
       logrando completar la <b>travesía</b>.
       Se cubre el resultado que te cobren
       con palos de la torre de partida.
@@ -183,17 +183,17 @@ const strategySections = [{
       `11.5|Asalta en un combate sin empates
       a quien en el hexágono descansa.
       Se lucha superando los ataques,
-      sumándose las picas descartadas,
-      y cuando se terminen los avances,
+      sumándose las picas descartadas.
+      Y cuando se terminen los avances,
       destierra a la persona derrotada.`,
       `37|Si ganas el combate que empezaste,
-      procedes al asalto de sus cartas:
-      le robas la primera que arrebates,
+      procedes al asalto de sus cartas.
+      Le robas la primera que arrebates,
       a ciegas deberás seleccionarla.
       Te toca el <b>incremento</b> y que la marques,
-      si robas y la carta es de monarca;
-      también elegirás la que descartes
-      si acaso la que robas es tu cuarta.`,
+      si robas y la carta es de monarca.
+      También elegirás la que descartes
+      si acaso de las nobles es tu cuarta.`,
     ],
     en: [
       `14.5|You may steal a card at random,
