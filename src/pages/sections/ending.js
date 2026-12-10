@@ -13,7 +13,7 @@ const endingSection = {
       si aquí a la <i>Ciudadela</i> te regresas. 
       Te luces con las cartas del concejo: 
       tus tres representantes de nobleza.`,
-      en: `109.5|Reach this <i>Citadel</i> again, 
+      en: `109.5|Reach the <i>Citadel</i> again, 
       with three royal cards in hand.
       Be the first to seal the reign,
       hailed as champion of the land.`,
@@ -26,7 +26,7 @@ const endingSection = {
     }),
     Copy.text({
       es: `123.5|Tan pronto se repartan los conejos,
-      consulta al colectivo de la mesa.
+      preséntale los retos a la mesa.
       Que escoja de lo simple a lo complejo
       la clase de final que le interesa:`,
       en: `124.5|But before the quest may start, 
@@ -41,7 +41,7 @@ const endingSection = {
     }),
     li: versify(Copy.text({
       es: [
-        `<b>sencillo</b>: con reales cualesquiera;`, // .Ṡ.
+        `<b>Sencillo</b>: con reales cualesquiera;`, // .Ṡ.
         `<b>diverso</b>: que varíen en su palo;`, // .Ḋ.
         `<b>monárquico</b>: distintas en su letra;`, // KɈQ
         `<b>monárquico</b> y <b>diverso</b> combinado;`,
@@ -49,7 +49,7 @@ const endingSection = {
         que al fin es desafiante de lograrlo.`,
       ],
       en: [
-        `<b>simple</b>: any royal cards.`, // .Ṡ.
+        `<b>Simple</b>: any royal cards.`, // .Ṡ.
         `Or <b>diverse</b>: three different suits.`, // .Ḋ.
         `Or <b>monarchic</b>: <b>k</b>ing, <b>q</b>ueen, <b>j</b>ack.`, // KɈQ
         `Or <b>diverse</b>-<b>monarchic</b> too.`,

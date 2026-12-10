@@ -110,7 +110,7 @@ const expansionPage = {
         en: `Each includes unique conditions;
           pieces, tokens, cards or missions.`,
         es: `Incluyen diferentes condiciones.
-          Consula sus detalles o misiones.`,
+          Consulta sus detalles o misiones.`,
       })),
     },
     section: classicSections,

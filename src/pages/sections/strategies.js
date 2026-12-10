@@ -76,7 +76,7 @@ const strategySections = [{
       Te expulsan al destierro si te retan
       y niegas que la mesa se cerciore.`,
       `37.5|Mas antes de mostrar tus pertenencias,
-      enfrengas a cualquiera que se opone.
+      enfrentas a cualquiera que se opone.
       Que muestre de primero por su cuenta
       que cumple con las mismas condiciones.
       Pues pierde lo mostrado y se destierra
