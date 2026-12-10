@@ -69,13 +69,13 @@ const strategySections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `9.5|Anúnciate en la entrada de las reinas,
+      `8|Anúnciate en la entrada de las reinas,
       permite que la mesa se cuestione.
       Te esperan con su carta de nobleza
       o un mínimo de seis en corazones.
       Te expulsan al destierro si te retan
       y niegas que la mesa se cerciore.`,
-      `38.5|Mas antes de mostrar tus pertenencias,
+      `37.5|Mas antes de mostrar tus pertenencias,
       cuestionas a cualquiera que se opone.
       Que muestre de primero por su cuenta
       que cumple con las mismas condiciones.
@@ -124,13 +124,13 @@ const strategySections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `11|Presentas en la torre un pasaporte,
+      `8.5|Presentas en la torre un pasaporte,
       un trébol al lanzar la <b>lotería</b>.
       Tendrás la <b>travesía</b> por las torres
       si no lo sobrepasa lo que tiras.
       Igual el pasaporte lo recoges
       y el premio si un acierto se confirma.`,
-      `36|Si el tiro sobrepasa lo que expones,
+      `32.5|Si el tiro sobrepasa lo que expones,
       te vas a desterrar en las orillas.
       O pagas el <i>restante</i> que le sobre,
       logrando completar la <b>travesía</b>.
@@ -139,10 +139,9 @@ const strategySections = [{
       Si el símbolo es de tréboles entonces,
       tu propio pasaporte serviría.`
       /*
-      visita hexagonales exteriores
       visitas un destino en exteriores
       ...
-      Si es trébol el monarca de la torre, 
+      Si el trébol es el palo de la torre, 
       */
     ],
     en: [

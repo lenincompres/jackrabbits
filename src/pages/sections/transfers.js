@@ -13,7 +13,7 @@ const transferSections = [{
     en: "Transfers",
   }),
   p: versify(Copy.text({
-    es: `6|Es gratis desplazarte a los hexágonos
+    es: `2.5|Es gratis desplazarte a los hexágonos
       si sigues por los vínculos continuos.
       Incluso las montañas por debajo,
       se cruzan con sus túneles gratuitos.
@@ -35,7 +35,7 @@ const transferSections = [{
     en: classifyChars("Across Trailways", "clubs", "spades", " hearts"),
   }),
   p_: versify(Copy.text({
-    es: `28.5|Los bosques, las montañas y los ríos,
+    es: `25|Los bosques, las montañas y los ríos,
       se encuentran con sus símbolos abajo.
       Permiten que te cambies de camino
       cruzando por el centro en un atajo.
@@ -57,14 +57,14 @@ const transferSections = [{
     en: classifyChars("From Merchants",  "spades", "diamonds"),
   }),
   p: versify(Copy.text({
-    es: `55.5|<a onclick="popUp('price')">Si pagas</a> en los cruces triangulares, 
+    es: `52|<a onclick="popUp('price')">Si pagas</a> en los cruces triangulares, 
       trasládate por aguas o por tierras.
       Por tierra galopando sin pararte,
-      moviéndote a la pieza que prefieras;
-      por agua navegando por los mares
+      moviéndote a la pieza que prefieras.
+      Por agua navegando por los mares
       y arribas por alguna carretera.
-      Mas zarpas de cualquiera de sus calles
-      que linde con un lado a las afueras. 
+      Se zarpa solamente de su calle
+      si linda con un lado a las afueras.
       Los cruces te trasladan al instante,
       partiendo tras el pago que les dieras.`,
     en: `52|Stationed where the road is forked,
@@ -84,7 +84,7 @@ const transferSections = [{
       en: classifyChars("With Jokers",  "hearts", "diamonds"),
     }),
   }, Copy.text({
-    es: `83.5|Un jóker se te otorga de pasaje,
+    es: `80|Un jóker se te otorga de pasaje,
        <a onclick="popUp('price')">si pagas</a> al pasar por las tabernas.
       Lo sueltas de tu mano al trasladarte,
       moviéndote en el turno que lo quieras.`,
@@ -102,12 +102,12 @@ const transferSections = [{
     en: classifyChars("Down Rabbit holes",  "clubs", "diamonds"),
   }),
   p: versify(Copy.text({
-    es: `103.5|<a onclick="popUp('price')">Si pagas</a> en la entrada de las cuevas,
+    es: `100|<a onclick="popUp('price')">Si pagas</a> en la entrada de las cuevas,
       alcanza la que quieras de inmediato.
       Si quieres ahorrarte lo que cuesta,
       descansa en el <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> por un rato.
-      De allí la <b>travesía</b> se renueva,
-      saliendo por la cueva de tu agrado.`,
+      De allí la <b>travesía</b> se renuevas,
+      te saca por la cueva de tu agrado.`,
     en: `92|<a onclick="popUp('price')">Pay</a> to travel cave to cave, 
       use this trick to hop around. 
       But if you prefer to save, 
@@ -125,13 +125,13 @@ const transferSections = [{
     })
   },
   p_: versify(Copy.text({
-    es: `130|Se pueden alcanzar las madrigueras
+    es: `126.5|Se pueden alcanzar las madrigueras
       cayendo de un camino a las orillas.
       Olvida el <b>incremento</b> si lo hicieras
       y acaba con el turno a la deriva.
       Mantén la <b>lotería</b> en las afueras
-      y vuelve al efectuar la <b>travesía</b>,
-      Te mueves al <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> en el que esperas
+      de donde partirá la <b>travesía</b>.
+      Te metespdate al <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> en el que esperas
       y eliges a la vuelta la salida.`,
     en: `118|You may venture off the board,
       on a road that leads outbound.

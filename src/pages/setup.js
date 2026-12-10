@@ -70,9 +70,9 @@ const setupPage = {
       },
       p: versify(
         Copy.text({
-          es: [`49.5|Después de que el tablero se termina
-          y estén establecidos los lugares,`,
-          `62.5,99,138|la <i>corte</i> se separa bocarriba
+          es: [`49.5|Al lado del tablero que terminas
+          preparas el espacio de los naipes.`,
+          `62.5,99,133|La <i>corte</i> se separa bocarriba
           con cartas de los <i>jókers</i> y <i>reales</i>:
           las dos de comodines exclusivas
           y doce que contienen personajes.`],
@@ -89,9 +89,9 @@ const setupPage = {
           height: '9em',
         }),
         Copy.text({
-          es: `78.5|En cuanto a las que restan en la <i>pila</i>,
-          los <i>palos numerales</i> y los <i>ases</i>,
-          después de barajarlas y reunirlas,
+          es: `78.5|Recoge las que restan en la <i>pila</i>,
+          los <i>palos numerales</i> y los <i>ases</i>.
+          Después de barajarlas y reunirlas,
           del mazo bocabajo las repartes.
           Entrégales las <i>manos</i> de partida,
           secretas y de a tres por concursante.
@@ -111,7 +111,7 @@ const setupPage = {
       }),
       p: versify(
         Copy.text({
-          es: `114.5|Asigna a las personas un conejo,
+          es: `109.5|Asigna a las personas un conejo,
           y allí en la <a class="pop" onclick="popUp('citadel', event)"><i>Ciudadela</i></a> los colocan.
           Les das las zanahorias de su juego,
           las tres de los colores que les tocan.`,
@@ -124,7 +124,7 @@ const setupPage = {
           height: '7.5em',
         }),
         Copy.text({
-          es: `125|Escoge el <a class="pop" onclick="popUp('endings', event)"><b>objetivo</b></a> del castillo,
+          es: `120|Escoge el <a class="pop" onclick="popUp('endings', event)"><b>objetivo</b></a> del castillo,
           que listan al principio de las reglas.
           A menos que se trate del sencillo,
           su sello se pondrá en la Ciudadela.`,
@@ -141,7 +141,7 @@ const setupPage = {
           height: '3em',
         }),
         Copy.text({
-          es: `154|Elige a la persona que comienza
+          es: `143.5|Elige a la persona que comienza
           y el orden de los turnos que le siguen.
           Me importa en lo absoluto tu sistema,
           que lo hagas al azar o lo designes.`,

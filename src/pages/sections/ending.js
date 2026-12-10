@@ -9,9 +9,9 @@ const endingSection = {
   }),
   p: versify(
     Copy.text({
-      es: `107.5|Serás protagonista del festejo 
-      si aquí a la <i>Ciudadela</i> te regresas, 
-      cargando con las cartas del concejo: 
+      es: `110.5|Serás protagonista del festejo 
+      si aquí a la <i>Ciudadela</i> te regresas. 
+      Preséntate con cartas del concejo: 
       tus tres representantes de nobleza.`,
       en: `109.5|Reach this <i>Citadel</i> again, 
       with three royal cards in hand.
@@ -25,9 +25,9 @@ const endingSection = {
       },
     }),
     Copy.text({
-      es: `121|Tan pronto se repartan los conejos,
-      que escoja el colectivo de la mesa,
-      listado de lo simple a lo complejo,
+      es: `123.5|Tan pronto se repartan los conejos,
+      consulta al colectivo de la mesa.
+      Que escoja de lo simple a lo complejo
       la clase de final que le interesa:`,
       en: `124.5|But before the quest may start, 
       choose a challenge for the mission.
@@ -36,7 +36,7 @@ const endingSection = {
     })),
   ul_exception: {
     dataOn: Copy.text({
-      es: "28,80,136",
+      es: "31,83,138",
       en: "34,85,138",
     }),
     li: versify(Copy.text({

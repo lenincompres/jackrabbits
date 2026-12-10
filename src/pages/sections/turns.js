@@ -14,9 +14,9 @@ const turnSections = [{
     es: [
       `3.5|Tu turno empezará con un presente,
       rifado de la pila tras los dados.
-      Si un dado, con valor independiente,
-      coincide con un número en tus manos,
-      demuestra con la carta pertinente
+      Reclámalo si un dado, independiente,
+      coincide con un número en tus manos.
+      Demuestra con la carta pertinente
       que ganas la que rifan de regalo.`,
       `22.5|El límite de cartas es de nueve. 
       Discúlpate y descarta el excedente.`,

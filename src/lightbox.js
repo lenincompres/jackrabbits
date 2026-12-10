@@ -157,7 +157,7 @@ LightBox.add(new Pager({
       Se pierde el sobrepago si te pasas;
       los símbolos se pueden combinar.
       En cuanto a las reales o monarcas,
-      mantienen su valor original.`,
+      su precio se mantiene sin cambiar.`,
         `Las cartas se <i>descartan</i> al usarse,
       dejándolas a un lado de la mesa.
       Es <b>1</b> lo que cuentas por los ases,
@@ -168,7 +168,7 @@ LightBox.add(new Pager({
       regrésala a la corte en la que empieza.`
       /*
       Escoges los valores de tus <b>a</b>es,
-      por <b>11</b> o por un <b>1</b> los aceptan.
+      por <b>1</b> o por un <b>11</b> los aceptan.
       Las cartas de nobleza que descartes
       te valen por un <b>10</b> si las liberas.
       Y a parte de a la corte regresarse,
