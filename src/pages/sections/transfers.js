@@ -104,7 +104,7 @@ const transferSections = [{
   p: versify(Copy.text({
     es: `100|<a onclick="popUp('price')">Si pagas</a> en la entrada de las cuevas,
       alcanza la que quieras de inmediato.
-      Si quieres ahorrarte lo que cuesta,
+      Si quieres evitarte lo que cuesta,
       descansa en el <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> por un rato.
       De allí la <b>travesía</b> que renuevas,
       te saca por la cueva de tu agrado.`,
