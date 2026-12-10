@@ -89,7 +89,7 @@ export class RoyalTrio extends HTMLElement {
           },
           b: {
             marginTop: "-0.15em",
-            text: this._state.as(s => s < 2 ? "♔" : ["K", "Q", "J"][i]),
+            html: this._state.as(s => s < 2 ? "<small>x</small>" : ["K", "Q", "J"][i]),
           },
         }
       })),
