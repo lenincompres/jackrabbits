@@ -129,9 +129,9 @@ const transferSections = [{
       cayendo de un camino a las orillas.
       Olvida el <b>incremento</b> si lo hicieras
       y acaba con el turno a la deriva.
-      Mantén la <b>lotería</b> en las afueras
+      Mantén la <b>lotería</b> en las afueras, 
       de donde partirá la <b>travesía</b>.
-      Te metespdate al <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> en el que esperas
+      Te metes al <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> en el que esperas
       y eliges a la vuelta la salida.`,
     en: `118|You may venture off the board,
       on a road that leads outbound.
