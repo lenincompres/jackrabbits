@@ -42,7 +42,7 @@ const endingSection = {
     li: versify(Copy.text({
       es: [
         `<b>sencillo</b>: con reales cualesquiera;`, // .Ṡ.
-        `<b>diverso</b>: si varían en su palo;`, // .Ḋ.
+        `<b>diverso</b>: que varíen en su palo;`, // .Ḋ.
         `<b>monárquico</b>: distintas en su letra;`, // KɈQ
         `<b>monárquico</b> y <b>diverso</b> combinado;`,
         `<b>tribal</b>: con las de palo que concuerda, 
