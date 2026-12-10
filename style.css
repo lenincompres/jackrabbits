@@ -580,6 +580,10 @@ p {
   margin: 0.4rem auto 0.6rem;
 }
 
+.handSection h3:first-child {
+  margin-top: 0;
+}
+
 .handSection p:last-child {
   margin-bottom: 0;
 }
@@ -1326,7 +1330,7 @@ h4 {
   flex-direction: column;
   justify-content: flex-start;
   width: 21.5rem;
-  margin: 0.5rem 0.17rem;
+  margin: 0.7rem 0.17rem 0.5rem;
   padding: 2rem 0.6rem;
   border-radius: 0.5rem;
   -webkit-border-radius: 0.5rem;

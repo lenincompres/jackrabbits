@@ -106,7 +106,7 @@ const frontierSections = [{
       paying what the dice require.
       Also when you’re off-board bound,
       save your turn if you desire.
-      Pay to transfer farther down—
+      Spend as flares to transfer down—
       to this underground campfire.`,
   })),
 }, {
