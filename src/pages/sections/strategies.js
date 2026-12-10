@@ -8,11 +8,11 @@ import Song from "../../elements/Song.js";
 
 const strategySections = [{
   style: suitStyle(Card.SUIT.D),
-  h3_diamonds: Copy.text({
-    es: "Diamantes <small>(Oros)</small>",
-    en: "Diamonds <small>(Gold)</small>",
-  }),
   img: new MediaFigure("diamonds"),
+  h3_diamonds: Copy.text({
+    es: "Diamantes",
+    en: "Diamonds",
+  }),
   h4_diamonds: Copy.text({
     es: "Convertir en oro",
     en: "Trade in gold",
@@ -58,11 +58,11 @@ const strategySections = [{
   })),
 }, {
   style: suitStyle(Card.SUIT.H),
-  h3_hearts: Copy.text({
-    es: "Corazones <small>(Copas)</small>",
-    en: "Hearts <small>(Cups)</small>",
-  }),
   img: new MediaFigure("hearts"),
+  h3_hearts: Copy.text({
+    es: "Corazones",
+    en: "Hearts",
+  }),
   h4_hearts: Copy.text({
     es: "Probar tu nobleza",
     en: "Prove Your Nobility",
@@ -113,11 +113,11 @@ const strategySections = [{
   })),
 }, {
   style: suitStyle(Card.SUIT.C),
-  h3_clubs: Copy.text({
-    es: "Tréboles <small>(Bastos)</small>",
-    en: "Clovers <small>(Clubs)</small>",
-  }),
   img: new MediaFigure("clubs"),
+  h3_clubs: Copy.text({
+    es: "Tréboles",
+    en: "Clovers",
+  }),
   h4_clubs: Copy.text({
     es: "Alzar el vuelo",
     en: "Dare to fly",
@@ -168,11 +168,11 @@ const strategySections = [{
   })),
 }, {
   style: suitStyle(Card.SUIT.S),
-  h3_spades: Copy.text({
-    es: "Picas <small>(Espadas)</small>",
-    en: "Spades <small>(Swords)</small>",
-  }),
   img: new MediaFigure("spades"),
+  h3_spades: Copy.text({
+    es: "Picas",
+    en: "Spades",
+  }),
   h4_spades: Copy.text({
     es: "Tomar las armas",
     en: "Take Up Arms",

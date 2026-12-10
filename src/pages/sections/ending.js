@@ -53,7 +53,7 @@ const endingSection = {
         `Or <b>diverse</b>: three different suits.`, // .Ḋ.
         `Or <b>monarchic</b>: <b>k</b>ing, <b>q</b>ueen, <b>j</b>ack.`, // KɈQ
         `Or <b>diverse</b>-<b>monarchic</b> too.`,
-        `Or a daring <b>tribal</b> match:
+        `Or the daring <b>tribal</b> match:
         that’s the all-one-suit pursuit.`,
       ]
     })),

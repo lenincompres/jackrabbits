@@ -9,11 +9,11 @@ import Song from "../../elements/Song.js";
 
 const frontierSections = [{
   style: suitStyle(CardExpanded.SUIT.FS),
+  img: new MediaFigure("shields"),
   h3_shields: Copy.text({
     es: "Escudos",
     en: "Shields",
   }),
-  img: new MediaFigure("shields"),
   h4_shields: Copy.text({
     es: "Cerrar las puertas",
     en: "Seal the gates",
@@ -60,11 +60,11 @@ const frontierSections = [{
   })),
 }, {
   style: suitStyle(CardExpanded.SUIT.FT),
+  img: new MediaFigure("torches"),
   h3_torches: Copy.text({
     es: "Antorchas",
     en: "Torches",
   }),
-  img: new MediaFigure("torches"),
   h4_torches: Copy.text({
     es: "Despejar el área",
     en: "Clear the area",
@@ -111,11 +111,11 @@ const frontierSections = [{
   })),
 }, {
   style: suitStyle(CardExpanded.SUIT.FH),
+  img: new MediaFigure("horseshoes"),
   h3_horseshoes: Copy.text({
     es: "Herraduras",
     en: "Horseshoes",
   }),
-  img: new MediaFigure("horseshoes"),
   h4_horseshoes: Copy.text({
     es: "Mover la mercancía",
     en: "Get the Goods",
@@ -162,11 +162,11 @@ const frontierSections = [{
   })),
 }, {
   style: suitStyle(CardExpanded.SUIT.FA),
+  img: new MediaFigure("acorns"),
   h3_acorns: Copy.text({
     es: "Bellotas",
     en: "Acorns",
   }),
-  img: new MediaFigure("acorns"),
   h4_acorns: Copy.text({
     es: "Cargar los dados",
     en: "Load the dice",

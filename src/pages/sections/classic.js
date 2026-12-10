@@ -9,11 +9,11 @@ import Song from "../../elements/Song.js";
 
 const classicSections = [{
   style: suitStyle(CardExpanded.SUIT.F),
-  h3_fleurs: Copy.text({
-    es: "+ Flores",
-    en: "+ Fleurs <small>(Flowers)</small>",
-  }),
   img: new MediaFigure("fleurs"),
+  h3_fleurs: Copy.text({
+    es: "Flores",
+    en: "Fleurs",
+  }),
   h4_fleurs: Copy.text({
     es: "Hacer cumplidos",
     en: "Pay a Complément",
@@ -87,8 +87,8 @@ const classicSections = [{
 }, {
   style: suitStyle(CardExpanded.SUIT.T),
   h3_land: Copy.text({
-    es: "+ Corceles",
-    en: "+ Cavaliers",
+    es: "Corceles",
+    en: "Cavaliers",
   }),
   p: versify(Copy.text({
     es: [`1.5|Las nuevas estaciones de jinetes 
@@ -128,8 +128,8 @@ const classicSections = [{
   })),
   div_note_footnote: {
     h4: Copy.text({
-      es: "+ Puesto Corrupto",
-      en: "+ Spoiled Royal",
+      es: "Puesto Corrupto",
+      en: "Spoiled Royal",
     }),
     p: versify(Copy.text({
       es: `El hongo lo colocas al comienzo
@@ -149,8 +149,8 @@ const classicSections = [{
 }, {
   style: suitStyle(CardExpanded.SUIT.A),
   h3_sea: Copy.text({
-    es: "+ Enlaces",
-    en: "+ Liaisons",
+    es: "Enlaces",
+    en: "Liaisons",
   }),
   p: versify(Copy.text({
     es: [
@@ -198,8 +198,8 @@ const classicSections = [{
         Leave it open to the tide.`,
     })),
     h4: Copy.text({
-      es: "+ Comodín cañonero",
-      en: "+ Cannonball Joker",
+      es: "Comodín cañonero",
+      en: "Cannonball Joker",
     }),
     p_: versify(Copy.text({
       es: `El joker cañonero disponible
@@ -215,8 +215,8 @@ const classicSections = [{
 }, {
   style: suitStyle(CardExpanded.SUIT.W),
   h3_port: Copy.text({
-    es: "+ Andares",
-    en: "+ Allures",
+    es: "Andares",
+    en: "Allures",
   }),
   //img: new MediaFigure("allies,
   p: versify(Copy.text({

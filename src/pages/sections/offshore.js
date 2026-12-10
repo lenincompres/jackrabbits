@@ -9,11 +9,11 @@ import Song from "../../elements/Song.js";
 
 const offshoreSections = [{
   style: suitStyle(CardExpanded.SUIT.NB),
+  img: new MediaFigure("bells"),
   h3_bells: Copy.text({
     es: "Campanas",
     en: "Bells",
   }),
-  img: new MediaFigure("bells"),
   h4_bells: Copy.text({
     es: "Poner sobre la mesa",
     en: "Put on the table",
@@ -63,11 +63,11 @@ const offshoreSections = [{
   })),
 }, {
   style: suitStyle(CardExpanded.SUIT.NA),
+  img: new MediaFigure("anchors"),
   h3_anchors: Copy.text({
     es: "Anclas",
     en: "Anchors",
   }),
-  img: new MediaFigure("anchors"),
   h4_anchors: Copy.text({
     es: "Llevar un lastre",
     en: "Weigh them down",
@@ -114,11 +114,11 @@ const offshoreSections = [{
   })),
 }, {
   style: suitStyle(CardExpanded.SUIT.NS),
+  img: new MediaFigure("shells"),
   h3_shells: Copy.text({
     es: "Conchas",
     en: "Shells",
   }),
-  img: new MediaFigure("shells"),
   h4_shells: Copy.text({
     es: "Echar al mar",
     en: "Cast to the deep",
@@ -165,11 +165,11 @@ const offshoreSections = [{
   })),
 }, {
   style: suitStyle(CardExpanded.SUIT.NI),
+  img: new MediaFigure("icicles"),
   h3_icicles: Copy.text({
     es: "Carámbanos",
     en: "Icicles",
   }),
-  img: new MediaFigure("icicles"),
   h4_icicles: Copy.text({
     es: "Tocar tierra firme",
     en: "Slide into place",
