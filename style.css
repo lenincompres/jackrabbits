@@ -462,7 +462,8 @@ footer.footnote {
   }
 
   body {
-    max-width: 30rem;
+    max-width: 100%;
+    overflow: visible;
   }
 
   line {
