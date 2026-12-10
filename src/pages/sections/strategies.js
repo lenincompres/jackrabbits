@@ -21,7 +21,7 @@ const strategySections = [{
     es: `14.5|Los centros con las flechas de intercambio
       te ofrecen sus artículos en venta.
       Los puntos de sus palos descartados
-      allí por tus diamantes se canjean.
+      qué allí por tus diamantes se canjean.
       O aceptan de cualquiera de los palos
       si el símbolo se marca con la estrella.`,
     en: `9|All spent cards are being sold, 
