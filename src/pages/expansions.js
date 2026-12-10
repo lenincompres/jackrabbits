@@ -109,8 +109,8 @@ const expansionPage = {
       p: versify(Copy.text({
         en: `Each includes unique conditions;
           pieces, tokens, cards or missions.`,
-        es: `Incluyen diferentes condiciones;
-          ya sea con sus piezas o misiones.`,
+        es: `Incluyen diferentes condiciones.
+          Consula sus detalles o misiones.`,
       })),
     },
     section: classicSections,
