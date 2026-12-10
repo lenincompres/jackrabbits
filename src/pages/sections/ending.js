@@ -11,7 +11,7 @@ const endingSection = {
     Copy.text({
       es: `110.5|Serás protagonista del festejo 
       si aquí a la <i>Ciudadela</i> te regresas. 
-      Preséntate con cartas del concejo: 
+      Te luces con las cartas del concejo: 
       tus tres representantes de nobleza.`,
       en: `109.5|Reach this <i>Citadel</i> again, 
       with three royal cards in hand.
