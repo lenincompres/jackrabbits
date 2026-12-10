@@ -23,7 +23,7 @@ const strategySections = [{
       Los puntos de sus palos descartados
       qué allí por tus diamantes se canjean.
       O aceptan de cualquiera de los palos
-      si el símbolo se marca con la estrella.`,
+      si el símbolo que encuentras es la estrella.`,
     en: `9|All spent cards are being sold, 
       every <b>J</b>ack will sell its suit.
       Browse the lot their houses hold,
