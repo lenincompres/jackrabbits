@@ -49,8 +49,8 @@ const expansionPage = {
       p: versify(Copy.text({
         en: `Suits include their cards and tiles;
           plus a rodent with new styles.`,
-        es: `Sus palos incrementan la nobleza,
-          y añaden un rodente con sus piezas.`,
+        es: `Los palos incrementan la nobleza. 
+          Recibes un rodente con sus piezas.`,
       })),
     },
     section: frontierSections,
@@ -79,8 +79,8 @@ const expansionPage = {
       p: versify(Copy.text({
         en: `Suits include their cards and tiles;
           plus a rodent with new styles.`,
-        es: `Sus palos incrementan la nobleza,
-          y añaden un rodente con sus piezas.`,
+        es: `Los palos incrementan la nobleza.
+          Recibes un rodente con sus piezas.`,
       })),
     },
     section: offshoreSections,
