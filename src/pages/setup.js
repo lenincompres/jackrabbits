@@ -127,7 +127,7 @@ const setupPage = {
           es: `120|Define con la mesa el <a class="pop" onclick="popUp('endings', event)"><b>objetivo</b></a>
           que listan al principio de las reglas.
           Si un círculo resulta ilustrativo,
-          con él distinguirás la Ciudadela.`,
+          su sello se pondrá en la Ciudadela.`,
           en: `95|For <a class="pop" onclick="popUp('endings', event)"><b>objective</b></a> of the game,
           choose the kind of quest you’re on.
           If a circle marks this aim, 

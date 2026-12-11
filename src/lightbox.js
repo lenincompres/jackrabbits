@@ -114,7 +114,7 @@ LightBox.add(new Pager({
       es: `La pieza hexagonal en la que empiezas.
         Aquí regrezarás con la nobleza.`,
       en: `This is where the story starts.
-        Here you'll bring three royal cards.`
+        Bring back here three royal cards.`
     })),
   },
   underground: {
@@ -126,7 +126,7 @@ LightBox.add(new Pager({
     p: versify(Copy.text({
       es: `La pieza hexagonal en la que esperas.
         Es gratis al cruzar las madrigueras.`,
-      en: `Here is where you wait for free.
+      en: `This is where you wait for free.
         Reach the caves without a fee. `,
     })),
   },

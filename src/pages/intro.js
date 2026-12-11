@@ -17,7 +17,7 @@ const introPage = {
       p: versify(Copy.text({
         es: `Domina el material preliminar.
           Después completarás el regular.`,
-        en: `Learn each phase’s role and name. 
+        en: `Learn each section’s role and name. 
           Then attempt the <a href="#full"><b>standard game</b></a>.`,
       })),
     },

@@ -45,7 +45,7 @@ const transferSections = [{
       two roads lie not far apart.
       You may hike between these two,
       cutting through the middle part.
-      <a onclick="popUp('price')">Pay</a> with cards and mind the suits—
+      <a onclick="popUp('price')">Pay with cards</a> and mind the suits—
       note the club, the spade and heart.`,
   })),
   img: new MediaFigure("roads", {
@@ -76,7 +76,7 @@ const transferSections = [{
       Landlocked merchants can’t launch boats,
       since they're not by the seaside.
       Merchants send you from their post,
-      once  you <a onclick="popUp('price')">pay</a> what dice decide.`,
+      once  you <a onclick="popUp('price')">pay what dice decide</a> .`,
   }), {
     tag: "h4",
     html: Copy.text({
@@ -88,8 +88,8 @@ const transferSections = [{
        <a onclick="popUp('price')">si pagas</a> al pasar por las tabernas.
       Lo sueltas de tu mano al trasladarte,
       moviéndote en el turno que lo quieras.`,
-    en: `81|When you <a onclick="popUp('price')">pay</a> the taverns' cost,
-      keep a ride you set aside.
+    en: `81|Taverns let you <a onclick="popUp('price')">pay the cost</a>
+      for a ride you set aside.
       Hold a joker card they host,
       to release and claim their ride.`,
   })),
@@ -108,7 +108,7 @@ const transferSections = [{
       detente en el <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> por un rato.
       De allí la <b>travesía</b> que renuevas
       te saca por la cueva de tu agrado.`,
-    en: `92|<a onclick="popUp('price')">Pay</a> to travel cave to cave, 
+    en: `92|<a onclick="popUp('price')">Pay to travel</a> cave to cave, 
       use this trick to hop around. 
       But if you prefer to save, 
       pay a visit <a class="pop" onclick="popUp('underground', event)"><i>underground</i></a>.
