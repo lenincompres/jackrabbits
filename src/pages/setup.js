@@ -124,9 +124,9 @@ const setupPage = {
           height: '7.5em',
         }),
         Copy.text({
-          es: `120|Escoge el <a class="pop" onclick="popUp('endings', event)"><b>objetivo</b></a> de las cartas,
+          es: `120|Define con la mesa el <a class="pop" onclick="popUp('endings', event)"><b>objetivo</b></a>
           que listan al principio de las reglas.
-          Si alguno de los círculos lo marca, 
+          Si un círculo resulta ilustrativo,
           con él distinguirás la Ciudadela.`,
           /*
           ... democrático
