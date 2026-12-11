@@ -106,8 +106,8 @@ const transferSections = [{
       alcanza la que quieras de inmediato.
       Si quieres evitarte lo que cuesta,
       detente en el <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> por un rato.
-      De allí la <b>travesía</b> que renuevas
-      te saca por la cueva de tu agrado.`,
+      Después la <b>travesía</b> que renuevas
+      y sales por la cueva de tu agrado.`,
     en: `92|<a onclick="popUp('price')">Pay to travel</a> cave to cave, 
       use this trick to hop around. 
       But if you prefer to save, 
