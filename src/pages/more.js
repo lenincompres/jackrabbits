@@ -325,8 +325,8 @@ const morePage = {
             Copy.text({
               es: `Si tienes un mensaje que contarnos,
               escribe y nos pondremos en contacto.`,
-              en: `If you have something to say,
-              please contact us right away.`,
+              en: `Something you would like to say? 
+              Send a message right away.`,
             }),
           ),
         },
