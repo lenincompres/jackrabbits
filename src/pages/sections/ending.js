@@ -9,7 +9,7 @@ const endingSection = {
   }),
   p: versify(
     Copy.text({
-      es: `110.5|Serás protagonista del festejo 
+      es: `109|Serás protagonista del festejo 
       si aquí a la <i>Ciudadela</i> te regresas. 
       Te luces con las cartas del concejo: 
       tus tres representantes de nobleza.`,
@@ -25,7 +25,7 @@ const endingSection = {
       },
     }),
     Copy.text({
-      es: `123.5|Tan pronto se repartan los conejos,
+      es: `122|Tan pronto se repartan los conejos,
       preséntale los retos a la mesa.
       Que escoja de lo simple a lo complejo
       la clase de final que le interesa:`,
@@ -36,7 +36,7 @@ const endingSection = {
     })),
   ul_exception: {
     dataOn: Copy.text({
-      es: "31,83,138",
+      es: "31,82.5,136.5",
       en: "34,85,138",
     }),
     li: versify(Copy.text({

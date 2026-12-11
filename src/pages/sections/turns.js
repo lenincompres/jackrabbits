@@ -24,9 +24,9 @@ const turnSections = [
       coincide con un número en tus manos.
       Demuestra con la carta pertinente
       que ganas la que rifan de regalo.`,
-          `22.5|El límite de cartas es de nueve. 
+          `22|El límite de cartas es de nueve. 
       Discúlpate y descarta el excedente.`,
-          `30.5|Conserva el resultado de los dados. 
+          `30|Conserva el resultado de los dados. 
       Los usas en el <a onclick="popUp('price')"><b>precio</b></a> de traslados.`,
         ],
         en: [
@@ -54,15 +54,15 @@ const turnSections = [
     p: versify(
       Copy.text({
         es: [
-          `38.5|Del sitio hexagonal en el que empiezas,
+          `38|Del sitio hexagonal en el que empiezas,
       escoge si te irás por un camino.
       Señala el recorrido por <a class="pop" onclick="popUp('roadTiles', event)">las piezas</a>
       llevando tu conejo peregrino.
       Termina el movimiento si tropiezas
       con una hexagonal en su destino.`,
-          `57.5|Moverte de la pieza es opcional. 
+          `56.5|Moverte de la pieza es opcional. 
       Depende de tu meta a visitar.`,
-          `65.5|Podrías expandir tus travesías. 
+          `64.5|Podrías expandir tus travesías. 
       Consulta los <a href="#intro/transfers"><b>traslados</b></a> en las vías.`,
         ],
         en: [
@@ -90,15 +90,15 @@ const turnSections = [
     p: versify(
       Copy.text({
         es: [
-          `76|Tu meta es visitar a la nobleza
+          `72.5|Tu meta es visitar a la nobleza
       si nadie se ha apropiado de sus cartas.
       Un mínimo de diez es lo que cuestan,
       pagado con las cartas de sus marcas.
       Se dejan zanahorias en las piezas,
       que indican los conejos que las cargan.`,
-          `95|Es gratis acceder a los hexágonos. 
+          `91|Es gratis acceder a los hexágonos. 
       Procura detenerte visitándolos.`,
-          `103|Conserva lo que adquieras en tu mano. 
+          `99|Conserva lo que adquieras en tu mano. 
       Reclama el <b>incremento</b> de inmediato.`,
         ],
         en: [
@@ -126,15 +126,15 @@ const turnSections = [
     p: versify(
       Copy.text({
         es: [
-          `111|Termina en un hexágono tus vueltas,
-      a menos de que salgas a la orilla.*
+          `107|Termina en un hexágono tus vueltas,
+      a menos de que salgas a la orilla.
       Te toca reclamar tu recompensa:
       la carta que prosigue de la pila.
       Si llegas con la pila ya desierta,
       barajas el descarte y recopilas.`,
-          `130|Respeta lo del límite de cartas. 
+          `126|Respeta lo del límite de cartas. 
       O ignóralo si nadie se percata.`,
-          `138|*Podrías terminar sin incremento. 
+          `133.5|Podrías terminar sin incremento. 
       Revísate el <a href="#intro/off"><b>destierro</b></a> en su segmento.`,
         ],
         en: [

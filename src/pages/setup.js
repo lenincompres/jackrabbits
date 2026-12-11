@@ -45,7 +45,7 @@ const setupPage = {
           onclick: e => popUp("sample"),
         }),
         Copy.text({
-          es: `26|Limítate al ensamble de las tierras
+          es: `25.5|Limítate al ensamble de las tierras
           si juegas con menores de los nueve.
           Que intenten recorrer las carreteras
           llevando los conejos que se mueven.
@@ -72,7 +72,7 @@ const setupPage = {
         Copy.text({
           es: [`49.5|Al lado del tablero que terminas
           preparas el espacio de los naipes.`,
-          `62.5,99,133|La <i>corte</i> se separa bocarriba
+          `62.5,98.5,134|La <i>corte</i> se separa bocarriba
           con cartas de los <i>jókers</i> y <i>reales</i>:
           las dos de comodines exclusivas
           y doce que contienen personajes.`],
@@ -128,10 +128,6 @@ const setupPage = {
           que listan al principio de las reglas.
           Si un círculo resulta ilustrativo,
           con él distinguirás la Ciudadela.`,
-          /*
-          ... democrático
-          ... monárquico,
-          */
           en: `95|For <a class="pop" onclick="popUp('endings', event)"><b>objective</b></a> of the game,
           choose the kind of quest you’re on.
           If a circle marks this aim, 
@@ -141,7 +137,7 @@ const setupPage = {
           height: '3em',
         }),
         Copy.text({
-          es: `143.5|Elige a la persona que comienza
+          es: `144.5|Elige a la persona que comienza
           y el orden de los turnos que le siguen.
           Me importa en lo absoluto tu sistema,
           que lo hagas al azar o lo designes.`,

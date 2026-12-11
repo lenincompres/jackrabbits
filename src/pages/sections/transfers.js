@@ -57,7 +57,7 @@ const transferSections = [{
     en: classifyChars("From Merchants",  "spades", "diamonds"),
   }),
   p: versify(Copy.text({
-    es: `52|<a onclick="popUp('price')">Si pagas</a> en los cruces triangulares, 
+    es: `46|<a onclick="popUp('price')">Si pagas</a> en los cruces triangulares, 
       trasládate por aguas o por tierras.
       Por tierra galopando sin pararte,
       moviéndote a la pieza que prefieras.
@@ -84,7 +84,7 @@ const transferSections = [{
       en: classifyChars("With Jokers",  "hearts", "diamonds"),
     }),
   }, Copy.text({
-    es: `80|Un jóker se te otorga de pasaje,
+    es: `74|Un jóker se te otorga de pasaje,
        <a onclick="popUp('price')">si pagas</a> al pasar por las tabernas.
       Lo sueltas de tu mano al trasladarte,
       moviéndote en el turno que lo quieras.`,
@@ -102,7 +102,7 @@ const transferSections = [{
     en: classifyChars("Down Rabbit holes",  "clubs", "diamonds"),
   }),
   p: versify(Copy.text({
-    es: `100|<a onclick="popUp('price')">Si pagas</a> en la entrada de las cuevas,
+    es: `89|<a onclick="popUp('price')">Si pagas</a> en la entrada de las cuevas,
       alcanza la que quieras de inmediato.
       Si quieres evitarte lo que cuesta,
       detente en el <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> por un rato.
@@ -125,7 +125,7 @@ const transferSections = [{
     })
   },
   p_: versify(Copy.text({
-    es: `126.5|Se pueden alcanzar las madrigueras
+    es: `110|Se pueden alcanzar las madrigueras
       cayendo de un camino a las orillas.
       Olvida el <b>incremento</b> si lo hicieras
       y acaba con el turno a la deriva.
