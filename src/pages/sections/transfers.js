@@ -127,7 +127,7 @@ const transferSections = [{
   p_: versify(Copy.text({
     es: `110|Se pueden alcanzar las madrigueras
       cayendo de un camino a las orillas.
-      Olvida el <b>incremento</b> si lo hicieras
+      Olvida el <b>incremento</b> si salieras
       y acaba con el turno a la deriva.
       Mantén la <b>lotería</b> en las afueras, 
       de donde partirá la <b>travesía</b>.
