@@ -124,10 +124,10 @@ const setupPage = {
           height: '7.5em',
         }),
         Copy.text({
-          es: `120|Escoge el <a class="pop" onclick="popUp('endings', event)"><b>objetivo</b></a> del castillo,
+          es: `120|Escoge el <a class="pop" onclick="popUp('endings', event)"><b>objetivo</b></a> de las cartas,
           que listan al principio de las reglas.
-          A menos que se trate del sencillo,
-          su sello se pondrá en la Ciudadela.`,
+          Si alguno de los círculos lo marca, 
+          con él distinguirás la Ciudadela.`,
           /*
           ... democrático
           ... monárquico,
