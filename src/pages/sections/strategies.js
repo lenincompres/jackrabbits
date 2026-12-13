@@ -14,8 +14,8 @@ const strategySections = [{
     en: "Diamonds",
   }),
   h4_diamonds: Copy.text({
-    es: "Convertir en oro",
-    en: "Trade in goods",
+    es: "Comprar y vender",
+    en: "Buy and sell",
   }),
   p: versify(Copy.text({
     es: `14.5|Los centros con las flechas de intercambio
