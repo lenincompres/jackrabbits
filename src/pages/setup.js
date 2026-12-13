@@ -101,8 +101,8 @@ const setupPage = {
           that's their <i>hand</i> to start the chase.
           These resources, each one guards, 
           fund the <b>journey</b> they will face.
-          And pay royals their regards—
-          that's the <b>acquisition</b> phase.`,
+          They pay royals their regards—
+          in the <b>acquisition</b> phase.`,
         }))
     }, {
       h3: "3. </br>" + Copy.text({

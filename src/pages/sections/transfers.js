@@ -21,8 +21,8 @@ const transferSections = [{
       marcados a mitad de los polígonos.
       El <a onclick="popUp('price')"><b>precio</b></a> es el fijado por los dados
       y pagas con las cartas de sus símbolos.`,
-    en: `4.5|If you venture on the paths, 
-      you'll move freely on your round.
+    en: `4.5|You must venture on the paths
+      to move freely on your round.
       This includes the underpass,
       found in mountains farther down.
       Other moves demand the <a onclick="popUp('price')"><b>price</b></a>,

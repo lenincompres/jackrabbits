@@ -28,7 +28,7 @@ const strategySections = [{
       every <b>J</b>ack will sell its suit.
       Browse the lot their houses hold,
       where you may obtain this loot.
-      Match or overpay with gold, 
+      Match or top the value sold,
       see the markings underfoot.
       Note the asterisk in bold—
       any suit at all will suit.`,
@@ -119,7 +119,7 @@ const strategySections = [{
     en: "Clovers",
   }),
   h4_clubs: Copy.text({
-    es: "Alzar el vuelo",
+    es: "Saltar al vacío",
     en: "Dare to fly",
   }),
   p: versify(Copy.text({
@@ -174,7 +174,7 @@ const strategySections = [{
     en: "Spades",
   }),
   h4_spades: Copy.text({
-    es: "Tomar las armas",
+    es: "Batirse en duelo",
     en: "Take Up Arms",
   }),
   p: versify(Copy.text({
