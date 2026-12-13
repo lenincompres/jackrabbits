@@ -28,7 +28,7 @@ const strategySections = [{
       every <b>J</b>ack will sell its suit.
       Browse the lot their houses hold,
       where you may obtain this loot.
-      Match or top the value sold,
+      Pay at least the value sold;
       see the markings underfoot.
       Note the asterisk in bold—
       any suit at all will suit.`,
