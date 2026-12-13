@@ -14,8 +14,8 @@ const strategySections = [{
     en: "Diamonds",
   }),
   h4_diamonds: Copy.text({
-    es: "Convertir en oro",
-    en: "Trade in gold",
+    es: "Comprar y vender",
+    en: "Buy and sell",
   }),
   p: versify(Copy.text({
     es: `14.5|Los centros con las flechas de intercambio
@@ -24,7 +24,7 @@ const strategySections = [{
       que allí por tus diamantes se canjean.
       O aceptan de cualquiera de los palos
       si el símbolo que indican es la estrella.`,
-    en: `9|All spent cards are being sold, 
+    en: `9|Bring spent cards back to the fold, 
       every <b>J</b>ack will sell its suit.
       Browse the lot their houses hold,
       where you may obtain this loot.
