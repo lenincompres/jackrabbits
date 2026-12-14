@@ -16,7 +16,7 @@ const classicSections = [{
   }),
   h4_fleurs: Copy.text({
     es: "Hacer cumplidos",
-    en: "Pay a Complément",
+    en: "Pay Compléments",
   }),
   p: versify(Copy.text({
     es: [

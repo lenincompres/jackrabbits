@@ -174,8 +174,8 @@ const strategySections = [{
     en: "Spades",
   }),
   h4_spades: Copy.text({
-    es: "Pelear en duelo",
-    en: "Fight a duel",
+    es: "	Armar un pleito",
+    en: "Pick a Fight",
   }),
   p: versify(Copy.text({
     es: [
