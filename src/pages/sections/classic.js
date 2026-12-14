@@ -198,18 +198,18 @@ const classicSections = [{
         Leave it open to the tide.`,
     })),
     h4: Copy.text({
-      es: "Comodín cañonero",
-      en: "Cannonball Joker",
+      es: "Tiro al dado",
+      en: "Hop to die",
     }),
     p_: versify(Copy.text({
-      es: `El joker cañonero disponible
-      te lanza a la taverna que prefieras.
-      En toda carretera es accesible,
-      sin riesgos de acabar en las afueras.`,
-      en: `Jokers add a travel mode,
-      granting trips across the air.
-      You may leap from any road—
-      reach the tavern you prefer.`,
+      es: `Los dados te limitan los lugares
+      que tienes disponibles al volar.
+      Si alguno de los números que salen
+      concuerdan con las calles del lugar.`,
+      en: `Use to travel through the air,
+      as the dice set where to fly.
+      Reach the hex that you prefer—
+      count its roads to match a die.`,
     })),
   },
 }, {
