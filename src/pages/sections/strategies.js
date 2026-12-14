@@ -24,11 +24,11 @@ const strategySections = [{
       que allí por tus diamantes se canjean.
       O aceptan de cualquiera de los palos
       si el símbolo que indican es la estrella.`,
-    en: `9|Bring spent cards back to the fold, 
+    en: `9|Bring discards back to the fold, 
       every <b>J</b>ack will sell its suit.
       Browse the lot their houses hold,
       where you may obtain this loot.
-      Pay at least the value sold;
+      Pay enough for what is sold;
       see the markings underfoot.
       Note the asterisk in bold—
       any suit at all will suit.`,
