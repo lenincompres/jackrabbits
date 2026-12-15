@@ -174,7 +174,7 @@ const strategySections = [{
     en: "Spades",
   }),
   h4_spades: Copy.text({
-    es: "	Armar un pleito",
+    es: "Lanzar un ataque",
     en: "Pick a Fight",
   }),
   p: versify(Copy.text({
