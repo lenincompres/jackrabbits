@@ -99,10 +99,10 @@ const strategySections = [{
       they’re not fit to cast a stone.`,
       `41|Anyone who vets your cards
       must be first to show their own.
-      Even standing far apart—
-      let the proof they're blest be known.
+      Even standing far apart,
+      let their card or hearts be known.
       If you prove at least six hearts, 
-      they'll discard the hearts they've shown.
+      they'll discard the cards they've shown.
       Either one proved wrong departs—
       off the board the meddler's thrown.`, 
       /*
