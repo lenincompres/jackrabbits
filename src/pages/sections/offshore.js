@@ -69,7 +69,7 @@ const offshoreSections = [{
     en: "Anchors",
   }),
   h4_anchors: Copy.text({
-    es: "Llevar un lastre",
+    es: "Imponer una carga",
     en: "Weigh them down",
   }),
   p: versify(Copy.text({
