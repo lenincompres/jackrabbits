@@ -140,7 +140,7 @@ const transferSections = [{
       Next your <b>lottery</b>'s off-board,
       and you'll <b>journey</b> <a class="pop" onclick="popUp('underground', event)"><i>underground</i></a>!
       There your <b>increment</b>’s restored,
-      and you’ll wait another round.`,
+      leave through any cave next round.`,
   })),
   figure: new MediaFigure("roads", {
     img: imgCropStyle("17rem", "5.5rem", "right"),
