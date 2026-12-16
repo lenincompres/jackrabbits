@@ -97,8 +97,8 @@ const strategySections = [{
       if your carrot marks this zone.
       Those off-board may not protest—
       they’re not fit to cast a stone.`,
-      `41|Anyone who vets your cards
-      must be first to show their own.
+      `41|Those who doubt your worth in cards
+      must be first to prove their own.
       Even standing far apart,
       let their card or hearts be known.
       If you prove at least six hearts, 
