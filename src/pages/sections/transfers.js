@@ -112,7 +112,7 @@ const transferSections = [{
       use this trick to hop around. 
       But if you prefer to save, 
       pay a visit <a class="pop" onclick="popUp('underground', event)"><i>underground</i></a>.
-      Take this turn to wait and waive— 
+      There the travel fee they waive— 
       hop on out the coming round.`,
   })),
   a: {
