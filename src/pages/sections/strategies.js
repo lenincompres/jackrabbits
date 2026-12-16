@@ -119,8 +119,8 @@ const strategySections = [{
     en: "Clovers",
   }),
   h4_clubs: Copy.text({
-    es: "Saltar al vacío",
-    en: "Dare to fly",
+    es: "Echar a volar",
+    en: "Dare to Fly",
   }),
   p: versify(Copy.text({
     es: [
