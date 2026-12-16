@@ -120,7 +120,7 @@ const offshoreSections = [{
     en: "Shells",
   }),
   h4_shells: Copy.text({
-    es: "Ir de perca",
+    es: "Ir de pesca",
     en: "Fish for more",
   }),
   p: versify(Copy.text({
