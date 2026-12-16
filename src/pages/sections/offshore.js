@@ -120,8 +120,8 @@ const offshoreSections = [{
     en: "Shells",
   }),
   h4_shells: Copy.text({
-    es: "Echar al mar",
-    en: "Cast to the deep",
+    es: "Ir de perca",
+    en: "Fish for more",
   }),
   p: versify(Copy.text({
     es: `6|La gruta coralina de la costa
