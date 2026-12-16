@@ -160,20 +160,12 @@ LightBox.add(new Pager({
       su precio se mantiene sin cambiar.`,
         `Las cartas se <i>descartan</i> al usarse,
       dejándolas a un lado de la mesa.
-      Es <b>1</b> lo que cuentas por los ases,
-      y <b>10</b> por las que son de la nobleza.
-      Si acaso desembolsas las reales,
-      saldrá tu zanahoria de sus piezas,
-      y en vez de que la carta la descartes,
-      regrésala a la corte en la que empieza.`
-      /*
       Escoges los valores de tus <b>a</b>es,
       por <b>1</b> o por un <b>11</b> los aceptan.
       Las cartas de nobleza que descartes
       te valen por un <b>10</b> si las liberas.
       Y a parte de a la corte regresarse,
-      saldrá tu zanahoria de sus piezas.
-      */
+      saldrá tu zanahoria de sus piezas.`
       ],
       en: [
         `For the transfers on the way,
@@ -186,18 +178,12 @@ LightBox.add(new Pager({
       note their price remains precise. `,
         `Set aside the cards you spend—
       they’re <i>discarded</i> once you’re done. 
-      Royals may be spent as <b>10</b>,
-      and the <b>a</b>ces are worth <b>1</b>.
-      When a royal card is spent, 
-      put it back where it begun.
-      And remove your carrot then,
-      since your claim has been undone.`
-      /*
       Count each <b>a</b>ce as you intend:
       as <b>11</b> or as <b>1</b>.
       Royals may be spent as <b>10</b>—
       back to court where they’d begun.
-      */
+      And remove your carrot then, 
+      since your clam has been undone.`
       ]
     })),
     img: new MediaFigure("roadTiles"),
