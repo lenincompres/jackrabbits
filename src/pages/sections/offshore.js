@@ -172,7 +172,7 @@ const offshoreSections = [{
   }),
   h4_icicles: Copy.text({
     es: "Tocar tierra firme",
-    en: "Slide into place",
+    en: "Bring into Port",
   }),
   p: versify(Copy.text({
     es: `11|Presentas un carámbano al lanzar
