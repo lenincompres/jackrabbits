@@ -107,7 +107,7 @@ const transferSections = [{
       Si quieres evitarte lo que cuesta,
       detente en el <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> por un rato.
       De allí la <b>travesía</b> que renuevas
-      la emprendes por la cueva de tu agrado.`,
+      la inicias por la cueva de tu agrado.`,
     en: `92|<a onclick="popUp('price')">Pay to travel</a> cave to cave, 
       use this trick to hop around. 
       But if you prefer to save, 
@@ -139,7 +139,7 @@ const transferSections = [{
       where no <b>increment</b> is found.
       Next your <b>lottery</b>'s off-board,
       and you'll <b>journey</b> <a class="pop" onclick="popUp('underground', event)"><i>underground</i></a>!
-      There your <b>increment</b>’s restored,
+      There your <b>increment</b>’s restored—
       leave through any cave next round.`,
   })),
   figure: new MediaFigure("roads", {

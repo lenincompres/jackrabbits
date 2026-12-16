@@ -1443,6 +1443,10 @@ light-box img {
   max-width: 100%;
 }
 
+light-box line {
+  display: block !important;
+}
+
 section.optional h4 {
   margin-bottom: 0.4em;
 }

@@ -162,7 +162,7 @@ LightBox.add(new Pager({
       dejándolas a un lado de la mesa.
       Escoges los valores de tus <b>a</b>es,
       por <b>1</b> o por un <b>11</b> los aceptan.
-      Las cartas de nobleza que descartes
+      Es válido pagar con tus reales:
       te valen por un <b>10</b> si las liberas.
       Y a parte de a la corte regresarse,
       saldrá tu zanahoria de sus piezas.`
@@ -183,7 +183,7 @@ LightBox.add(new Pager({
       Royals may be spent as <b>10</b>—
       back to court where they’d begun.
       And remove your carrot then, 
-      since your clam has been undone.`
+      since your claim has been undone.`
       ]
     })),
     img: new MediaFigure("roadTiles"),

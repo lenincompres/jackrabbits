@@ -47,8 +47,6 @@ const offshoreSections = [{
     que cobran con campanas por su acceso.
     Ninguno de los usos de campanas
     aplica en el subsuelo ni el destierro.`, 
-    /* La marca de campanas es sagrada,
-      se enfoca en el servicio y transparencia. */
     en: `51|Every bell cave leads to three—
     pay for transfer from your pile.
     There's a transfer by decree—
@@ -57,9 +55,6 @@ const offshoreSections = [{
     strand them on the marked X isle.
     Not from underground or sea—
     both exempt from bells or trial.`
-    /* 
-    underground skip bells and trial. 
-     */
   })),
 }, {
   style: suitStyle(CardExpanded.SUIT.NA),
@@ -95,14 +90,12 @@ const offshoreSections = [{
     en: "Transfer via Sailboat",
   }),
   p_: versify(Copy.text({
-    es: `41|Si abordas por la vía del velero, 
-      navégalo sin costo y libremente.
+    es: `41|La vía desemboca en el velero;
+      lo abordas y navegas libremente.
       Si pagas a la orilla del tablero, 
-      lo mueves al que quieras de sus muelles.
+      lo atracas en cualquiera de sus muelles.
       Incluso a su mercado heterogéneo
-      te lleva en el trayecto si lo quieres.`,
-      /* La marca de las anclas es pirata,
-        los bandos y sus códigos de guerra. */
+      de ida te recoge si lo quieres.`,
     en: `42.5|If you board the sailboat’s deck,
       sail her anywhere for free.
       If you pay at sea-bound treks, 
@@ -128,7 +121,7 @@ const offshoreSections = [{
       se extiende del subsuelo en sus orillas.
       Podrás desembarcar si te transportas,
       pues cuenta con un puerto de visitas.
-      También es el destino de tus conchas: 
+      También al desacerte de tus conchas, 
       las cambia por el doble de la pila.
       La cuenta de sus números se ignora;
       descártalas y el doble le retiras.`,
@@ -149,11 +142,9 @@ const offshoreSections = [{
     es: `51.5|En turnos en que sales al destierro,
       por conchas te rescatan en el mar.
       Tu pago te traslada en el momento
-      y arribas a su torre en altamar.
+      llevándote a su torre en altamar.
       Contempla a la salida de su puerto
       la barca en la que viajas sin pagar.`,
-      /* La marca de las conchas es pirata,
-        los bandos y sus códigos de guerra. */
     en: `44.5|If you pay with shells at sea, 
       you will not end up off-board. 
       You'll be rescued for that fee—
