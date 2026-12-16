@@ -202,13 +202,13 @@ const classicSections = [{
       en: "Hop to die",
     }),
     p_: versify(Copy.text({
-      es: `Los dados te limitan los lugares
-      que tienes disponibles al volar.
-      Si alguno de los números que salen
+      es: `El jóker se presenta con los dados;
+      limita los lugares a alcanzar.
+      Si alguno de los números logrados
       concuerdan con las calles del lugar.`,
-      en: `Use to travel through the air,
-      as the dice set where to fly.
-      Reach the hex that you prefer—
+      en: `Show this joker when you roll—
+      dice will limit where to fly.
+      Choose a landing hex or fall—
       count its roads to match a die.`,
     })),
   },
