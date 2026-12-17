@@ -125,6 +125,10 @@
   content: "k";
 }
 
+.icon-x:before {
+  content: "*";
+}
+
 .icon-spades:before {
   content: "s";
 }

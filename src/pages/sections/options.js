@@ -82,6 +82,89 @@ const optionalSections = [
           }),
         ),
       },
+      /*
+      {
+        h5: Copy.text({
+          es: "+ Ases Ambivalentes",
+          en: "+ Ambivalent Aces",
+        }),
+        p: versify(
+          Copy.text({
+            es: `Elige los valores de tus ases,
+        que cuentan por un <b>1</b> o por un <b>11</b>,
+        ya sea en el momento en que los gastes
+        o incluso en el momento que los compres.`,
+            en: `Count their value as <b>11</b>,
+      any time you play an <b>A</b>ce.
+      Or a <b>1</b> when it's deserving—
+      lottery or marketplace.`,
+            es: `El as que dosembolses o que compres
+            eliges si es un <b>1</b> o es un <b>11</b>.`,
+            en: `You may play them as <b>11</b>. 
+            Or assume a <b>1</b> to play them.`,
+          }),
+        ),
+      },
+      */
+      {
+        h5: Copy.text({
+          es: "- Ases Capitales",
+          en: "- Capital Aces",
+        }),
+        p: versify(
+          Copy.text({
+            es: `El as que de primero desembolses,
+        descártalo y consérvalo en tu frente;
+        pues éste se valora por un <b>11</b>
+        y solo por un <b>1</b> tus siguientes.`,
+            en: `Your first <b>A</b>ce is worth <b>11</b>,
+        and the rest you'll use are <b>1</b>s.
+        As a record that it’s spent then, 
+        keep it laid before your hands.`,
+          }),
+        ),
+      }, 
+      {
+        h5: Copy.text({
+          es: "± Cartas Cortas",
+          en: "± Tight Suits",
+        }),
+        p: versify(
+          Copy.text({
+            es: `Se juega con un palo por conejo
+      y un <a class="pop" onclick="popUp('roadTiles', event)">set de carreteras</a> a su vez.
+      Con tres participantes, por ejemplo,
+      retírales un palo con un set.`,
+            en: `Have as many suits as players—
+      royals, pips and tiles reduced. 
+      Say there's only three contenders, 
+      then remove <a class="pop" onclick="popUp('roadTiles', event)">a set</a> and suit.`,
+          }),
+        ),
+      }, /*{
+    h5: Copy.text({
+      es: "Capitales adicionales",
+      en: "Additional capital",
+    }),
+    p: versify(Copy.text({
+      es: `Los <b>ases capitales</b> que se exponen
+        se cuentan por un <b>1</b> permanente.
+        Si el palo que precisas corresponde,
+        lo añades del que tienes en tu frente.`,
+      en: `When you play <b>capital Aces</b>,
+        add a stable bonus tip.
+        At the suit-appropriate places,
+        they will grant an extra pip.`,
+    })),
+  }*/,
+    ],
+  },
+  {
+    h4: Copy.text({
+      es: "Cuentas",
+      en: "Accounts",
+    }),
+    section: [
       {
         h5: Copy.text({
           es: "+ Lotería Gorda",
@@ -124,72 +207,6 @@ const optionalSections = [
           }),
         ),
       },
-      /*}, {,{
-      h5__: Copy.text({
-        es: "Tablero Urbano",
-        en: "Urban Board",
-      }),
-      p__: versify(Copy.text({
-        es: `Conecta los hexágonos directo,
-        y olvídate <a class="pop" onclick="popUp('roadTiles')">de rombos y de triángulos</a>;
-        la falta de traslado en los trayectos
-        hará que se incrementen los obstáculos.`,
-        en: `To play this version correctly,
-        make a land of shorter miles,
-        connecting hexes directly
-        and removing all <a class="pop" onclick="popUp('roadTiles')">road tiles</a>.`,
-      }))
-      },*/
-    ],
-  },
-  {
-    h4: Copy.text({
-      es: "Valores",
-      en: "Values",
-    }),
-    section: [
-      {
-        h5: Copy.text({
-          es: "+ Ases Ambivalentes",
-          en: "+ Ambivalent Aces",
-        }),
-        p: versify(
-          Copy.text({
-            es: `Elige los valores de tus ases,
-        que cuentan por un <b>1</b> o por un <b>11</b>,
-        ya sea en el momento en que los gastes
-        o incluso en el momento que los compres.`,
-            en: `Count their value as <b>11</b>,
-      any time you play an <b>A</b>ce.
-      Or a <b>1</b> when it's deserving—
-      lottery or marketplace.`,
-      /*
-            es: `El as que dosembolses o que compres
-            eliges si es un <b>1</b> o es un <b>11</b>.`,
-            en: `You may play them as <b>11</b>. 
-            Or assume a <b>1</b> to play them.`,
-      */
-          }),
-        ),
-      },
-      {
-        h5: Copy.text({
-          es: "± Ases Capitales",
-          en: "± Capital Aces",
-        }),
-        p: versify(
-          Copy.text({
-            es: `El as que de primero desembolses,
-        descártalo y consérvalo en tu frente;
-        pues éste se valora por un <b>11</b>
-        y solo por un <b>1</b> tus siguientes.`,
-            en: `Your first <b>A</b>ce is worth <b>11</b>,
-        and the rest you'll use are <b>1</b>s.
-        As a record that it’s spent then, 
-        keep it laid before your hands.`,
-          }),
-        ),
-      },
       {
         h5: Copy.text({
           es: "- Valores Patriarcales",
@@ -207,24 +224,25 @@ const optionalSections = [
         contemplate why this is whack.`,
           }),
         ),
-      } /*{
-    h5: Copy.text({
-      es: "Capitales adicionales",
-      en: "Additional capital",
-    }),
-    p: versify(Copy.text({
-      es: `Los <b>ases capitales</b> que se exponen
-        se cuentan por un <b>1</b> permanente.
-        Si el palo que precisas corresponde,
-        lo añades del que tienes en tu frente.`,
-      en: `When you play <b>capital Aces</b>,
-        add a stable bonus tip.
-        At the suit-appropriate places,
-        they will grant an extra pip.`,
-    })),
-  }*/,
+      },
+      /*}, {,{
+      h5__: Copy.text({
+        es: "Tablero Urbano",
+        en: "Urban Board",
+      }),
+      p__: versify(Copy.text({
+        es: `Conecta los hexágonos directo,
+        y olvídate <a class="pop" onclick="popUp('roadTiles')">de rombos y de triángulos</a>;
+        la falta de traslado en los trayectos
+        hará que se incrementen los obstáculos.`,
+        en: `To play this version correctly,
+        make a land of shorter miles,
+        connecting hexes directly
+        and removing all <a class="pop" onclick="popUp('roadTiles')">road tiles</a>.`,
+      }))
+      },*/
     ],
-  },
+  },/*
   {
     h4: Copy.text({
       es: "Potencias",
@@ -246,8 +264,6 @@ const optionalSections = [
       royals, pips and tiles reduced. 
       Say there's only three contenders, 
       then remove <a class="pop" onclick="popUp('roadTiles', event)">a set</a> and suit.`,
-            /* Planned this way or unintended,
-              playing tight gives spades a boost. */
           }),
         ),
       },
@@ -286,7 +302,7 @@ const optionalSections = [
             check the guests that reach the tile.`,
           }),
         ),
-      } /*{
+      } {
     h5: Copy.text({
       es: "Zanahorias ventajosas",
       en: "Trailing Carrots",
@@ -301,9 +317,9 @@ const optionalSections = [
         Royals claimed provide a trace—
         you may leave in the same round.`,
     })),
-  },*/,
-    ],
   },
+    ],
+  },*/
 ];
 
 export default optionalSections;
