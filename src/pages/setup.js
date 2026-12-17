@@ -34,10 +34,10 @@ const setupPage = {
           you must first complete a board.
           Map it randomly from scratch,
           or revisit one explored.`,
-            `16|Link the houses from each throne, 
-          which are hexes in this spread. 
+            `16|Link the houses from each throne—
+          hexes with their card within. 
           <a class="pop" onclick="popUp('board', event)"><b>Build the landscape</b></a> on your own,
-          or the sample right ahead.`,
+          or the sample to begin.`,
           ],
         }),
         new MediaFigure("sampleThumbnail", {
