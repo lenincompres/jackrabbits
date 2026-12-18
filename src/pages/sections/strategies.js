@@ -78,7 +78,7 @@ const strategySections = [{
       `37.5|Mas antes de mostrar tus pertenencias,
       enfrentas a cualquiera que se opone.
       Que muestre de primero por su cuenta
-      que cumple con las mismas condiciones.
+      lo mínimo de aquellas condiciones.
       Pues pierde lo mostrado y se destierra
       si pruebas que te acusa sin razones.
       Tampoco se permiten exigencias
