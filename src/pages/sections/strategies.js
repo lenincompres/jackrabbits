@@ -146,8 +146,8 @@ const strategySections = [{
     ],
     en: [
       `12.5|Show one card before you roll,
-      towers let you ride the skies.
-      Name a tower as a goal,
+      kings will launch a craft that flies.
+      Name another king as goal,
       if it beats the dice or ties. 
       Crash off-board if short at all—
       play the <b>lottery</b> likewise.

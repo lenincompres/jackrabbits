@@ -21,16 +21,16 @@ const offshoreSections = [{
   p: versify(Copy.text({
     es: `12.5|Separa bocabajo tus campanas,
       ni juegan de tu mano ni se cuentan. 
-      Quienquiera que sospeche las que guardas,
-      que pida revisarlas si te encuentra.
+      Quienquiera que sospeche las que guardan,
+      que pida inspeccionarlas dondequiera.
       Que pague con campanas por espiarlas,
       un palo por cualquiera que comprueba.
       Si alguna es de la marca equivocada,
-      tu espía te denuncia y se la queda.`,
+      te saca del tablero y se la queda.`,
     en: `7|Keep your bells facedown aside—
       they won't play nor count in hand.
       Those in doubt may pay to spy
-      if they meet you where you stand.
+      from wherever place they stand.
       They discard their bells to pry—
       let one card per pip be scanned.
       Scourers keep the ones they eye
@@ -64,7 +64,7 @@ const offshoreSections = [{
     en: "Anchors",
   }),
   h4_anchors: Copy.text({
-    es: "Imponer una carga",
+    es: "Hacer que pese",
     en: "Weigh them down",
   }),
   p: versify(Copy.text({
@@ -162,7 +162,7 @@ const offshoreSections = [{
     en: "Icicles",
   }),
   h4_icicles: Copy.text({
-    es: "Tocar tierra firme",
+    es: "Tocar tierra",
     en: "Bring into Port",
   }),
   p: versify(Copy.text({

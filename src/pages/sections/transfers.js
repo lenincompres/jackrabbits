@@ -76,7 +76,7 @@ const transferSections = [{
       Landlocked merchants can’t launch boats,
       since they're not by the seaside.
       Merchants send you from their post,
-      once  you <a onclick="popUp('price')">pay what dice decide</a> .`,
+      once  you <a onclick="popUp('price')">pay what dice decide</a>.`,
   }), {
     tag: "h4",
     html: Copy.text({
