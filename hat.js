@@ -12,7 +12,7 @@ const bodyHTML = document.body.innerHTML;
 const pageName = window.location.pathname.split("/").pop().split(".").shift();
 
 // List of all page names for the menu
-const pageNames = ["home", "setup", "intro", "full", "more", "expansion"];
+const pageNames = ["home", "setup", "practice", "full", "more", "expansion"];
 
 // Choose how many floating cards to show based on screen size
 const cardNum = Math.min(3, Math.floor(Math.sqrt(window.innerWidth * window.innerHeight / window.devicePixelRatio) / 250));
@@ -54,7 +54,7 @@ DOM.set({
         src: ({
           home: 'images/photo00.png',
           setup: 'images/photo01.png',
-          intro: 'images/photo02.png',
+          practice: 'images/photo02.png',
           full: 'images/photo03.png',
           more: 'images/photo04.png',
         })[pageName],

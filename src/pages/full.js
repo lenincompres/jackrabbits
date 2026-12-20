@@ -38,17 +38,17 @@ const fullPage = {
       section_handSection: {
         class: "menu",
         header: {
-          h3: Copy.text({
+          h2: Copy.text({
             es: "Reglas Opcionales",
             en: "Optional Rules",
           }),
           p: versify(Copy.text({
             es: `Renueva tus partidas habituales,
-            con normas que te ayudan (+) o entorpecen (-).
+            con normas que te ayudan <sup>+</sup> o entorpecen <sup>-</sup>.
             Añádeles las reglas opcionales
             si quieres intentar lo que te ofrecen.`,
             en: `Try these optional additions,
-            meant for friction (-) or for aid (+).
+            meant for friction <sup>-</sup> or for aid <sup>+</sup>.
             They'll refresh your future missions,
             every time the game is played.`
           })),

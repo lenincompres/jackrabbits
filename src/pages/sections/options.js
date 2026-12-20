@@ -3,69 +3,13 @@ import versify from "../../aux/versify.js";
 
 const optionalSections = [
   {
-    h4: Copy.text({
-      es: "Finales",
-      en: "Endings",
-    }),
-    section: [
-      {
-        h5: Copy.text({
-          es: "+ Partida corta",
-          en: "+ Rabbits Hold’em",
-        }),
-        p: versify(
-          Copy.text({
-            es: `La búsqueda de cartas se aligera,
-            si no hay que regresarlas al castillo.
-            Si adquieres de tus nobles la tercera,
-            descansa por un turno decisivo.
-            Te quedas con tus cartas y por fuera;
-            redúcelas a un máximo de cinco.
-            Los tríos al final se consideran:
-            <a onclick="popUp('endings', event)">tribales superando a los sencillos<a>.
-            Las cartas numerales se contemplan
-            si empatan en el orden recibido;
-            se suman los valores que contengan,
-            y veinte por un doble es añadido.`,
-            en: `For a quick <b>Jack Rabbits</b> match,
-            end before the courts arrive.
-            Once you hold three royal cards,
-            bring the cards you hold to five.
-            Step off-board and simply watch—
-            others get one turn to strive.
-            Rank each court by rising match:
-            from the <a onclick="popUp('endings', event)">simple to the tribe</a>.
-            Number cards may boost the ranks,
-            if you have to break a tie;
-            higher cards mean higher marks,
-            but a pair beats single high.`,
-          }),
-        ),
-      },
-      {
-        h5: Copy.text({
-          es: "± Objetivo tríada",
-          en: "± Triad Objective",
-        }),
-        p: versify(
-          Copy.text({
-            es: `Un reto que al <a onclick="popUp('endings', event)">tribal</a> se le aproxima:
-        tus nobles con la letra repetida.`,
-            en: `Match three nobles by their letter.
-            Only <a onclick="popUp('endings', event)">tribal courts</a> are rarer.`,
-          }),
-        ),
-      },
-    ],
-  },
-  {
-    h4: Copy.text({
+    h3: Copy.text({
       es: "Desafíos",
       en: "Challenges",
     }),
     section: [
       {
-        h5: Copy.text({
+        h4: Copy.text({
           es: `+ Ciudadela Avanzada`,
           en: `+ Advanced Citadel`,
         }),
@@ -82,9 +26,45 @@ const optionalSections = [
           }),
         ),
       },
+      {
+        h4: Copy.text({
+          es: "- Ases Capitales",
+          en: "- Capital Aces",
+        }),
+        p: versify(
+          Copy.text({
+            es: `El as que de primero desembolses,
+        descártalo y consérvalo en tu frente.
+        Valoras el primero por un <b>11</b>
+        y solo por un <b>1</b> tus siguientes.`,
+            en: `Your first <b>A</b>ce is worth <b>11</b>,
+        and the rest you'll use are <b>1</b>s.
+        As a record that it’s spent then, 
+        keep it laid before your hands.`,
+          }),
+        ),
+      },
+      {
+        h4: Copy.text({
+          es: "± Cartas Cortas",
+          en: "± Tight Suits",
+        }),
+        p: versify(
+          Copy.text({
+            es: `Se juega con un palo por conejo
+      y un <a class="pop" onclick="popUp('roadTiles', event)">set de carreteras</a> a su vez.
+      Con tres participantes, por ejemplo,
+      retírales un palo con un set.`,
+            en: `Have as many suits as players—
+      royals, pips and tiles reduced. 
+      Say there's only three contenders, 
+      then remove <a class="pop" onclick="popUp('roadTiles', event)">a set</a> and suit.`,
+          }),
+        ),
+      },
       /*
       {
-        h5: Copy.text({
+        h4: Copy.text({
           es: "+ Ases Ambivalentes",
           en: "+ Ambivalent Aces",
         }),
@@ -104,45 +84,8 @@ const optionalSections = [
             Or assume a <b>1</b> to play them.`,
           }),
         ),
-      },
-      */
-      {
-        h5: Copy.text({
-          es: "- Ases Capitales",
-          en: "- Capital Aces",
-        }),
-        p: versify(
-          Copy.text({
-            es: `El as que de primero desembolses,
-        descártalo y consérvalo en tu frente;
-        pues éste se valora por un <b>11</b>
-        y solo por un <b>1</b> tus siguientes.`,
-            en: `Your first <b>A</b>ce is worth <b>11</b>,
-        and the rest you'll use are <b>1</b>s.
-        As a record that it’s spent then, 
-        keep it laid before your hands.`,
-          }),
-        ),
-      }, 
-      {
-        h5: Copy.text({
-          es: "± Cartas Cortas",
-          en: "± Tight Suits",
-        }),
-        p: versify(
-          Copy.text({
-            es: `Se juega con un palo por conejo
-      y un <a class="pop" onclick="popUp('roadTiles', event)">set de carreteras</a> a su vez.
-      Con tres participantes, por ejemplo,
-      retírales un palo con un set.`,
-            en: `Have as many suits as players—
-      royals, pips and tiles reduced. 
-      Say there's only three contenders, 
-      then remove <a class="pop" onclick="popUp('roadTiles', event)">a set</a> and suit.`,
-          }),
-        ),
-      }, /*{
-    h5: Copy.text({
+      },{
+    h4: Copy.text({
       es: "Capitales adicionales",
       en: "Additional capital",
     }),
@@ -156,17 +99,18 @@ const optionalSections = [
         At the suit-appropriate places,
         they will grant an extra pip.`,
     })),
-  }*/,
+  }*/
+      ,
     ],
   },
   {
-    h4: Copy.text({
+    h3: Copy.text({
       es: "Cuentas",
       en: "Accounts",
     }),
     section: [
       {
-        h5: Copy.text({
+        h4: Copy.text({
           es: "+ Lotería Gorda",
           en: "+ Windfall Lottery",
         }),
@@ -180,7 +124,7 @@ const optionalSections = [
         ),
       },
       {
-        h5: Copy.text({
+        h4: Copy.text({
           es: "- Manos Extralimitadas",
           en: "- Overtaxed Hands",
         }),
@@ -194,7 +138,7 @@ const optionalSections = [
         ),
       },
       {
-        h5: Copy.text({
+        h4: Copy.text({
           es: "± Excedente Expropiado",
           en: "± Seized Surplus",
         }),
@@ -208,7 +152,7 @@ const optionalSections = [
         ),
       },
       {
-        h5: Copy.text({
+        h4: Copy.text({
           es: "- Valores Patriarcales",
           en: "- Patriarchal values",
         }),
@@ -242,9 +186,65 @@ const optionalSections = [
       }))
       },*/
     ],
-  },/*
+  },
   {
-    h4: Copy.text({
+    h3: Copy.text({
+      es: "Finales",
+      en: "Endings",
+    }),
+    section: [
+      {
+        h4: Copy.text({
+          es: "+ Partida corta",
+          en: "+ Rabbits Hold’em",
+        }),
+        p: versify(
+          Copy.text({
+            es: `La búsqueda de cartas se aligera,
+            si no hay que regresarlas al castillo.
+            Si adquieres de tus nobles la tercera,
+            descansa por un turno decisivo.
+            Te quedas con tus cartas y por fuera;
+            redúcelas a un máximo de cinco.
+            Los tríos al final se consideran:
+            <a onclick="popUp('endings', event)">tribales superando a los sencillos<a>.
+            Las cartas numerales se contemplan
+            si empatan en el orden recibido;
+            se suman los valores que contengan,
+            y veinte por un doble es añadido.`,
+            en: `For a quick <b>Jack Rabbits</b> match,
+            end before the courts arrive.
+            Once you hold three royal cards,
+            bring the cards you hold to five.
+            Step off-board and simply watch—
+            others get one turn to strive.
+            Rank each court by rising match:
+            from the <a onclick="popUp('endings', event)">simple to the tribe</a>.
+            Number cards may boost the ranks,
+            if you have to break a tie;
+            higher cards mean higher marks,
+            but a pair beats single high.`,
+          }),
+        ),
+      },
+      {
+        h4: Copy.text({
+          es: "± Objetivo tríada",
+          en: "± Triad Objective",
+        }),
+        p: versify(
+          Copy.text({
+            es: `Un reto que al <a onclick="popUp('endings', event)">tribal</a> se le aproxima:
+        tus nobles con la letra repetida.`,
+            en: `Match three nobles by their letter.
+            Only <a onclick="popUp('endings', event)">tribal courts</a> are rarer.`,
+          }),
+        ),
+      },
+    ],
+  } /*
+  {
+    h3: Copy.text({
       es: "Potencias",
       en: "Boosts",
     }),
@@ -303,7 +303,7 @@ const optionalSections = [
           }),
         ),
       } {
-    h5: Copy.text({
+    h4: Copy.text({
       es: "Zanahorias ventajosas",
       en: "Trailing Carrots",
     }),
@@ -319,7 +319,7 @@ const optionalSections = [
     })),
   },
     ],
-  },*/
+  },*/,
 ];
 
 export default optionalSections;

@@ -63,7 +63,7 @@ const turnSections = [
           `56.5|Moverte de la pieza es opcional. 
       Depende de tu meta a visitar.`,
           `64.5|Podrías expandir tus travesías. 
-      Consulta los <a href="#intro/transfers"><b>traslados</b></a> en las vías.`,
+      Consulta los <a href="#practice/transfers"><b>traslados</b></a> en las vías.`,
         ],
         en: [
           `37|You may choose a path to exit, 
@@ -75,7 +75,7 @@ const turnSections = [
           `53|Move on closer to your goal.
       Or perhaps don't move at all.`,
           `58|You may switch your travel mode.
-      See the transfers <a href="#intro/transfers"><b>off the road</b></a>.`,
+      See the transfers <a href="#practice/transfers"><b>off the road</b></a>.`,
         ],
       }),
     ),
@@ -135,11 +135,11 @@ const turnSections = [
           `126|Respeta lo del límite de cartas. 
       O ignóralo si nadie se percata.`,
           `133.5|Podrías terminar sin incremento. 
-      Revísate el <a href="#intro/off"><b>destierro</b></a> en su segmento.`,
+      Revísate el <a href="#practice/off"><b>destierro</b></a> en su segmento.`,
         ],
         en: [
           `101|End your turns on hex-shaped tiles—
-      or <a href="#intro/off">off-board</a> beyond the shore.
+      or <a href="#practice/off">off-board</a> beyond the shore.
       Draw the card atop the pile, 
       and your turn will be no more. 
       You may need to first repile:
@@ -147,7 +147,7 @@ const turnSections = [
           `117|Hands should not exceed nine cards.
       Anyone who’s caught discards.`,
           `121.5|Off the board there's no reward.
-      See the rules about <a href="#intro/off"><b>off-board</b></a>.`,
+      See the rules about <a href="#practice/off"><b>off-board</b></a>.`,
         ],
       }),
     ),

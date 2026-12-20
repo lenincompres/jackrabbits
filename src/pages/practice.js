@@ -6,7 +6,7 @@ import Song from "../elements/Song.js";
 import HandSection from "../elements/HandSection.js";
 import MediaFigure from "../elements/MediaFigure.js";
 
-const introPage = {
+const practicePage = {
   article: new HandSection({
     dataLyrics: 2,
     header: {
@@ -18,7 +18,7 @@ const introPage = {
         es: `Domina el material preliminar.
           Después completarás el regular.`,
         en: `Learn each section’s role and name. 
-          Then attempt the <a href="#full"><b>standard game</b></a>.`,
+          Then attempt the <a href="#full"><b>classic game</b></a>.`,
       })),
     },
     section: turnSections,
@@ -28,7 +28,7 @@ const introPage = {
         dataLyrics: 3,
         header: {
           a: {
-            name: "intro/transfers",
+            name: "practice/transfers",
           },
           img: new MediaFigure("roadTiles"),
           h2: Copy.text({
@@ -45,8 +45,8 @@ const introPage = {
           p: versify(Copy.text({
             es: `El <a href="#full"><b><big>juego completivo</big></b></a> es desafiante.
               Termina de primero el principiante.`,
-            en: `First this intro’s understood.
-              Then the <a href="#full"><b><big>standard game</big></b></a>’s pursued.`,
+            en: `First this practice’s understood.
+              Then the <a href="#full"><b><big>classic game</big></b></a>’s pursued.`,
           })),
         },
       }),
@@ -54,4 +54,4 @@ const introPage = {
   }),
 };
 
-export default introPage;
+export default practicePage;

@@ -135,10 +135,10 @@ const setupPage = {
             height: "7.5em",
           }),
           Copy.text({
-            es: `120|Define con la mesa el <a class="pop" onclick="popUp('endings', event)"><b>objetivo</b></a>
-          que listan al principio de las reglas.
-          Si un círculo resulta ilustrativo,
-          su sello se pondrá en la Ciudadela.`,
+            es: `120|Escoge el <a class="pop" onclick="popUp('endings', event)"><b>objetivo</b></a> de las reglas
+          y el círculo indicado del castillo.
+          Su sello se pondrá en la Ciudadela;
+          procura practicar con el <b>Sencillo</b>.`,
             en: `95|For <a class="pop" onclick="popUp('endings', event)"><b>objective</b></a> of the game,
           choose the kind of quest you’re on.
           If a circle marks this aim, 
@@ -168,9 +168,9 @@ const setupPage = {
       p: versify(
         Copy.text({
           es: `Ya tienes la misión y el territorio.
-        Comienza con el <a href="#intro"><b><big>juego introductorio</big></b></a>.`,
+        Comienza con el <a href="#practice"><b><big>juego introductorio</big></b></a>.`,
           en: `This concludes the setup frame. 
-      Now complete the  <a href="#intro"><b><big>intro game</big></b></a>.`,
+      Now complete the  <a href="#practice"><b><big>practice game</big></b></a>.`,
         }),
       ),
     },

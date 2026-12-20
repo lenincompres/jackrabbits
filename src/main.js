@@ -5,7 +5,7 @@ import CardFloating from "./elements/CardFloating.js";
 import "./copy.js";
 import morePage from "./pages/more.js";
 import fullPage from "./pages/full.js";
-import introPage from "./pages/intro.js";
+import introPage from "./pages/practice.js";
 import setupPage from "./pages/setup.js";
 import homePage from "./pages/home.js";
 import "./lightbox.js";
@@ -20,7 +20,7 @@ import MediaFigure from "./elements/MediaFigure.js";
 Pager.add({
   home: homePage,
   setup: setupPage,
-  intro: introPage,
+  practice: introPage,
   full: fullPage,
   more: morePage,
   expansion: expansionPage,
@@ -72,7 +72,7 @@ DOM.set({
       content: Pager._key.as({
         default: new MediaFigure('images/video/home.mp4', heroOptions, heroStill),
         setup: new MediaFigure('images/video/setup.mp4', heroOptions, heroStill),
-        intro: new MediaFigure('images/video/intro.mp4', heroOptions, heroStill),
+        practice: new MediaFigure('images/video/practice.mp4', heroOptions, heroStill),
         full: new MediaFigure('images/photo03.png', heroOptions),
         more: new MediaFigure('images/photo04.png', heroOptions),
       }),
