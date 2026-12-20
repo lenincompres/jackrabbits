@@ -126,7 +126,7 @@ const strategySections = [{
     es: [
       `8.5|Presentas en la torre un pasaporte,
       un trébol al lanzar la <b>lotería</b>.
-      Tendrás la <b>travesía</b> por las torres
+      Y eliges un destino en exteriores
       si no lo sobrepasa lo que tiras.
       Igual el pasaporte lo recoges
       y el premio si un acierto se confirma.`,
@@ -136,18 +136,13 @@ const strategySections = [{
       logrando completar la <b>travesía</b>.
       Se cubre el resultado que te cobren
       con palos de la torre de partida.
-      Si el símbolo es de tréboles entonces,
-      tu propio pasaporte serviría.`
-      /*
-      visitas un destino en exteriores
-      ...
       Si el trébol es el palo de la torre, 
-      */
+      tu propio pasaporte serviría.`
     ],
     en: [
       `12.5|Show one card before you roll,
-      kings will launch a craft that flies.
-      Name another king as goal,
+      from a king to cross the skies.
+      Name a surfice hex as goal,
       if it beats the dice or ties. 
       Crash off-board if short at all—
       play the <b>lottery</b> likewise.
@@ -161,9 +156,6 @@ const strategySections = [{
       just the suit from there applies.
       You may trade the shown card off—
       where the clubs befit the price.`,
-      /*
-      Name a surface hex as goal,
-      */
     ]
   })),
 }, {

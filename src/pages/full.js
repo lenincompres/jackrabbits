@@ -19,8 +19,10 @@ const fullPage = {
       p: versify(Copy.text({
         es: `Añades el capítulo restante.
           Con este jugarás en lo adelante.`,
-        en: `Now the challenge is afoot.
-          Add these strategies per suit.`
+        en: `Now the challenge is afoot—
+          start with a <b>Monarchic</b> quest.
+          Add these strategies per suit,
+          which will put you to the test.`
       })),
     },
     section: strategySections,
@@ -44,11 +46,11 @@ const fullPage = {
           }),
           p: versify(Copy.text({
             es: `Renueva tus partidas habituales,
-            con normas que te ayudan <sup>+</sup> o entorpecen <sup>-</sup>.
+            con normas que te ayudan o entorpecen. <sup>+/-</sup>
             Añádeles las reglas opcionales
             si quieres intentar lo que te ofrecen.`,
             en: `Try these optional additions,
-            meant for friction <sup>-</sup> or for aid <sup>+</sup>.
+            meant for friction or for aid. <sup>-/+</sup>
             They'll refresh your future missions,
             every time the game is played.`
           })),
