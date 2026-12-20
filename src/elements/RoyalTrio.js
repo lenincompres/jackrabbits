@@ -85,11 +85,12 @@ export class RoyalTrio extends HTMLElement {
           opacity: this._counter.as(c => c % 2),
           color: this._suits.as(suits => !suits.length ? "#333" : `var(--${suits[i].symbol})`),
           small: {
-            class: this._suits.as(suits => `icon-${suits.length ? suits[i].symbol : "x"}`),
+            class: this._suits.as(suits => `icon-${suits.length ? suits[i].symbol : ""}`),
           },
           b: {
+            class: this._state.as(s => s < 2 ? "icon-royal" : ""),
             marginTop: "-0.15em",
-            html: this._state.as(s => s < 2 ? "*" : ["K", "Q", "J"][i]),
+            html: this._state.as(s => s < 2 ? "" : ["K", "Q", "J"][i]),
           },
         }
       })),
