@@ -139,10 +139,10 @@ const setupPage = {
           y el círculo indicado del castillo.
           Su sello se pondrá en la Ciudadela;
           procura practicar con el <b>Sencillo</b>.`,
-            en: `95|For <a class="pop" onclick="popUp('endings', event)"><b>objective</b></a> of the game,
-          choose the kind of quest you’re on.
-          If a circle marks this aim, 
-          set it on the hexagon.`,
+            en: `95|Choose the game's <a class="pop" onclick="popUp('endings', event)"><b>objective</b></a> next—
+          <b>Simple</b> for a practice game.
+          Give the Citadel a crest,
+          if a circle marks this aim.`,
           }),
           new MediaFigure("endings", {
             height: "3em",

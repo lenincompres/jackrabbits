@@ -19,10 +19,10 @@ const fullPage = {
       p: versify(Copy.text({
         es: `Añades el capítulo restante.
           Con este jugarás en lo adelante.`,
-        en: `Now the challenge is afoot—
-          start with a <b>Monarchic</b> quest.
-          Add these strategies per suit,
-          which will put you to the test.`
+        en: `Once you’ve had a <a href="#full"><b>practice game</b></a>,
+          go for a <a class="pop" onclick="popUp('endings', event)"><b>monarchic</b></a> match.
+          It’s a harder prize to claim—
+          every suit will have a catch.`
       })),
     },
     section: strategySections,
