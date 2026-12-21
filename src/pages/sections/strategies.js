@@ -69,13 +69,15 @@ const strategySections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `8|Anúnciate en la entrada de las reinas,
-      permite que la mesa se cuestione.
+      `8|
+      Anúnciate en hexágonos de reinas
+      y en donde zanahorias los decoren.
       Te esperan con su carta de nobleza
       o un mínimo de seis en corazones.
       Te expulsan al destierro si te retan
       y niegas que la mesa se cerciore.`,
-      `37.5|Mas antes de mostrar tus pertenencias,
+      `37.5|
+      Mas antes de mostrar tus pertenencias,
       enfrentas a cualquiera que se opone.
       Que muestre de primero por su cuenta
       lo mínimo de aquellas condiciones.
@@ -83,21 +85,19 @@ const strategySections = [{
       si pruebas que te acusa sin razones.
       Tampoco se permiten exigencias
       de quien en el destierro las expone.`,
-      /*
-      Anúnciate en hexágonos de reinas
-      y en donde zanahorias los decoren.
-      */
     ],
     en: [
-      `10.5|Any player may contest, 
-      as you reach a queen’s own throne:
+      `10.5|
+      Guests arriving may be pressed
+      at a queen or carrot’s throne:
       “Show six points to prove you're blest,
       adding hearts from cards you own.”
       Or proceed like honored guest, 
       if your carrot marks this zone.
       Those off-board may not protest—
       they’re not fit to cast a stone.`,
-      `41|Those who doubt your worth in cards
+      `41|
+      Those who doubt your worth in cards
       must be first to prove their own.
       Even standing far apart,
       let their card or hearts be known.
@@ -105,10 +105,6 @@ const strategySections = [{
       they'll discard the cards they've shown.
       Either one proved wrong departs—
       off the board the meddler's thrown.`, 
-      /*
-      Guests arriving may be pressed
-      at a queen or carrot’s throne:
-      */
     ]
   })),
 }, {
@@ -124,7 +120,8 @@ const strategySections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `8.5|Presentas en la torre un pasaporte,
+      `8.5|
+      Presentas en la torre un pasaporte,
       un trébol al lanzar la <b>lotería</b>.
       Y eliges un destino en exteriores
       si no lo sobrepasa lo que tiras.
@@ -140,7 +137,8 @@ const strategySections = [{
       tu propio pasaporte serviría.`
     ],
     en: [
-      `12.5|From a king before you roll,
+      `12.5|
+      From a king before you roll,
       show one card to cross the skies.
       Name a surfice hex as goal
       if it beats the dice or ties. 
@@ -148,7 +146,8 @@ const strategySections = [{
       play the <b>lottery</b> likewise.
       Be the <b>journey</b> flight or fall,
       tumblers keep the card that tries.`,
-      `46|Make your flight and don’t fall off,
+      `46|
+      Make your flight and don’t fall off,
       if you pay to reach the dice. 
       Count how far your card was off—
       pay this shortfall to suffice. 
@@ -171,7 +170,8 @@ const strategySections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `11.5|Asalta en un combate sin empates
+      `11.5|
+      Asalta en un combate sin empates
       a quien en el hexágono descansa.
       Se lucha superando los ataques,
       sumándose las picas descartadas.
@@ -187,7 +187,8 @@ const strategySections = [{
       si acaso de las nobles es tu cuarta.`,
     ],
     en: [
-      `14.5|You may steal a card at random,
+      `14.5|
+      You may steal a card at random,
       kicking someone off the board. 
       You must meet to seize their item, 
       use your spades to wield a sword.
@@ -195,7 +196,8 @@ const strategySections = [{
       adding spades to beat what's scored.
       When no cards are played to sum them, 
       then the fumbler's kicked off-board.`,
-      `42|Note that tying scores is barred,
+      `42|
+      Note that tying scores is barred,
       and discard the spades outpoured.
       If your target wins the war,
       they can’t steal a card you hoard.

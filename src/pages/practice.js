@@ -20,7 +20,7 @@ const practicePage = {
         en: `Play a speedy intro game, 
           with a <a class="pop" onclick="popUp('endings', event)"><b>simple</b></a> quest to win.
           Learn each section’s role and name—
-          <a href="#full"><b>classic games</b></a> may then begin.`,
+          <b>classic games</b> may then begin.`,
       })),
     },
     section: turnSections,
