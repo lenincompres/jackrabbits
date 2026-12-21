@@ -140,8 +140,8 @@ const strategySections = [{
       tu propio pasaporte serviría.`
     ],
     en: [
-      `12.5|Show one card before you roll—
-      from a king you’ll cross the skies.
+      `12.5|From a king before you roll,
+      show one card to cross the skies.
       Name a surfice hex as goal
       if it beats the dice or ties. 
       Crash off-board if short at all—
