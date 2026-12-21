@@ -21,7 +21,7 @@ const fullPage = {
           Con este jugarás en lo adelante.`,
         en: `Once you’ve had a <a href="#full"><b>practice game</b></a>,
           go for a <a class="pop" onclick="popUp('endings', event)"><b>monarchic</b></a> match.
-          It’s a harder prize to claim—
+          Winning won’t quite be the same—
           every suit will have a catch.`
       })),
     },

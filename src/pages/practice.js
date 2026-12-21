@@ -18,7 +18,7 @@ const practicePage = {
         es: `Domina el material preliminar.
           Después completarás el regular.`,
         en: `Play a speedy intro game, 
-          with a <b>simple</b> quest to win.
+          with a <a class="pop" onclick="popUp('endings', event)"><b>simple</b></a> quest to win.
           Learn each section’s role and name—
           <a href="#full"><b>classic games</b></a> may then begin.`,
       })),
