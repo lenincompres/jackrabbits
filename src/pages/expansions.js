@@ -1,7 +1,7 @@
 import Copy from "../../lib/Copy.js";
 import versify from "../aux/versify.js";
 import Song from "../elements/Song.js";
-import classicSections from "./sections/classic.js";
+import neoclassicSections from "./sections/neoclassic.js";
 import frontierSections from "./sections/frontier.js";
 import offshoreSections from "./sections/offshore.js";
 import HandSection from "../elements/HandSection.js";
@@ -113,7 +113,7 @@ const expansionPage = {
           Consulta sus detalles o misiones.`,
       })),
     },
-    section: classicSections,
+    section: neoclassicSections,
   })],
 };
 

@@ -10,10 +10,6 @@ const practicePage = {
   article: new HandSection({
     dataLyrics: 2,
     header: {
-      h2: versify(Copy.text({
-        es: "Fases del turno",
-        en: "Phases of a Turn",
-      })),
       p: versify(Copy.text({
         es: `Domina el material preliminar.
           Después completarás el regular.`,
@@ -21,6 +17,10 @@ const practicePage = {
           with a <a class="pop" onclick="popUp('endings', event)"><b>simple</b></a> quest to win.
           Learn each section’s role and name—
           <b>classic games</b> may then begin.`,
+      })),
+      h2: versify(Copy.text({
+        es: "Fases del turno",
+        en: "Phases of a Turn",
       })),
     },
     section: turnSections,

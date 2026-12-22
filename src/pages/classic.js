@@ -1,21 +1,13 @@
 import Copy from "../../lib/Copy.js";
 import versify from "../aux/versify.js";
 import Song from "../elements/Song.js";
-import strategySections from "./sections/strategies.js";
+import powerSections from "./sections/powers.js";
 import optionalSections from "./sections/options.js";
 import HandSection from "../elements/HandSection.js";
 
-const fullPage = {
+const classicPage = {
   section_shuffle_suits: new HandSection({
     header: {
-      h2: Copy.text({
-        es: "Palos Clásicos",
-        en: "Classic Suits",
-      }),
-      h2: Copy.text({
-        en: "Powers of the Realm",
-        es: "Poderes del reino",
-      }),
       p: versify(Copy.text({
         es: `Añades el capítulo restante.
           Con este jugarás en lo adelante.`,
@@ -24,8 +16,16 @@ const fullPage = {
           Winning won’t quite be the same—
           every suit will have a catch.`
       })),
+      h2: Copy.text({
+        es: "Palos Clásicos",
+        en: "Classic Suits",
+      }),
+      h2: Copy.text({
+        en: "Powers of the Realm",
+        es: "Poderes del reino",
+      }),
     },
-    section: strategySections,
+    section: powerSections,
     footer: {
       p: versify(Copy.text({
         es: `Si sales en tu turno del tablero,
@@ -46,11 +46,11 @@ const fullPage = {
           }),
           p: versify(Copy.text({
             es: `Renueva tus partidas habituales,
-            con normas que te ayudan o entorpecen. <sup>+/-</sup>
+            con normas que te ayudan o entorpecen.
             Añádeles las reglas opcionales
             si quieres intentar lo que te ofrecen.`,
             en: `Try these optional additions,
-            meant for friction or for aid. <sup>-/+</sup>
+            meant for friction or for aid.
             They'll refresh your future missions,
             every time the game is played.`
           })),
@@ -61,4 +61,4 @@ const fullPage = {
   }),
 };
 
-export default fullPage;
+export default classicPage;

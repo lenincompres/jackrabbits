@@ -4,7 +4,7 @@ import Pager from "../lib/Pager.js";
 import CardFloating from "./elements/CardFloating.js";
 import "./copy.js";
 import morePage from "./pages/more.js";
-import fullPage from "./pages/full.js";
+import fullPage from "./pages/classic.js";
 import introPage from "./pages/practice.js";
 import setupPage from "./pages/setup.js";
 import homePage from "./pages/home.js";

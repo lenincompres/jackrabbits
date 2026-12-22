@@ -7,7 +7,7 @@ import CardExpanded from "../../elements/CardExpanded.js";
 import MediaFigure from "../../elements/MediaFigure.js";
 import Song from "../../elements/Song.js";
 
-const classicSections = [{
+const neoclassicSections = [{
   style: suitStyle(CardExpanded.SUIT.F),
   img: new MediaFigure("fleurs"),
   h3_fleurs: Copy.text({
@@ -332,7 +332,7 @@ export const wanderTiles = {
   })),
 };
 
-classicSections.forEach((section, i) => Song.addSong(section, i + 17));
-classicSections.sort((a, b) => Song.indexes.indexOf(a.dataLyrics) - Song.indexes.indexOf(b.dataLyrics));
+neoclassicSections.forEach((section, i) => Song.addSong(section, i + 17));
+neoclassicSections.sort((a, b) => Song.indexes.indexOf(a.dataLyrics) - Song.indexes.indexOf(b.dataLyrics));
 
-export default classicSections;
+export default neoclassicSections;

@@ -6,7 +6,7 @@ import CardFloating from "../../elements/CardFloating.js";
 import MediaFigure from "../../elements/MediaFigure.js";
 import Song from "../../elements/Song.js";
 
-const strategySections = [{
+const powerSections = [{
   style: suitStyle(Card.SUIT.D),
   img: new MediaFigure("diamonds"),
   h3_diamonds: Copy.text({
@@ -209,7 +209,7 @@ const strategySections = [{
   })),
 }];
 
-strategySections.forEach((section, i) => Song.addSong(section, i + 4));
-strategySections.sort((a, b) => Song.indexes.indexOf(a.dataLyrics) - Song.indexes.indexOf(b.dataLyrics));
+powerSections.forEach((section, i) => Song.addSong(section, i + 4));
+powerSections.sort((a, b) => Song.indexes.indexOf(a.dataLyrics) - Song.indexes.indexOf(b.dataLyrics));
 
-export default strategySections;
+export default powerSections;

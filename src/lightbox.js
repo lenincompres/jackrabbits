@@ -4,7 +4,7 @@ import LightBox from "../lib/LightBox.js";
 import Pager from "../lib/Pager.js";
 import homePage from "./pages/home.js";
 import boardSection from "./pages/sections/board.js";
-import { wanderTiles } from "./pages/sections/classic.js";
+import { wanderTiles } from "./pages/sections/neoclassic.js";
 import Song from "./elements/Song.js";
 import endingSection from "./pages/sections/ending.js";
 import MediaFigure from "./elements/MediaFigure.js";
