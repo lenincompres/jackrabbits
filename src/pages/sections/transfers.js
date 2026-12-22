@@ -116,7 +116,7 @@ const transferSections = [{
       hop on out the coming round.`,
   })),
   a: {
-    name: "practice/off",
+    name: "basic/off",
   },
   h3: {
     html: Copy.text({

@@ -390,13 +390,13 @@ export default Song;
 Song.newSong("Finales posibles", "The Royal Quest", () => Song.visitPage("home", true));
 Song.newSong("La partida", "Setty-Up", () => Song.visitPage("setup"));
 Song.newSong("Fases del turno", "Phases of a Turn", () =>
-  Song.visitPage("practice"),
+  Song.visitPage("basic"),
 );
 Song.newSong("Trucos del camino", "Off the Road", () =>
-  Song.visitPage("practice"),
+  Song.visitPage("basic"),
 );
 Song.newSong("Diamantes", "Diamonds", () =>
-  Song.visitPage("full", Card.SUIT.D),
+  Song.visitPage("classic", Card.SUIT.D),
 );
 Song.newSong("Corazones", "Hearts", () => Song.visitPage("full", Card.SUIT.H));
 Song.newSong("Tréboles", "Clovers", () => Song.visitPage("full", Card.SUIT.C));

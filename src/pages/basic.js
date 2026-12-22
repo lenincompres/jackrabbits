@@ -6,14 +6,16 @@ import Song from "../elements/Song.js";
 import HandSection from "../elements/HandSection.js";
 import MediaFigure from "../elements/MediaFigure.js";
 
-const practicePage = {
+const basicPage = {
   article: new HandSection({
     dataLyrics: 2,
     header: {
       p: versify(Copy.text({
-        es: `Domina el material preliminar.
-          Después completarás el regular.`,
-        en: `Play a speedy intro game, 
+        es: `Domina el material preliminar, 
+          cumpliendo el objetivo que es <a class="pop" onclick="popUp('endings', event)"><b>sencillo</b></a>.
+          Después de sus palacios visitar,
+          regresa con tus nobles al castillo.`,
+        en: `Play a speedy pratice game, 
           with a <a class="pop" onclick="popUp('endings', event)"><b>simple</b></a> quest to win.
           Learn each section’s role and name—
           <b>classic games</b> may then begin.`,
@@ -30,7 +32,7 @@ const practicePage = {
         dataLyrics: 3,
         header: {
           a: {
-            name: "practice/transfers",
+            name: "basic/transfers",
           },
           img: new MediaFigure("roadTiles"),
           h2: Copy.text({
@@ -45,10 +47,10 @@ const practicePage = {
             content: Song.List[3].link,
           },
           p: versify(Copy.text({
-            es: `El <a href="#full"><b><big>juego completivo</big></b></a> es desafiante.
-              Termina de primero el principiante.`,
+            es: `Practicas en un juego con lo básico.
+              Después lo complementas con el <a href="#classic"><b><big>clásico</big></b></a>.`,
             en: `First this practice’s understood.
-              Then the <a href="#full"><b><big>classic game</big></b></a>’s pursued.`,
+              Then the <a href="#classic"><b><big>classic game</big></b></a>’s pursued.`,
           })),
         },
       }),
@@ -56,4 +58,4 @@ const practicePage = {
   }),
 };
 
-export default practicePage;
+export default basicPage;

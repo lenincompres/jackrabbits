@@ -11,8 +11,8 @@
 :root {
   --home: hsl(60, 80%, 93%);
   --setup: hsl(198, 35%, 93%);
-  --practice: hsl(119, 35%, 93%);
-  --full: hsl(319, 35%, 93%);
+  --basic: hsl(119, 35%, 93%);
+  --classic: hsl(319, 35%, 93%);
   --more: hsl(40, 35%, 80%);
   --expansion: hsl(0, 0%, 86%);
 
@@ -1241,11 +1241,6 @@ main > nav > ul > li > a {
 
 main > nav > ul > li:last-child {
   display: none;
-}
-
-html[lang="es"] main > nav > ul > li > a {
-  line-height: 0.9rem;
-  padding: 0.7rem 0.5rem 1rem;
 }
 
 main > nav > ul > li > a.active {

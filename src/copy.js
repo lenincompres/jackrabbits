@@ -13,12 +13,12 @@ Copy.add({
     es: `Partida`,
     en: "Setup",
   },
-  practice: {
-    es: "Juego</br><small>Introductorio</small>",
-    en: "Practice game",
+  basic: {
+    es: "Juego básico",
+    en: "basic game",
   },
-  full: {
-    es: "Juego</br><small>Completivo</small>",
+  classic: {
+    es: "Juego clásico",
     en: "classic game",
   },
   more: {

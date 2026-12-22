@@ -9,9 +9,11 @@ const classicPage = {
   section_shuffle_suits: new HandSection({
     header: {
       p: versify(Copy.text({
-        es: `Añades el capítulo restante.
-          Con este jugarás en lo adelante.`,
-        en: `Once you’ve had a <a href="#full"><b>practice game</b></a>,
+        es: `Añades el capítulo restante
+          después de que termines con el <a href="#basic"><b>básico</b></a>.
+          Con este jugarás en lo adelante;
+          sugiere el objetivo que es <a class="pop" onclick="popUp('endings', event)"><b>monárquico</b></a>.`,
+        en: `Once you grasp the <a href="#basic"><b>basic game</b></a>,
           go for a <a class="pop" onclick="popUp('endings', event)"><b>monarchic</b></a> match.
           Winning won’t quite be the same—
           every suit will have a catch.`
