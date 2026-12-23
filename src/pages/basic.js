@@ -13,8 +13,8 @@ const basicPage = {
       p: versify(Copy.text({
         es: `Practica con lo básico primero
           cumpliendo el objetivo que es <a class="pop" onclick="popUp('endings', event)"><b>sencillo</b></a>.
-          Te paras por las casas del tablero
-          y vuelves con tus nobles al castillo.`,
+          Con tres de las figuras del tablero
+          regresas y reclamas el castillo.`,
         en: `Play a speedy pratice game, 
           with a <a class="pop" onclick="popUp('endings', event)"><b>simple</b></a> quest to win.
           Learn each section’s role and name—
