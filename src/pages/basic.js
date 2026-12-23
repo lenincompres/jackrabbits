@@ -11,7 +11,7 @@ const basicPage = {
     dataLyrics: 2,
     header: {
       p: versify(Copy.text({
-        es: `Practica con lo básico primero, 
+        es: `Practica con lo básico primero
           cumpliendo el objetivo que es <a class="pop" onclick="popUp('endings', event)"><b>sencillo</b></a>.
           Te paras por las casas del tablero
           y vuelves con tus nobles al castillo.`,

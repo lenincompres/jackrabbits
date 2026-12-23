@@ -32,7 +32,7 @@ const setupPage = {
               Ensamblas un diseño aleatorio
               del reino de las cartas y sus templos.
               Intenta con <a class="pop" onclick="popUp('board', event)"><b>un nuevo territorio</b></a>
-              o inicia replicando el del ejemplo.`,
+              o inicia con el mapa del ejemplo.`,
             ],
             en: [
               `8|
