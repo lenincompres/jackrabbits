@@ -11,10 +11,10 @@ const basicPage = {
     dataLyrics: 2,
     header: {
       p: versify(Copy.text({
-        es: `Domina el material preliminar, 
+        es: `Practica con lo básico primero, 
           cumpliendo el objetivo que es <a class="pop" onclick="popUp('endings', event)"><b>sencillo</b></a>.
-          Después de sus palacios visitar,
-          regresa con tus nobles al castillo.`,
+          Te paras por las casas del tablero
+          y vuelves con tus nobles al castillo.`,
         en: `Play a speedy pratice game, 
           with a <a class="pop" onclick="popUp('endings', event)"><b>simple</b></a> quest to win.
           Learn each section’s role and name—
@@ -47,7 +47,7 @@ const basicPage = {
             content: Song.List[3].link,
           },
           p: versify(Copy.text({
-            es: `Practicas en un juego con lo básico.
+            es: `Practica por un juego con lo básico.
               Después lo complementas con el <a href="#classic"><b><big>clásico</big></b></a>.`,
             en: `First this practice’s understood.
               Then the <a href="#classic"><b><big>classic game</big></b></a>’s pursued.`,
