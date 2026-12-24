@@ -6,7 +6,7 @@ import homePage from "./pages/home.js";
 import boardSection from "./pages/sections/board.js";
 import { wanderTiles } from "./pages/sections/neoclassic.js";
 import Song from "./elements/Song.js";
-import endingSection from "./pages/sections/ending.js";
+import objectiveSection from "./pages/sections/objective.js";
 import MediaFigure from "./elements/MediaFigure.js";
 
 window.popUp = (key, event) => {
@@ -215,7 +215,7 @@ LightBox.add(new Pager({
     img: new MediaFigure("sample"),
   },
   endings: {
-    content: endingSection,
+    content: objectiveSection,
   },
   board: boardSection,
   wanderTiles: wanderTiles,

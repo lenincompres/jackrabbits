@@ -63,7 +63,7 @@ class CardFloating extends Card {
         .as((s, r) => (s || r ? "fixed" : "absolute")),
       boxShadow: this._t.as(() => this.getShadow()),
       fontSize: this._t.as(
-        () => `${map(this.z, 0, 1, 0.5, 0.7) * CardFloating.sizeScale}em`,
+        () => `${map(this.z, 0, 1, 0.5, 0.6) * CardFloating.sizeScale}em`,
       ),
       zIndex: this._t.as(() => 100 + Math.round(this.z * 30)),
       left: this._t

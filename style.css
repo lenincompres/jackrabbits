@@ -1353,11 +1353,11 @@ ul.bulleted > li::before {
   margin-left: -0.7em;
   margin-right: 0.2em;
 }
-
+/*
 ul.exception > li:first-child:before {
   content: "○";
 }
-
+*/
 ul.exception > li,
 .playlist ul > li {
   width: min-content;

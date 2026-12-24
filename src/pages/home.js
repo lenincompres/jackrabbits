@@ -2,7 +2,7 @@ import Copy from "../../lib/Copy.js";
 import versify from "../aux/versify.js";
 import HandSection from "../elements/HandSection.js";
 import Song from "../elements/Song.js";
-import endingSection from "./sections/ending.js";
+import objectiveSection from "./sections/objective.js";
 import greetingsSection from "./sections/greetings.js";
 import overviewSection from "./sections/overview.js";
 import splashSection from "./sections/splash.js";
@@ -20,7 +20,7 @@ const homePage = {
       splashSection,
       //greetingsSection,
       overviewSection,
-      endingSection
+      objectiveSection
     ],
     footer: {
       a_button_song: {
