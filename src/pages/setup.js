@@ -183,8 +183,8 @@ const setupPage = {
       },
       p: versify(
         Copy.text({
-          es: `Lo <a href="#basic"><b><big>básico</big></b></a> es un juego introductorio.
-            Descubre la misión y el territorio.`,
+          es: `Ya tienes preparado tu tablero.
+            Practica con lo <a href="#basic"><b><big>básico</big></b></a> primero.`,
           en: `This concludes the setup frame. 
             Now complete the  <a href="#basic"><b><big>basic game</big></b></a>.`,
         }),

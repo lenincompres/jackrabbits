@@ -11,10 +11,10 @@ const basicPage = {
     dataLyrics: 2,
     header: {
       p: versify(Copy.text({
-        es: `Practica con lo básico primero
+        es: `Practica con un juego introductorio
           cumpliendo el objetivo que es <a class="pop" onclick="popUp('endings', event)"><b>sencillo</b></a>.
-          Con tres de las figuras del tablero
-          regresas y reclamas el castillo.`,
+          Trásladate a través del territorio 
+          y adquiere las figuras del castillo.`,
         en: `Play a speedy pratice game, 
           with a <a class="pop" onclick="popUp('endings', event)"><b>simple</b></a> quest to win.
           Learn each section’s role and name—

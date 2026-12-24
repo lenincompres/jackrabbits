@@ -49,17 +49,17 @@ const objectiveSection = {
     li: versify(
       Copy.text({
         es: [
-          `<b>Sencillo</b>: con reales cualesquiera;`, // .Ṡ.
-          `<b>diverso</b>: que varíen en su palo;`, // .Ḋ.
-          `<b>monárquico</b>: distintas en su letra;`, // KɈQ
+          `<b>Sencillo</b>: con reales cualesquiera;`,
+          `<b>diverso</b>: que varíen en su palo;`,
+          `<b>monárquico</b>: distintas en su letra;`,
           `<b>monárquico</b> y <b>diverso</b> combinado;`,
           `<b>tribal</b>: con las de palo que concuerda, 
         que al fin es desafiante de lograrlo.`,
         ],
         en: [
-          `<b>Simple</b>: any royal cards.`, // .Ṡ.
-          `Or <b>diverse</b>: three different suits.`, // .Ḋ.
-          `Or <b>monarchic</b>: <b>k</b>ing, <b>q</b>ueen, <b>j</b>ack.`, // KɈQ
+          `<b>Simple</b>: any royal cards.`,
+          `Or <b>diverse</b>: three different suits.`,
+          `Or <b>monarchic</b>: <b>k</b>ing, <b>q</b>ueen, <b>j</b>ack.`,
           `Or <b>diverse</b>-<b>monarchic</b> too.`,
           `Or the daring <b>tribal</b> match:
         that’s the all-one-suit pursuit.`,

@@ -131,7 +131,7 @@ const transferSections = [{
       y acaba con el turno a la deriva.
       Mantén la <b>lotería</b> en las afueras, 
       de donde partirá la <b>travesía</b>.
-      Te metes al <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> en el que esperas
+      Dirígete al <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> en el que esperas
       y eliges a la vuelta la salida.`,
     en: `118|You may venture off the board,
       on a road that leads outbound.
