@@ -125,7 +125,8 @@ const transferSections = [{
     })
   },
   p_: versify(Copy.text({
-    es: `110|Se pueden alcanzar las madrigueras
+    es: `110|
+      Se pueden alcanzar las madrigueras
       cayendo de un camino a las orillas.
       Olvida el <b>incremento</b> si salieras
       y acaba con el turno a la deriva.
@@ -133,7 +134,8 @@ const transferSections = [{
       de donde partirá la <b>travesía</b>.
       Dirígete al <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> en el que esperas
       y eliges a la vuelta la salida.`,
-    en: `118|You may venture off the board,
+    en: `118|
+      You may venture off the board,
       on a road that leads outbound.
       End your <b>journey</b> overboard,
       where no <b>increment</b> is found.

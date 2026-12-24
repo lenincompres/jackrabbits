@@ -83,7 +83,7 @@ const setupPage = {
           Copy.text({
             es: [
               `49.5|
-              Al lado del tablero que terminas
+              En cuanto el territorio se defina,
               preparas el espacio de los naipes.`,
               `62.5,98.5,134|
               La <i>corte</i> se separa bocarriba
