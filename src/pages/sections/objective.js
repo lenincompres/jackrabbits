@@ -19,8 +19,8 @@ const objectiveSection = {
         `109|
         Serás protagonista del festejo 
         si aquí a la <i>Ciudadela</i> te regresas 
-        y muestras en tus manos al concejo: 
-        tus tres representantes de nobleza.`,
+        y muestras en tus manos un concejo 
+        con tres representantes de nobleza.`,
         `122|
         Tan pronto se repartan los conejos,
         presenta las opciones a la mesa.
