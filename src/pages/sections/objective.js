@@ -21,7 +21,7 @@ const objectiveSection = {
         si aquí a la <i>Ciudadela</i> te regresas 
         y muestras en tus manos un concejo 
         con tres representantes de nobleza.`,
-        `122|
+        `122.5|
         Tan pronto se repartan los conejos,
         presenta las opciones a la mesa.
         Que escoja de lo simple a lo complejo
@@ -43,7 +43,7 @@ const objectiveSection = {
   ),
   ul_exception: {
     dataOn: Copy.text({
-      es: "31,82.5,136.5",
+      es: "28.5,81.5,136.5",
       en: "34,85,138",
     }),
     li: versify(

@@ -2,7 +2,7 @@ import CardFloating from "../elements/CardFloating.js";
 
 export const mixColor = (v, p = 20, b = "white") => `color-mix(in srgb, var(--${v}) ${p}%, ${b})`;
 
-export const cMix = v => `color-mix(in srgb, var(--full) 90%, var(--${v}))`;
+export const cMix = v => `color-mix(in srgb, var(--classic) 90%, var(--${v}))`;
 
 const bkColor = (val, suit) => !suit ? undefined : val === suit ? mixColor(suit.symbol, 34, "black") : mixColor(suit.symbol);
 

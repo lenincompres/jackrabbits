@@ -39,7 +39,7 @@ const powerSections = [{
       en: "+ Interpersonal Trades",
     }),*/
   p_0: versify(Copy.text({
-    es: `36.5|También se mercadea de tu mano
+    es: `36|También se mercadea de tu mano
     con alguien en el sitio en el que juegas. 
     Propones lo que quieras en un trato, 
     ya sea que le compres o le vendas.
@@ -69,14 +69,14 @@ const powerSections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `8|
+      `12|
       Anúnciate en hexágonos de reinas
       y en donde zanahorias los decoren.
       Te esperan con su carta de nobleza
       o un mínimo de seis en corazones.
       Te expulsan al destierro si te retan
       y niegas que la mesa se cerciore.`,
-      `37.5|
+      `40.5|
       Mas antes de mostrar tus pertenencias,
       enfrentas a cualquiera que se opone.
       Que muestre de primero por su cuenta
@@ -120,14 +120,14 @@ const powerSections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `8.5|
+      `12.5|
       Presentas en la torre un pasaporte,
       un trébol al lanzar la <b>lotería</b>.
       Y eliges un destino en exteriores
       si no lo sobrepasa lo que tiras.
       Igual el pasaporte lo recoges
       y el premio si un acierto se confirma.`,
-      `32.5|Si el tiro sobrepasa lo que expones,
+      `36.5|Si el tiro sobrepasa lo que expones,
       te vas a desterrar en las orillas.
       O pagas el <i>restante</i> que le sobre,
       logrando completar la <b>travesía</b>.
@@ -170,14 +170,14 @@ const powerSections = [{
   }),
   p: versify(Copy.text({
     es: [
-      `11.5|
+      `15.5|
       Asalta en un combate sin empates
       a quien en el hexágono descansa.
       Se lucha superando los ataques,
       sumándose las picas descartadas.
       Y cuando se terminen los avances,
       destierra a la persona derrotada.`,
-      `37|Si ganas el combate que empezaste,
+      `40|Si ganas el combate que empezaste,
       procedes al asalto de sus cartas.
       Le robas la primera que arrebates,
       a ciegas deberás seleccionarla.

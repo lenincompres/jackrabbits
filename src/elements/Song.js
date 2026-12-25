@@ -398,9 +398,9 @@ Song.newSong("Trucos del camino", "Off the Road", () =>
 Song.newSong("Diamantes", "Diamonds", () =>
   Song.visitPage("classic", Card.SUIT.D),
 );
-Song.newSong("Corazones", "Hearts", () => Song.visitPage("full", Card.SUIT.H));
-Song.newSong("Tréboles", "Clovers", () => Song.visitPage("full", Card.SUIT.C));
-Song.newSong("Picas", "Spades", () => Song.visitPage("full", Card.SUIT.S));
+Song.newSong("Corazones", "Hearts", () => Song.visitPage("classic", Card.SUIT.H));
+Song.newSong("Tréboles", "Clovers", () => Song.visitPage("classic", Card.SUIT.C));
+Song.newSong("Picas", "Spades", () => Song.visitPage("classic", Card.SUIT.S));
 Song.newSong("Un nuevo territorio", "A New Landscape", () => {
   Song.visitPage("setup");
   popUp("board");

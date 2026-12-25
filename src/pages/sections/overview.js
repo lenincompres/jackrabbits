@@ -11,8 +11,8 @@ const overviewSection = {
   }),
   p: versify(
     Copy.text({
-      es: [
-        `5.5|Saldrás a transitar por los caminos
+      es: [`2.5|
+        Saldrás a transitar por los caminos
         cargando con tus cartas numerales.
         La meta es que regreses al castillo
         luciéndote con tres de las reales.`,
@@ -21,8 +21,8 @@ const overviewSection = {
         Quizás la <b>lotería</b> te compensa
         con cartas que llevar a sus monarcas.`,
       ],
-      en: [
-        `6.5|Visit houses turn by turn,
+      en: [`6.5|
+        Visit houses turn by turn,
         bringing numbered cards in hand.
         Claim their royals and return,
         holding three to rule the land.`,
@@ -35,7 +35,7 @@ const overviewSection = {
     new RoyalTrio(),
     Copy.text({
       es: [
-        `57.5|Es gratis completar la <b>travesía</b>
+        `56|Es gratis completar la <b>travesía</b>
         si viajas solamente en carretera.
         Se pagan los <b>traslados</b> de las vías:
         transporte, vericueto o madriguera.`,
