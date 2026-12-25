@@ -140,7 +140,7 @@ const powerSections = [{
       `12.5|
       From a king before you roll,
       show one card to cross the skies.
-      Name a surfice hex as goal
+      Name a surface hex as goal
       if it beats the dice or ties. 
       Crash off-board if short at all—
       play the <b>lottery</b> likewise.
