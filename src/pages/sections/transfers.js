@@ -21,7 +21,7 @@ const transferSections = [{
       marcados a mitad de los polígonos.
       El <a onclick="popUp('price')"><b>precio</b></a> es el fijado por los dados
       y pagas con las cartas de sus símbolos.`,
-    en: `4.5|You must venture on the paths
+    en: `2|You must venture on the paths
       to move freely on your round.
       This includes the underpass,
       found in mountains farther down.
@@ -41,7 +41,7 @@ const transferSections = [{
       cruzando por el centro en un atajo.
        <a onclick="popUp('price')">Si pagas</a> con cualquiera de los símbolos,
       te cambias del camino que te trajo.`,
-    en: `33|At the mountains, rivers, woods,
+    en: `30.5|At the mountains, rivers, woods,
       two roads lie not far apart.
       You may hike between these two,
       cutting through the middle part.
@@ -67,7 +67,7 @@ const transferSections = [{
       si linda con un lado a las afueras.
       Los cruces te trasladan al instante,
       partiendo tras el pago que les dieras.`,
-    en: `52|Stationed where the road is forked,
+    en: `49.5|Stationed where the road is forked,
       there's a horse and boat to ride. 
       Reach a place across the board,
       over tiles at gallop stride.
@@ -88,7 +88,7 @@ const transferSections = [{
        <a onclick="popUp('price')">si pagas</a> al pasar por las tabernas.
       Lo sueltas de tu mano al trasladarte,
       moviéndote en el turno que lo quieras.`,
-    en: `81|Taverns let you <a onclick="popUp('price')">pay the cost</a>
+    en: `79|Taverns let you <a onclick="popUp('price')">pay the cost</a>
       for a ride you set aside.
       Hold a joker card they host,
       to release and claim their ride.`,
@@ -108,7 +108,7 @@ const transferSections = [{
       detente en el <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> por un rato.
       De allí la <b>travesía</b> que renuevas
       la inicias por la cueva de tu agrado.`,
-    en: `92|<a onclick="popUp('price')">Pay to travel</a> cave to cave, 
+    en: `89.5|<a onclick="popUp('price')">Pay to travel</a> cave to cave, 
       use this trick to hop around. 
       But if you prefer to save, 
       pay a visit <a class="pop" onclick="popUp('underground', event)"><i>underground</i></a>.
@@ -134,7 +134,7 @@ const transferSections = [{
       de donde partirá la <b>travesía</b>.
       Dirígete al <a class="pop" onclick="popUp('underground', event)"><i>subsuelo</i></a> en el que esperas
       y eliges a la vuelta la salida.`,
-    en: `118|
+    en: `108|
       You may venture off the board,
       on a road that leads outbound.
       End your <b>journey</b> overboard,

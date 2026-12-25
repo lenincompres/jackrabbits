@@ -39,7 +39,7 @@ const powerSections = [{
       en: "+ Interpersonal Trades",
     }),*/
   p_0: versify(Copy.text({
-    es: `36|También se mercadea de tu mano
+    es: `36|También se mercadea de tu mano 
     con alguien en el sitio en el que juegas. 
     Propones lo que quieras en un trato, 
     ya sea que le compres o le vendas.
@@ -47,7 +47,7 @@ const powerSections = [{
     y ocultan en las manos las ofertas.
     A quien se le compruebe que ha engañado, 
     después del intercambio se destierra.`,
-    en: `38.5|You may trade with diamond cards—
+    en: `36|You may trade with diamond cards—
     offer, bargain, execute.
     Sell or buy what others guard,
     on your turn where both set foot.
@@ -96,7 +96,7 @@ const powerSections = [{
       if your carrot marks this zone.
       Those off-board may not protest—
       they’re not fit to cast a stone.`,
-      `41|
+      `40.5|
       Those who doubt your worth in cards
       must be first to prove their own.
       Even standing far apart,
@@ -137,7 +137,7 @@ const powerSections = [{
       tu propio pasaporte serviría.`
     ],
     en: [
-      `12.5|
+      `11|
       From a king before you roll,
       show one card to cross the skies.
       Name a surface hex as goal
@@ -146,7 +146,7 @@ const powerSections = [{
       play the <b>lottery</b> likewise.
       Be the <b>journey</b> flight or fall,
       tumblers keep the card that tries.`,
-      `46|
+      `44.5|
       Make your flight and don’t fall off,
       if you pay to reach the dice. 
       Count how far your card was off—
@@ -187,7 +187,7 @@ const powerSections = [{
       si acaso de las nobles es tu cuarta.`,
     ],
     en: [
-      `14.5|
+      `7|
       You may steal a card at random,
       kicking someone off the board. 
       You must meet to seize their item, 
@@ -196,7 +196,7 @@ const powerSections = [{
       adding spades to beat what's scored.
       When no cards are played to sum them, 
       then the fumbler's kicked off-board.`,
-      `42|
+      `34.5|
       Note that tying scores is barred,
       and discard the spades outpoured.
       If your target wins the war,
