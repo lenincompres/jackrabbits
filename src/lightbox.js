@@ -209,8 +209,8 @@ LightBox.add(new Pager({
     p: versify(Copy.text({
       es: `Empléalo en tu juego introductorio.
         Reanudas con <a class="pop" onclick="popUp('board', event)"><b>un nuevo territorio</b></a>.`,
-      en: `Practice games may use this one.
-        <a class="pop" onclick="popUp('board')"><b>Build the landscape</b></a> once you're done.`,
+      en: `Here's a map to train upon.
+        <a class="pop" onclick="popUp('board')"><b>Build the landscape</b></a> later on.`,
     })),
     img: new MediaFigure("sample"),
   },
