@@ -5,7 +5,10 @@ import MediaFigure from "../../elements/MediaFigure.js";
 const objectiveSection = {
   media: new MediaFigure("citadel", {
     model: {
-      height: "9.5em",
+      height: Copy.text({
+        es: "9.5em",
+        en: "9em",
+      }),
       onclick: (e) => popUp("citadel"),
     },
   }),
@@ -41,7 +44,7 @@ const objectiveSection = {
       ],
     }),
   ),
-  ul: {
+  ul_exception: {
     dataOn: Copy.text({
       es: "28.5,81.5,136.5",
       en: "34,85,138",
@@ -66,7 +69,7 @@ const objectiveSection = {
       }),
     ),
   },
-  p_: versify(`Pick a suitable pursuit.`) , 
+  p_: versify(`49.5,100.5,154|Pick a suitable pursuit.`),
 };
 
 export default objectiveSection;

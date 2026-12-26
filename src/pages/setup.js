@@ -58,7 +58,7 @@ const setupPage = {
             llevando los conejos que se mueven.
             Añádeles las cartas y sus reglas
             si entienden a medida que las prueben.`,
-            en: `21|
+            en: `20.5|
             If there's children under nine,
             only play to build the land.
             Let them wander their design—
@@ -91,7 +91,7 @@ const setupPage = {
               las dos de comodines exclusivas
               y doce que contienen personajes.`,
             ],
-            en: `43|
+            en: `42|
               Lay the <i>court</i> in any order,
               after placing every tile.
               These are <i>royal</i> cards and <i>jokers</i>,
@@ -114,7 +114,7 @@ const setupPage = {
             secretas y de a tres por concursante.
             Con estas tramarán la <b>travesía</b>
             y harán la <b>adquisición</b> de las reales.`,
-            en: `59|
+            en: `58|
             Every player gets three cards— 
             that's their <i>hand</i> to start the chase.
             These resources each one guards
@@ -137,7 +137,7 @@ const setupPage = {
             y allí en la <a class="pop" onclick="popUp('citadel', event)"><i>Ciudadela</i></a> los colocan.
             Les das las zanahorias de su juego,
             las tres de los colores que les tocan.`,
-            en: `81.5|
+            en: `79.5|
             Players choose their token rabbits, 
             set them on the <a class="pop" onclick="popUp('citadel', event)"><i>Citadel</i></a>.
             And collect their matching carrots—
@@ -152,9 +152,9 @@ const setupPage = {
             y el círculo indicado del castillo.
             Su sello marcará la Ciudadela;
             procura practicar con el <b>Sencillo</b>.`,
-            en: `89|
+            en: `87|
             An <a class="pop" onclick="popUp('endings', event)"><b>objective</b></a> is defined—
-            <b>Simple</b> for a basic game.
+            <b>Simple</b> for a <b>basic game</b>.
             Let the Citadel be signed
             with the circle for this aim.`,
           }),
@@ -167,7 +167,7 @@ const setupPage = {
           y el orden de los turnos que le siguen.
           Me importa en lo absoluto tu sistema,
           que lo hagas al azar o lo designes.`,
-            en: `97.5|
+            en: `95|
             Now select the starting player, 
           and the order of the turns.
           Choose your ways for this endeavor—
