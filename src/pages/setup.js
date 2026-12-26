@@ -154,7 +154,7 @@ const setupPage = {
             procura practicar con el <b>Sencillo</b>.`,
             en: `89|
             An <a class="pop" onclick="popUp('endings', event)"><b>objective</b></a> is defined—
-            <b>Simple</b> for a practice game.
+            <b>Simple</b> for a basic game.
             Let the Citadel be signed
             with the circle for this aim.`,
           }),
