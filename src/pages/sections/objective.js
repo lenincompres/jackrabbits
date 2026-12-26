@@ -41,7 +41,7 @@ const objectiveSection = {
       ],
     }),
   ),
-  ul_exception: {
+  ul: {
     dataOn: Copy.text({
       es: "28.5,81.5,136.5",
       en: "34,85,138",
@@ -61,12 +61,12 @@ const objectiveSection = {
           `Or <b>diverse</b>: three different suits.`,
           `Or <b>monarchic</b>: <b>k</b>ing, <b>q</b>ueen, <b>j</b>ack.`,
           `Or <b>diverse</b>-<b>monarchic</b> too.`,
-          `Or the <b>tribal</b>: suits that match.
-          Pick a suitable pursuit.`,
+          `Or the <b>tribal</b>: suits that match.`,
         ],
       }),
     ),
   },
+  p_: versify(`Pick a suitable pursuit.`) , 
 };
 
 export default objectiveSection;
