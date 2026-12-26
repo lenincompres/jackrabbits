@@ -35,7 +35,7 @@ const objectiveSection = {
         hailed as champion of the land.`,
         `124.5|
         But before the quest may start, 
-        choose a challenge for the mission.
+        choose a pattern for the mission.
         Set its circle as a mark,
         for the trio's win condition:`,
       ],

@@ -156,7 +156,7 @@ const setupPage = {
             An <a class="pop" onclick="popUp('endings', event)"><b>objective</b></a> is defined—
             <b>Simple</b> for a practice game.
             Let the Citadel be signed
-            if a circle marks this aim.`,
+            with the circle for this aim.`,
           }),
           new MediaFigure("endings", {
             height: "3em",

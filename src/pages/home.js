@@ -30,8 +30,9 @@ const homePage = {
       p: versify(Copy.text({
         es: `Dirígete al inicio de <a href="#setup"><b><big>partida</big></b></a>.
         De un máximo de cuatro es permitida.`,
-        en: `Let's review the <a href="#setup"><b><big>Setup</big></b></a> phase. 
-        Up to four contenders race.`,
+        en: `Up to four contenders race.
+        Let's review the <a href="#setup"><b><big>Setup</big></b></a> phase. 
+        `,
       })),
     },
   }),

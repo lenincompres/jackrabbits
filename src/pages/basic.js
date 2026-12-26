@@ -49,8 +49,8 @@ const basicPage = {
           p: versify(Copy.text({
             es: `Practica por un juego con lo básico.
               Después lo complementas con el <a href="#classic"><b><big>clásico</big></b></a>.`,
-            en: `First this practice’s understood.
-              Then the <a href="#classic"><b><big>classic game</big></b></a>’s pursued.`,
+            en: `Play a game within this frame.
+              Then begin a <a href="#classic"><b><big>classic game</big></b></a>.`,
           })),
         },
       }),

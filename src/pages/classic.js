@@ -15,8 +15,8 @@ const classicPage = {
           sugiere el objetivo que es <a class="pop" onclick="popUp('endings', event)"><b>monárquico</b></a>.`,
         en: `Once you grasp the <a href="#basic"><b>basic game</b></a>,
           go for a <a class="pop" onclick="popUp('endings', event)"><b>monarchic</b></a> match.
-          Winning won’t quite be the same—
-          every suit will have a catch.`
+          Basic rules remain the same,
+          yet each suit will have a catch.`
       })),
       h2: Copy.text({
         es: "Palos Clásicos",

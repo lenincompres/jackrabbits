@@ -60,17 +60,20 @@ const boardSection = {
     img: new MediaFigure("guides"),
   },
   p_0: versify(Copy.text({
-    es: [`56,98.5|Evita callejones sin salidas,<sup class="warning rotated">T</sup>
+    es: [`56,98.5|
+      Evita callejones sin salidas,<sup class="warning rotated">T</sup>
       los vínculos de dos hexagonales,<sup class="warning">x</sup>
       y hacer la conexión consecutiva
       de piezas triangulares similares.<sup class="warning">!</sup>`,
-      `84|Las islas que desees las inicias
+      `84|
+      Las islas que desees las inicias
       con una hexagonal a la que apartes.
       Observa que el subsuelo, en exclusiva,
       se queda sin uniones laterales.`
     ],
-    en: `20,70.5|Don’t make dead-ends on the road;<sup class="warning rotated">T</sup>
-      don’t connect roads from two hexes.<sup class="warning">x</sup>
+    en: `20,70.5|
+      Don’t make dead-ends on the road,<sup class="warning rotated">T</sup>
+      or connect roads from two hexes.<sup class="warning">x</sup>
       Place triangles scattered broad,
       not the ones alike connected.<sup class="warning">!</sup>
       Hexes may be placed abroad, 
