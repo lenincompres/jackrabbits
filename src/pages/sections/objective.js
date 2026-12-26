@@ -5,10 +5,7 @@ import MediaFigure from "../../elements/MediaFigure.js";
 const objectiveSection = {
   media: new MediaFigure("citadel", {
     model: {
-      height: Copy.text({
-        es: "9.5em",
-        en: "9em",
-      }),
+      height:"9em",
       onclick: (e) => popUp("citadel"),
     },
   }),
@@ -56,8 +53,7 @@ const objectiveSection = {
           `<b>diverso</b>: que varíen en su palo;`,
           `<b>monárquico</b>: distintas en su letra;`,
           `<b>monárquico</b> y <b>diverso</b> combinado;`,
-          `<b>tribal</b>: con las de palo que concuerda, 
-        que al fin es desafiante de lograrlo.`,
+          `<b>tribal</b>: con las de palo que concuerda.`,
         ],
         en: [
           `<b>Simple</b>: any royal cards.`,
@@ -69,7 +65,10 @@ const objectiveSection = {
       }),
     ),
   },
-  p_: versify(`49.5,100.5,154|Pick a suitable pursuit.`),
+  p_: versify(Copy.text({
+    es: `46.5,100,154.5|Se elige el desafío deseado.`,
+    en: `49.5,100.5,154|Pick a suitable pursuit.`}),
+  ),
 };
 
 export default objectiveSection;

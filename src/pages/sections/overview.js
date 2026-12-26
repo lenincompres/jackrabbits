@@ -16,7 +16,7 @@ const overviewSection = {
         cargando con tus cartas numerales.
         La meta es que regreses al castillo
         luciéndote con tres de las reales.`,
-        `18|Harás la <b>adquisición</b> de la nobleza
+        `15|Harás la <b>adquisición</b> de la nobleza
         con diez de los puntitos de sus marcas.
         Quizás la <b>lotería</b> te compensa
         con cartas que llevar a sus monarcas.`,
@@ -39,7 +39,7 @@ const overviewSection = {
         si viajas solamente en carretera.
         Se pagan los <b>traslados</b> de las vías:
         transporte, vericueto o madriguera.`,
-        `69|Detente en los destinos del sendero
+        `68|Detente en los destinos del sendero
         y obtén el <b>incremento</b> de tus cartas,
         a menos de acabar en el <b>destierro</b>:
         por fuera de las piezas y sin barcas.`,
