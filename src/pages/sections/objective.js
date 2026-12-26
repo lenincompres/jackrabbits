@@ -35,7 +35,7 @@ const objectiveSection = {
         hailed as champion of the land.`,
         `124.5|
         But before the quest may start, 
-        choose a pattern for the mission.
+        pick a pattern for the mission.
         Set its circle as a mark,
         for the trio's win condition:`,
       ],
@@ -61,8 +61,8 @@ const objectiveSection = {
           `Or <b>diverse</b>: three different suits.`,
           `Or <b>monarchic</b>: <b>k</b>ing, <b>q</b>ueen, <b>j</b>ack.`,
           `Or <b>diverse</b>-<b>monarchic</b> too.`,
-          `Or the daring <b>tribal</b> match:
-        that’s the all-one-suit pursuit.`,
+          `Or the <b>tribal</b>: suits that match.
+          Choose a suitable pursuit.`,
         ],
       }),
     ),
