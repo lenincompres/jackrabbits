@@ -16,14 +16,14 @@ const objectiveSection = {
   p: versify(
     Copy.text({
       es: [
-        `109|
+        `107.5|
         Serás protagonista del festejo 
         si aquí a la <i>Ciudadela</i> te regresas 
-        y muestras en tus manos un concejo 
+        y traes en tus manos un concejo 
         con tres representantes de nobleza.`,
-        `122.5|
+        `121|
         Tan pronto se repartan los conejos,
-        presenta las opciones a la mesa.
+        define el requisito con la mesa.
         Que escoja de lo simple a lo complejo
         la clase de concejo que interesa:`,
       ],
@@ -43,7 +43,7 @@ const objectiveSection = {
   ),
   ul_exception: {
     dataOn: Copy.text({
-      es: "28.5,81.5,136.5",
+      es: "28,80.5,134.5",
       en: "34,85,138",
     }),
     li: versify(
@@ -66,7 +66,7 @@ const objectiveSection = {
     ),
   },
   p_: versify(Copy.text({
-    es: `46.5,100,154.5|Se elige el desafío deseado.`,
+    es: `46,99,153|Se elige el desafío deseado.`,
     en: `49.5,100.5,154|Pick a suitable pursuit.`}),
   ),
 };

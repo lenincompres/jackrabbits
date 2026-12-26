@@ -35,11 +35,11 @@ const overviewSection = {
     new RoyalTrio(),
     Copy.text({
       es: [
-        `56|Es gratis completar la <b>travesía</b>
+        `55|Es gratis completar la <b>travesía</b>
         si viajas solamente en carretera.
         Se pagan los <b>traslados</b> de las vías:
         transporte, vericueto o madriguera.`,
-        `68|Detente en los destinos del sendero
+        `67|Detente en los destinos del sendero
         y obtén el <b>incremento</b> de tus cartas,
         a menos de acabar en el <b>destierro</b>:
         por fuera de las piezas y sin barcas.`,
