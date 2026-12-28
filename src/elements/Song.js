@@ -387,7 +387,9 @@ class Song {
 
 export default Song;
 
-Song.newSong("Finales posibles", "The Royal Quest", () => Song.visitPage("home", true));
+Song.newSong("Finales posibles", "The Royal Quest", () =>
+  Song.visitPage("home", true),
+);
 Song.newSong("La partida", "Setty-Up", () => Song.visitPage("setup"));
 Song.newSong("Fases del turno", "Phases of a Turn", () =>
   Song.visitPage("basic"),
@@ -398,11 +400,29 @@ Song.newSong("Trucos del camino", "Off the Road", () =>
 Song.newSong("Diamantes", "Diamonds", () =>
   Song.visitPage("classic", Card.SUIT.D),
 );
-Song.newSong("Corazones", "Hearts", () => Song.visitPage("classic", Card.SUIT.H));
-Song.newSong("Tréboles", "Clovers", () => Song.visitPage("classic", Card.SUIT.C));
+Song.newSong("Corazones", "Hearts", () =>
+  Song.visitPage("classic", Card.SUIT.H),
+);
+Song.newSong("Tréboles", "Clovers", () =>
+  Song.visitPage("classic", Card.SUIT.C),
+);
 Song.newSong("Picas", "Spades", () => Song.visitPage("classic", Card.SUIT.S));
-Song.newSong("Un nuevo territorio", "A New Landscape", () => {
-  Song.visitPage("setup");
-  popUp("board");
-}, 0, (t) => t > Song.currentSong.audio.duration - 1 && popUp());
+Song.newSong(
+  "Un nuevo territorio",
+  "A New Landscape",
+  () => {
+    Song.visitPage("setup");
+    popUp("board");
+  },
+  0,
+  (t) => {
+    if (t > Song.currentSong.audio.duration - 1) {
+      popUp();
+      if (Song.autoplay) {
+        Pager.key = "#home";
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    }
+  },
+);
 Song.shuffleRange(4, 7);
