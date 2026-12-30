@@ -149,7 +149,7 @@ const setupPage = {
           Copy.text({
             es: `120|
             Escoge el <a class="pop" onclick="popUp('endings', event)"><b>objetivo</b></a> de las reglas
-            y el círculo indicado del castillo.
+            y el círculo deseado en el castillo.
             Su sello marcará la Ciudadela;
             procura practicar con el <b>Sencillo</b>.`,
             en: `87|
