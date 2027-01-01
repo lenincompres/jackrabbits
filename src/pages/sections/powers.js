@@ -139,7 +139,7 @@ const powerSections = [
           un trébol al lanzar la <b>lotería</b>.
           Y eliges un destino en exteriores
           si no lo sobrepasa lo que tiras.
-          Igual lo que mostraste lo recoges
+          La carta que mostraste la recoges
           y el premio si un acierto se confirma.`,
           `36.5|
           Si el tiro sobrepasa lo que expones,
