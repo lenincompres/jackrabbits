@@ -135,7 +135,7 @@ const powerSections = [
       Copy.text({
         es: [
           `12.5|
-          Presentas a los reyes en las torres
+          Presentas en las torres con transportes
           un trébol al lanzar la <b>lotería</b>.
           Y eliges un destino en exteriores
           si no lo sobrepasa lo que tiras.
@@ -148,7 +148,7 @@ const powerSections = [
           logrando completar la <b>travesía</b>.
           Se cubre el resultado que te cobren
           con palos de la torre de partida.
-          Si el símbolo es de tréboles entonces, 
+          Si el trébol es el palo de la torre,
           la carta que mostraste serviría.`,
         ],
         en: [
