@@ -135,11 +135,11 @@ const powerSections = [
       Copy.text({
         es: [
           `12.5|
-          Presentas a los reyes en las torres,
+          Presentas a los reyes en las torres
           un trébol al lanzar la <b>lotería</b>.
           Y eliges un destino en exteriores
           si no lo sobrepasa lo que tiras.
-          Igual lo que mostraste lo recoges
+          La carta que se muestra se recoge
           y el premio si un acierto se confirma.`,
           `36.5|
           Si el tiro sobrepasa lo que expones,
