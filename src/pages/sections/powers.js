@@ -135,7 +135,7 @@ const powerSections = [
       Copy.text({
         es: [
           `12.5|
-          Presentas a los reyes en las torres,
+          Presentas a los reyes en las torres
           un trébol al lanzar la <b>lotería</b>.
           Y eliges un destino en exteriores
           si no lo sobrepasa lo que tiras.
