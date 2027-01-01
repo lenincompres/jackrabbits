@@ -135,40 +135,41 @@ const powerSections = [
       Copy.text({
         es: [
           `12.5|
-      Presentas en la torre un pasaporte,
-      un trébol al lanzar la <b>lotería</b>.
-      Y eliges un destino en exteriores
-      si no lo sobrepasa lo que tiras.
-      Igual el pasaporte lo recoges
-      y el premio si un acierto se confirma.`,
-          `36.5|Si el tiro sobrepasa lo que expones,
-      te vas a desterrar en las orillas.
-      O pagas el <i>restante</i> que le sobre,
-      logrando completar la <b>travesía</b>.
-      Se cubre el resultado que te cobren
-      con palos de la torre de partida.
-      Si el trébol es el palo de la torre, 
-      tu propio pasaporte serviría.`,
+          Presentas a los reyes en las torres,
+          un trébol al lanzar la <b>lotería</b>.
+          Y eliges un destino en exteriores
+          si no lo sobrepasa lo que tiras.
+          Igual lo que mostraste lo recoges
+          y el premio si un acierto se confirma.`,
+          `36.5|
+          Si el tiro sobrepasa lo que expones,
+          te vas a desterrar en las orillas.
+          O pagas el <i>restante</i> que le sobre,
+          logrando completar la <b>travesía</b>.
+          Se cubre el resultado que te cobren
+          con palos de la torre de partida.
+          Si el símbolo es de tréboles entonces, 
+          la carta que mostraste serviría.`,
         ],
         en: [
           `11|
-      From a king before you roll,
-      show one card to cross the skies.
-      Name a surface hex as goal
-      if it beats the dice or ties. 
-      Crash off-board if short at all—
-      play the <b>lottery</b> likewise.
-      Be the <b>journey</b> flight or fall,
-      tumblers keep the card that tries.`,
+          From a king before you roll,
+          show one card to cross the skies.
+          Name a surface hex as goal
+          if it beats the dice or ties. 
+          Crash off-board if short at all—
+          play the <b>lottery</b> likewise.
+          Be the <b>journey</b> flight or fall,
+          tumblers keep the card that tries.`,
           `44.5|
-      Make your flight and don’t fall off,
-      if you pay to reach the dice. 
-      Count how far your card was off—
-      pay this shortfall to suffice. 
-      Note the tower you leaped off, 
-      just the suit from there applies.
-      You may trade the shown card off—
-      where the clubs befit the price.`,
+          Make your flight and don’t fall off,
+          if you pay to reach the dice. 
+          Count how far your card was off—
+          pay this shortfall to suffice. 
+          Note the tower you leaped off, 
+          just the suit from there applies.
+          You may trade the shown card off—
+          where the clubs befit the price.`,
         ],
       }),
     ),
